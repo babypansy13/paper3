@@ -1,151 +1,156 @@
 [
   {
     "field": "Psychology",
-    "title": "موقف المؤسسات العلمية الغربية من حركة الشذوذ الجنسي قديمًا وحديثًا: دراسة تاريخية نقدية The Stance of Western Scientific Institutions on the Homosexual Rights Movement: Past and Present: A Critical Historical Study",
-    "journal": "مجلة العلوم الإنسانية و الإجتماعية Journal of Humanities & Social Sciences",
+    "title": "P-orbital spin generator with large spin Hall angle and long spin diffusion length",
+    "journal": "Journal of Materials Science & Technology",
     "year": "2026",
-    "date": "2026-11-30",
-    "doi": "10.26389/ajsrp.m260226",
-    "url": "https://doi.org/10.26389/ajsrp.m260226",
-    "abstract": "يتناول هذا البحث موقف المؤسسات العلمية الغربية من الشذوذ الجنسي قديمًا وحديثًا، من خلال دراسة تطور الخطاب الطبي والنفسي، وتحليل التحولات التي طرأت على التصنيفات التشخيصية الصادرة عن أبرز المؤسسات العلمية الغربية، وهي: الجمعية الأمريكية للطب النفسي، والجمعية الأمريكية لعلم النفس، ومنظمة الصحة العالمية. واعتمد البحث على المنهج التاريخي في تتبع تطور المواقف المؤسسية، والمنهج الوصفي التحليلي في تحليل القرارات والتقارير والوثائق العلمية ذات الصلة. وتوصل البحث إلى أن الموقف المؤسسي من الشذوذ الجنسي شهد تحولًا ملحوظًا خلال النصف الثاني من القرن العشرين، انتقل فيه من اعتباره اضطرابًا نفسيًا إلى استبعاده من التصنيفات التشخيصية، في سياق تداخلت فيه المعطيات العلمية مع العوامل الاجتماعية والثقافية والسياسية، بما يستدعي قراءة نقدية لهذه التحولات في ضوء الوثائق والتقارير الصادرة عن تلك المؤسسات.",
+    "date": "2026-12-01",
+    "doi": "10.1016/j.jmst.2026.03.032",
+    "url": "https://arxiv.org/pdf/2503.21129",
+    "abstract": "",
     "authors": [
-      "منيرة عبدالله الدوسري"
+      "Gen Li",
+      "Ying Zhang",
+      "Xiao-Guang Xu",
+      "Lei Shen"
     ],
-    "citations": 0,
+    "citations": 3,
     "image": "https://source.unsplash.com/1200x800/?analog%20film%20portrait%20silhouette%20warm%20halation%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
-    "field": "Marketing",
-    "title": "Will artificial intelligence reduce product returns in live streaming sales",
-    "journal": "Asia Pacific Journal of Marketing and Logistics",
+    "field": "Food Industry / Science / Design",
+    "title": "Cold plasma-assisted modification of konjac glucomannan for mediating spatial networks of oleogels by noncovalent interaction with whey protein isolate",
+    "journal": "Innovative Food Science & Emerging Technologies",
     "year": "2026",
-    "date": "2026-11-30",
-    "doi": "10.1108/apjml-04-2026-1057",
-    "url": "https://doi.org/10.1108/apjml-04-2026-1057",
-    "abstract": "Purpose This study examines when artificial intelligence (AI)-powered live streaming improves retailer performance and whether it reduces product-return exposure in live-streaming retail markets. It focuses on the trade-off between AI hosts' cost efficiency and host-induced differences in product diagnosticity and expectation calibration. By comparing AI and human hosts, the study identifies how product uncertainty, consumer satisfaction and return-handling costs jointly affect live-streaming strategy. Design/methodology/approach We develop a game-theoretic model with an online retailer and a brick-and-mortar retailer. Consumers face uncertainty about searchable or specification-based attributes and experience- or fit-related attributes. The baseline model derives equilibrium prices, profits and competitive positions under AI and human live streaming. An imperfect human–host extension permits a non-degenerate comparison of total returns. Several extensions examine positive AI costs and KOL-assisted demand, and the analysis also investigates consumer surplus. Findings AI live streaming is not uniformly superior despite its lower operating cost. In the baseline model, the online retailer prefers AI only when the combined mismatch and return-cost burden is below the baseline host-profit threshold. When human–host mismatch is introduced, the relevant profit boundary changes and must be evaluated separately. In that extension, AI has a higher return probability per sale but produces fewer total returns only when its lower sales volume offsets this rate disadvantage. Under both baseline host modes, the online retailer earns less than the brick-and-mortar retailer, although host choice changes the size of this disadvantage. Originality/value This study incorporates an exogenous, host-specific satisfactory-match probability into an online–offline retail competition model, connecting consumers' pre-purchase product evaluation with post-purchase return exposure. It identifies how the satisfactory-match probability, consumer mismatch loss, return-handling cost and hosting cost jointly determine the online retailer's choice between AI and human live streaming. It also distinguishes the return probability per sale from the total number of returns, showing that fewer total returns under AI hosting may result from lower sales rather than better expectation calibration.",
-    "authors": [
-      "Yaoyao Ku",
-      "Zhao Wu"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?editorial%20product%20shelf%20soft%20halation%20analog%20film%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Public Policy",
-    "title": "Water and soil loss from purple soil surface under simulated rainfall in Sichuan Basin, Southwest China",
-    "journal": "Journal of Soil Science and Environmental Management",
-    "year": "2026",
-    "date": "2026-11-30",
-    "doi": "10.5897/jssem2015.0537",
-    "url": "https://doi.org/10.5897/jssem2015.0537",
+    "date": "2026-12-01",
+    "doi": "10.1016/j.ifset.2026.104781",
+    "url": "https://doi.org/10.1016/j.ifset.2026.104781",
     "abstract": "",
     "authors": [
-      "Bouraima Abdel-Kabirou",
-      "He Binghui",
-      "Zakari Sissou"
+      "Gongshuai Song",
+      "Tian Zhao",
+      "Zhen Xu",
+      "Fuping Zheng"
     ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20public%20building%20steps%20warm%20light%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "citations": 3,
+    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20food%20science%20laboratory%20packaging%20prototype%20cinematic%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Consumer Research",
+    "title": "The cross-cultural temporal neurodynamics of fairness: A developmental machine-learning neuroscience investigation.",
+    "journal": "Developmental Psychology",
+    "year": "2026",
+    "date": "2026-12-01",
+    "doi": "10.1037/dev0002103",
+    "url": "https://doi.org/10.1037/dev0002103",
+    "abstract": "",
+    "authors": [
+      "Jason Cowell",
+      "Chenyi Chen",
+      "Yawei Cheng",
+      "Justine Epinat-Duclos"
+    ],
+    "citations": 2,
+    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20quiet%20cafe%20table%20notebook%20coffee%20cinematic%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
     "field": "Urban Studies",
-    "title": "Toward a Taxonomy of Swarm Levels for Uncrewed Aircraft Systems Swarm",
-    "journal": "Journal of the Korean Society for Aeronautical & Space Sciences",
+    "title": "Voices from the city: Sentiment across public open space types in Hong Kong before and during COVID-19",
+    "journal": "Cities",
     "year": "2026",
-    "date": "2026-11-30",
-    "doi": "10.5139/jksas.2026.54.11.1283",
-    "url": "https://doi.org/10.5139/jksas.2026.54.11.1283",
+    "date": "2026-12-01",
+    "doi": "10.1016/j.cities.2026.107652",
+    "url": "https://doi.org/10.1016/j.cities.2026.107652",
     "abstract": "",
     "authors": [
-      "Dong-il You",
-      "Boreum Park",
-      "Chihoon Ahn",
-      "Seunghan Lim"
+      "Qian Yan",
+      "Sifan Cheng",
+      "Yunmi Park"
     ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20urban%20street%20architecture%20warm%20film%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "citations": 1,
+    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20city%20crosswalk%20neon%20rain%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Public Policy",
+    "title": "Transactional stress model of annoyance provocation among women onboard paratransit buses: Travel safety and satisfaction",
+    "journal": "African Transport Studies",
+    "year": "2026",
+    "date": "2026-12-01",
+    "doi": "10.1016/j.aftran.2025.100070",
+    "url": "https://doi.org/10.1016/j.aftran.2025.100070",
+    "abstract": "",
+    "authors": [
+      "Philip Kofi Alimo",
+      "Stephen Agyeman"
+    ],
+    "citations": 1,
+    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20government%20office%20window%20night%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Mental Health",
+    "title": "Risk of infection in ocrelizumab-treated adults with multiple sclerosis aged 55 years and older: a retrospective cohort study",
+    "journal": "The Lancet Regional Health - Americas",
+    "year": "2026",
+    "date": "2026-12-01",
+    "doi": "10.1016/j.lana.2026.101640",
+    "url": "https://doi.org/10.1016/j.lana.2026.101640",
+    "abstract": "",
+    "authors": [
+      "Seungwon Lee",
+      "Raphael Scheu",
+      "Nomin Enkhtsetseg",
+      "Justin Hill"
+    ],
+    "citations": 1,
+    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20therapy%20room%20soft%20window%20light%20cinematic%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Marketing",
+    "title": "Physical activity influences immunity with an assist from the gut microbiome",
+    "journal": "Journal of Sport and Health Science",
+    "year": "2026",
+    "date": "2026-12-01",
+    "doi": "10.1016/j.jshs.2025.101086",
+    "url": "https://doi.org/10.1016/j.jshs.2025.101086",
+    "abstract": "",
+    "authors": [
+      "David C. Nieman"
+    ],
+    "citations": 1,
+    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20brand%20packaging%20still%20life%20editorial%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
     "field": "Family Studies",
-    "title": "Three decades of democracy in South Africa: A critical reflection on progress, failures, and the road ahead – With a focus on Primary Health Care",
-    "journal": "South African Family Practice",
+    "title": "Three-Party Evolutionary Game Analysis on Logistics Sprawl Intervention and Mitigation Framework for Sustainable Urban Distribution",
+    "journal": "Journal of Urban Planning and Development",
     "year": "2026",
-    "date": "2026-11-30",
-    "doi": "10.4102/safp.v68i1.6404",
-    "url": "https://doi.org/10.4102/safp.v68i1.6404",
-    "abstract": "South Africa’s 1996 Constitution enshrined the right to health, yet 30 years later, Primary Health Care (PHC) remains fragmented and under-resourced. This paper critically reflects on democratic progress and governance failures shaping PHC delivery, arguing that PHC is the clearest measure of whether constitutional rights translate into tangible benefits. Institutional successes in judicial oversight, social grants and universal health policy have been undermined by governance failures including state capture, municipal dysfunction, corruption in health procurement and parliamentary accountability deficits. These failures manifest as medicine stock-outs, unsafe facilities and inadequate staffing, disproportionately affecting poor communities. Democracy is measured at the clinic door. Contribution: Essential reforms include establishing a centralised health procurement control framework, strengthening public participation in health facility governance, implementing a national health workforce plan, restoring municipal services to health facilities and adequately funding and empowering oversight bodies. Governance, not constitutional design, has failed; meaningful democratic renewal must prioritise accessible, quality PHC for all South Africans.",
+    "date": "2026-12-01",
+    "doi": "10.1061/jupddm.upeng-6343",
+    "url": "https://doi.org/10.1061/jupddm.upeng-6343",
+    "abstract": "Abstract Logistics sprawl exacerbates negative externalities arising from distribution activities and induces social welfare losses. Focusing on the phenomenon of logistics sprawl in large cities, this study constructs a three-party asymmetric evolutionary game model among distribution enterprises, the government, and the demand side. This model incorporates heterogeneous preferences for high-quality distribution services and varying willingness to pay additional premiums, and it is applied to analyze the stability of strategic evolution for each stakeholder and the entire logistics sprawl system. The study identifies that logistics sprawl is jointly influenced by two core factors: government intervention intensity and demand-side characteristics. Under different initial conditions, the system can converge to three distinct equilibrium states, which collectively reflect the interactive mechanism between policy tools, enterprise decisions, and market preferences in logistics sprawl governance. To mitigate social welfare losses, it is recommended that the government promptly establish intervention mechanisms, proactively implement intervention measures, increase penalties for distribution enterprises conducting peripheral sprawl operations and subsidies for those operating distribution centers in urban cores, and prioritize the improvement of social welfare and the maintenance of government reputation; meanwhile, it is recommended that the government effectively integrate the transformation and upgrading of logistics facilities with urban renewal initiatives to enhance the quality of distribution services. This research provides a theoretical framework for analyzing stakeholder interactions in logistics sprawl governance and offers actionable insights for policymakers to promote sustainable urban distribution systems.",
     "authors": [
-      "Duncan T. Ntuli",
-      "Thembelihle S. Ntuli"
+      "Zhenlin Wei",
+      "Chengju Liang",
+      "Bing Han",
+      "Cong Li"
     ],
     "citations": 0,
     "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20family%20table%20morning%20light%20documentary%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
-    "field": "Consumer Research",
-    "title": "The role of social stigma in suicidal thoughts, mental health, and academic engagement among individuals with gender dysphoria in Tabriz, Iran",
-    "journal": "International Journal of Psychology and Counselling",
-    "year": "2026",
-    "date": "2026-11-30",
-    "doi": "10.5897/ijpc2026.0731",
-    "url": "https://doi.org/10.5897/ijpc2026.0731",
-    "abstract": "",
-    "authors": [
-      "Soleimanifar Deniz",
-      "Mansouriyeh Nastaran"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20bookstore%20aisle%20human%20choice%20warm%20tungsten%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Mental Health",
-    "title": "The level of patient cooperation during radiological procedures: A single-center study",
-    "journal": "International Journal of Medicine and Medical Sciences",
-    "year": "2026",
-    "date": "2026-11-30",
-    "doi": "10.5897/ijmms2025.1524",
-    "url": "https://doi.org/10.5897/ijmms2025.1524",
-    "abstract": "",
-    "authors": [
-      "Chimuanya Ugwuanyi Daniel",
-      "Nmesomachukwu Makuochukwu Obinweogor",
-      "Chinasaokwu Ezemba Vivian"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20night%20clinic%20waiting%20room%20soft%20halation%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Food Industry / Science / Design",
-    "title": "Study on the bioactivity of chicken tenderloin protein bars and soy beverages enhanced with myofibrillar protein hydrolysates from Korean native cattle",
-    "journal": "Food and Life",
-    "year": "2026",
-    "date": "2026-11-30",
-    "doi": "10.5851/fl.2500003",
-    "url": "https://doi.org/10.5851/fl.2500003",
-    "abstract": "",
-    "authors": [
-      "Jin Soo Kim",
-      "Da Young Lee",
-      "Ermie Jr. Mariano",
-      "Jinmo Park"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?analog%20film%20food%20design%20studio%20labels%20menus%20soft%20halation%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
     "field": "Management",
-    "title": "Methodological rigor and research integrity in evidence synthesis for nursing",
-    "journal": "Journal of Korean Academy of Nursing",
+    "title": "Optimizing personalization in digital ads: modeling the trade-off between targeting breadth and creative depth across the marketing funnel",
+    "journal": "International Journal of Information Management Data Insights",
     "year": "2026",
-    "date": "2026-11-30",
-    "doi": "10.4040/jkan.26148",
-    "url": "https://doi.org/10.4040/jkan.26148",
+    "date": "2026-12-01",
+    "doi": "10.1016/j.jjimei.2026.100441",
+    "url": "https://doi.org/10.1016/j.jjimei.2026.100441",
     "abstract": "",
     "authors": [
-      "Jinkyung Park",
-      "Joohyun Chung"
+      "Ing․Petr Weinlich",
+      "Mgr․Tereza Semerádová"
     ],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?analog%20film%20workplace%20notebook%20strategy%20soft%20halation%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20meeting%20room%20afternoon%20light%20editorial%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   }
 ]
