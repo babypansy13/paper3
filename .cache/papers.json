@@ -1,52 +1,21 @@
 [
   {
     "field": "Psychology",
-    "title": "“Play is the language children master” – health-care professionals’ perceptions of play in strengthening children’s participation rights",
-    "journal": "International Journal of Human Rights in Healthcare",
+    "title": "Acoustic tumour paint for real-time imaging, surgical guidance and recurrence monitoring of brain tumours with ultrasound",
+    "journal": "Nature Biomedical Engineering",
     "year": "2026",
     "date": "2026-12-04",
-    "doi": "10.1108/ijhrh-03-2026-0012",
-    "url": "https://doi.org/10.1108/ijhrh-03-2026-0012",
-    "abstract": "Purpose The purpose of this study is to describe how health-care professionals in Chile understand the role of the right to play in strengthening children’s meaningful participation and active engagement in health care. Design/methodology/approach This is a qualitative, exploratory study. Data were collected through 34 semi-structured interviews with health-care professionals and analysed using thematic analysis. Findings The study finds that health-care providers perceive play as a way to convey medical information in a child-friendly manner. Professionals also reported that play appeared to help young patients express concerns, fears and embodied experiences, which may reinforce their participation and protection rights in health-care settings. Finally, professionals described play as a practice through which they work towards obtaining paediatric patients’ assent by helping children understand their condition, grasp medical information, demonstrate understanding and agree to medical procedures. Research limitations/implications At this stage of the research, the authors have explored the topic only from the perspective of adult health-care professionals; the findings therefore reflect professionals’ perceptions of play rather than children’s own accounts. The study was not designed with a focus on a specific age group, nor did it centre on children with special educational needs and disabilities. Future studies need to engage children directly – across the full paediatric age range, and including children with disabilities or additional support needs – in participatory research. Practical implications Consistent with the children’s rights framework, the authors endorse the broader, more systematic incorporation of play-based participation strategies into paediatric decision-making. In particular, child life specialist or play specialist roles should be more widely implemented, particularly in Chile, with relevant training extended to other health-care professionals. However, the participatory use of play in clinical care should complement, not replace, children’s right to play freely, as a valuable activity in its own right, independent of any clinical or communicative purpose it may also serve. Social implications Integrating play into medical settings can support children’s meaningful engagement in their own care, foster the development of coping strategies and help young patients to make sense of their illness experience more broadly. In Chilean clinical settings, where children’s participation rights remain underrecognised, play can also help position children as active participants in their care. Originality/value This study’s original value lies in interpreting hospital play practices within the context of children’s participatory rights. Specifically, the study reads health professionals’ uses of play – to foster communication with children, soothe their anxiety, prepare them for upcoming procedures, encourage their cooperation and obtain paediatric assent – as rights-based procedures. The additional contribution of this study lies in providing qualitative evidence from a Chilean hospital setting, a Latin American context underrepresented in the literature.",
+    "doi": "10.1038/s41551-026-01851-z",
+    "url": "https://doi.org/10.1038/s41551-026-01851-z",
+    "abstract": "Abstract The rapid growth, invasiveness and resistance to treatment of glioblastoma multiforme (GBM) underscore the urgent need for improved diagnostics and therapies. Current surgical practice is limited by challenges with intraoperative imaging, while recurrence monitoring requires highly sensitive and accurate but expensive magnetic resonance or nuclear imaging scans. Here we introduce ‘acoustic tumour paint’, an approach to labelling brain tumours for imaging using ultrasound, a widely accessible, real-time and cost-effective imaging modality. We show that gas vesicles (GVs)—natural air-filled protein nanostructures—preferentially accumulate in brain tumours following systemic administration in syngeneic and xenograft mouse models of GBM. This enables real-time tumour visualization during surgery and postoperative monitoring of recurrence. We characterize GV uptake and clearance within tumours and support clinical translatability by documenting non-toxic repeated administration. We also demonstrate the potential for postoperative monitoring in humans by imaging GVs through both an intact human skull segment and a skull prosthesis approved by the US Food and Drug Administration. Acoustic tumour paint has the potential to enhance diagnostic accuracy, improve surgical outcomes and expand access to postoperative monitoring, ultimately contributing to extended survival in patients with GBM.",
     "authors": [
-      "Aleksandra Głos",
-      "Lilian Sanhueza Díaz",
-      "Paulina Ramos Vergara"
+      "George H. Daghlian",
+      "Claire Rabut",
+      "Pierina Barturen-Larrea",
+      "Hongyi Richard Li"
     ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?analog%20film%20portrait%20silhouette%20warm%20halation%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Marketing",
-    "title": "“Mathematics of Dreams”: Chance as the Author’s Mechanism of Prophetic Premonitions of the Hero in V. Nabokov’s Novel “Glory”",
-    "journal": "Izvestia Ural Federal University Journal Series 1. Issues in Education, Science and Culture",
-    "year": "2026",
-    "date": "2026-12-04",
-    "doi": "10.15826/izv1.2026.32.4.061",
-    "url": "https://doi.org/10.15826/izv1.2026.32.4.061",
-    "abstract": "The article examines randomness as a structure-forming element of V. Nabokov’s poetics based on the novel “Glory” (1932). The aim is to identify the functional specifics of randomness as a narrative mechanism linking the event plan with the metaphysical intuitions of the hero. The methodology combines hermeneutical, structural-semiotic and narrative approaches. The theoretical basis consists of the concepts of synthesis of acmeistic and symbolist principles (B. Averin, M. Shrayer) and the tradition of considering chance as a manifestation of “otherworldliness” and the use of game poetics (V. Alexandrov, B. Boyd, A. Dolinin). The analysis of cross-cutting images and the change of narrative optics shows that in Martin’s perception, randomness intrudes as something unforeseen, the ability to “feel” allows one to sense the hidden pattern of events, but the hero remains in a state of pre-understanding. At the author’s level, there is no randomness: the world is governed by the logic of a “patterned” design. The hero, unable to realize his creative potential in words, transposes his sad act (crossing the border), which turns out to be a natural pattern of his fate.",
-    "authors": [
-      "Victoria V. Antonovich",
-      "Marina A. Khatyamova"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20neon%20storefront%20retail%20window%20film%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Consumer Research",
-    "title": "“I feel what you feel” — Climate emotions and distress in families",
-    "journal": "Global Environmental Psychology",
-    "year": "2026",
-    "date": "2026-12-04",
-    "doi": "10.5964/gep.16229",
-    "url": "https://doi.org/10.5964/gep.16229",
-    "abstract": "The majority of young people report various emotions in relation to the climate crisis, with some even expressing climate distress. While it is likely that parents and caregivers shape how children and adolescents experience the climate crisis, the exact nature of these relations remains unknown. In our study, we hypothesized to find associations between parent and child climate emotions and climate distress, as well as correlations with child age. We conducted an online survey with N = 131 German parents of children aged 6 to 17 years, measuring sociodemographic variables, parent and child climate emotions (sadness, anger, and fear), and climate distress. Using an Actor-Partner Interdependence model, we found that climate emotions and climate distress were positively correlated between parents and children. In both parents and children, climate emotions predicted climate distress intra-, but not interpersonally. Child age was negatively related to parent climate emotions and distress but was not significantly associated with child climate emotions and distress. These results highlight the importance of studying child and adolescent climate emotions in their social context, by considering the role and experiences of parents and caregivers.",
-    "authors": [
-      "Nora Spirkl",
-      "Julia Asbrand"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?film%20photography%20hands%20holding%20everyday%20objects%20soft%20halation%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "citations": 1,
+    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20night%20desk%20lamp%20notebook%20soft%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
     "field": "Family Studies",
@@ -65,84 +34,119 @@
     "image": "https://source.unsplash.com/1200x800/?analog%20film%20wedding%20ritual%20warm%20halation%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
-    "field": "Urban Studies",
-    "title": "Where’s Cheung?",
-    "journal": "Man and the Economy",
+    "field": "Consumer Research",
+    "title": "When Work Hurts Home: Dyadic Coping as a Psychological Buffer Against Workplace Bullying Spillover",
+    "journal": "Human Affairs",
     "year": "2026",
     "date": "2026-12-04",
-    "doi": "10.1515/me-2026-3007",
-    "url": "https://doi.org/10.1515/me-2026-3007",
-    "abstract": "Abstract Like Coase, Cheung’s contributions to the understanding of environmental problems and policy have largely been ignored because they both focus attention on tradeoffs rather than solutions. For Coase the tradeoff is between who has what rights which, in turn, identifies who bears costs which are always reciprocal. Following Coase, Cheung continues the tradeoff focus and elucidates the tradeoffs in the context of the “structure of the contract.” Once seen through Coase’s and Cheung’s lenses, the term “externality” becomes vague, arbitrary, and ad hoc, and therefore should be discarded entirely.",
+    "doi": "10.1515/humaff-2026-0075",
+    "url": "https://doi.org/10.1515/humaff-2026-0075",
+    "abstract": "Abstract This article synthesizes evidence on the interpersonal transmission of Workplace bullying effects on partners and highlights dyadic coping as a buffering mechanism for diminishing its detrimental outcomes. First, the findings revealed that WPB consistently predicts adverse partner outcomes through spillover (work-family conflict) and crossover (displaced aggression) mechanisms. Second, the resource loss experienced by the bullied partner can be offset by positive dyadic coping. While existing frameworks address individual coping strategies, few consider relational dynamics within couples. This review introduces the Dyadic Stress Integration framework to highlight how partners can collectively buffer WPB spillover and crossover effects. Dyadic coping is a promising moderator, which, with positive strategies (joint problem-solving, emotional validation) is likely to buffer negative effects. Negative dyadic coping (hostile, withdrawal) could exacerbate strain; and cultural context and occupational setting influence these dynamics. The article, thus, highlights organizations’ need to recognize WPB’s extended costs to employee partners and families, the value of incorporating partner support in employee assistance programs, and the importance of training supervisors to identify work-family spillover signs.",
     "authors": [
-      "Terry L. Anderson"
+      "Mridul M",
+      "Aditi Sharma",
+      "Ashwani Mohan"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?film%20photography%20hands%20holding%20everyday%20objects%20soft%20halation%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Urban Studies",
+    "title": "Walking the City: Urban Walking as a Cinematographic Practice in Woody Allen’s Cinema",
+    "journal": "Proceedings of the international conference on CHANGING CITIES: “Spatial, Design, Landscape, Heritage and Socio- Economic dimensions",
+    "year": "2026",
+    "date": "2026-12-04",
+    "doi": "10.12681/morf.10206",
+    "url": "https://doi.org/10.12681/morf.10206",
+    "abstract": "This paper examines the role of urban walking in the construction of urban narratives in Woody Allen’s cinema. It argues that walking functions not merely as a transitional movement between scenes but as a constitutive cinematographic practice through which urban space acquires narrative agency. In Allen’s films, the city often exceeds its role as a physical setting and becomes an active participant in the unfolding of the plot, shaping characters, relationships, and narrative rhythms. Drawing on urban theory, narrative approaches to space, and psychogeography, the study conceptualizes walking as an everyday spatial practice through which the physical city becomes intertwined with memory, emotion, and subjective experience. From this perspective, walking is understood as a way of “writing” the city through movement, encounters, and rhythms, revealing the affective dimensions of urban space. Methodologically, the paper examines a selection of Woody Allen’s films through a qualitative psychogeographic framework operating on three interconnected dimensions: rhythm (temporal experience), street (spatial experience), and relations among characters, space, and plot (bodily experience). The analysis demonstrates that walking scenes function as moments of introspection, negotiation, and existential reflection while simultaneously constructing the city as a lived and meaningful environment. By foregrounding urban walking as a cinematographic practice, the study contributes to discussions on urban representation, narrative space, and the relationship between cinema and the city. It suggests that walking provides a productive lens through which urban space can be understood as a dynamic and narrative-producing entity shaped by everyday spatial practices.",
+    "authors": [
+      "Yasemin İlkay"
     ],
     "citations": 0,
     "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20city%20crosswalk%20neon%20rain%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
-    "field": "Public Policy",
-    "title": "The mandate–capacity gap in local digital government: anchored IT governance for resource-constrained municipalities",
-    "journal": "Transforming Government: People, Process and Policy",
-    "year": "2026",
-    "date": "2026-12-04",
-    "doi": "10.1108/tg-06-2026-0312",
-    "url": "https://doi.org/10.1108/tg-06-2026-0312",
-    "abstract": "Purpose This study aims to examine the mandate–capacity gap in local digital government, in which resource-constrained municipalities may demonstrate visible compliance with digital government mandates while having limited internal IT governance capability to sustain digital transformation. Design/methodology/approach The study uses an exploratory, diagnostic multiple-case design involving three municipalities in Atlántico, Colombia (Galapa, Malambo and Puerto Colombia). A mixed-methods approach combines a COBIT 2019 process capability assessment informed by ISO/IEC 33020:2019 and 2024 Digital Government Index (IGD) scores with qualitative evidence from municipal documents and 12 semi-structured interviews conducted in late 2024 and early 2025. Findings Galapa and Puerto Colombia score highly on transparency and digital-culture indicators, while Malambo scores lower across most components. Under the rating rule applied, 34 of 40 processes (29 of them screened) remain at Level 0 in each municipality, including all implementation, service delivery and monitoring processes. One plausible interpretation is institutional decoupling of visible digital forms from operational capability; resource, competence and outsourcing constraints also fit the evidence and the design does not allow these explanations to be ranked. Practical implications The study proposes a preliminary anchored IT governance framework that embeds seven priority COBIT 2019 processes in Colombia’s existing management (MIPG) and internal control (MECI) models and may help municipalities strengthen IT governance without creating parallel structures, pending empirical validation. Originality/value The study provides exploratory diagnostic evidence on IT governance capability gaps in resource-constrained municipalities and a preliminary design, not yet empirically validated, that anchors IT governance in existing compliance and control routines.",
-    "authors": [
-      "Omar Gutiérrez Acosta",
-      "Israel Escobar",
-      "Marina Ortencia Charris Melendez"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?documentary%20street%20policy%20urban%20people%20analog%20film%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Food Industry / Science / Design",
-    "title": "Stakeholder recognition without influence: CSR participation, stakeholder salience and symbolic violence in organisational governance",
-    "journal": "International Journal of Ethics and Systems",
-    "year": "2026",
-    "date": "2026-12-04",
-    "doi": "10.1108/ijoes-07-2026-0514",
-    "url": "https://doi.org/10.1108/ijoes-07-2026-0514",
-    "abstract": "Purpose Stakeholder salience theory explains how managers prioritise stakeholder claims according to power, legitimacy and urgency. However, stakeholder recognition does not necessarily translate into equivalent influence over organisational decision-making. This study aims to examine how corporate social responsibility (CSR) participation practices shape the relationship between stakeholder recognition and stakeholder influence, and how participation boundaries become legitimised and reproduced within organisational governance. Design/methodology/approach An interpretive qualitative case study was conducted in a large export-oriented apparel manufacturer in Sri Lanka. Data were generated through semi-structured interviews with 11 organisational members, supported by nonparticipant observation, organisational documents and field notes. Data were analysed abductively using coding logic informed by the Gioia methodology. Stakeholder salience provided the primary theoretical anchor, while Bourdieu’s concepts of symbolic capital and symbolic violence provided a complementary interpretive lens. Findings The findings show that CSR participation recognised employees as valued stakeholders while their influence over consequential organisational decisions remained bounded. Employees could participate in welfare, recreational and selected operational activities, but management retained substantial authority over organisational priorities and consequential issues. Managerial authority was experienced as legitimate within established participation arrangements, while employees adapted their voice to recognised participation boundaries. The analysis distinguishes symbolic processes of legitimation from coercive organisational power. Originality/value The study extends stakeholder salience research by distinguishing stakeholder recognition from stakeholder influence. It contributes to stakeholder governance by showing how formal CSR participation can coexist with differentiated stakeholder influence. It also brings a Bourdieusian perspective to stakeholder research by explaining how participation boundaries may become legitimised and reproduced. The study conceptualises stakeholder salience construction as a processual extension linking stakeholder recognition, participation boundaries and consequential influence.",
-    "authors": [
-      "Nayomi De Peiris",
-      "Gayani Samarakoon"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20restaurant%20counter%20food%20industry%20tungsten%20film%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
     "field": "Mental Health",
-    "title": "Retrospective evaluation of mechanical hysteroscopic tissue removal for fibroids, polyps and retained products of conception in patients undergoing infertility treatment",
-    "journal": "Journal of the Colleges of Medicine of South Africa",
+    "title": "Vesicle transport-related molecular subtypes and a prognostic signature in esophageal cancer: A retrospective transcriptomic analysis",
+    "journal": "World Journal of Gastrointestinal Oncology",
     "year": "2026",
     "date": "2026-12-04",
-    "doi": "10.4102/jcmsa.v4i1.407",
-    "url": "https://doi.org/10.4102/jcmsa.v4i1.407",
-    "abstract": "Background: Data on indication-specific mechanical hysteroscopic tissue removal (MHTR) outcomes in African infertility settings are limited. Methods: We conducted a retrospective cohort study of consecutive unique women undergoing infertility treatment who had MHTR for fibroids, endometrial polyps or retained products of conception (RPOC) at a private Johannesburg fertility clinic from 04 June 2019 to 22 February 2023. Complications and repeat hysteroscopy were analysed as distinct endpoints. Results: Among 330 eligible women, indications were polyps 132 (40.0%), fibroids 113 (34.2%) and RPOC 85 (25.8%). No incomplete or abandoned index procedure was documented. Intraoperative and postoperative complications each occurred in 6/330 procedures (1.8%; 95% confidence interval [CI]: 0.8–3.9; Fisher-Freeman-Halton p = 0.512 and p = 0.768). Repeat hysteroscopy occurred in 75/330 women (22.7%; 95% CI: 18.5–27.5) and differed by indication (p = 0.005). Polyp indication had lower adjusted odds of repeat hysteroscopy than fibroids (adjusted odds ratio [aOR]: 0.36, 95% CI: 0.19–0.70; p = 0.002). Documented pregnancy occurred in 155/330 women (47.0%; 95% CI: 41.7–52.4), a crude proportion from available records. Conclusion: Mechanical hysteroscopic tissue removal showed low perioperative morbidity and indication-specific repeat-intervention burden. Pregnancy findings were encouraging but should not be interpreted as cumulative incidence because follow-up time and active conception-attempt status were unavailable. Contribution: This study provides South African indication-stratified MHTR outcome data and supports separate reporting of safety events and repeat interventions in fertility-preserving hysteroscopy.",
+    "doi": "10.4251/wjgo.125946",
+    "url": "https://doi.org/10.4251/wjgo.125946",
+    "abstract": "",
     "authors": [
-      "Rebonethato Lesupi",
-      "Lawrence Gobetz",
-      "Robert Nyakoe",
-      "Bongi Rubushe-Ngwenya"
+      "Jia-Nan Hu",
+      "Cheng-Cheng Li",
+      "Si-Jie Ding",
+      "Xiao Lou"
     ],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20night%20clinic%20waiting%20room%20soft%20halation%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20hospital%20corridor%20quiet%20warm%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
     "field": "Management",
-    "title": "How to leverage an AI-powered chatbot in crisis communication: exploring anthropomorphism, communication style and schema congruity of a chatbot design",
-    "journal": "Journal of Communication Management",
+    "title": "Towards Responsible AI in Recruitment: A PRISMA-Based Systematic Literature Review of Explainability, Fairness, Bias Mitigation, and Human-in-the-Loop Intervention",
+    "journal": "International Research Journal on Advanced Engineering and Management (IRJAEM)",
     "year": "2026",
     "date": "2026-12-04",
-    "doi": "10.1108/jcom-08-2025-0186",
-    "url": "https://doi.org/10.1108/jcom-08-2025-0186",
-    "abstract": "Purpose This study aims to investigate how an organization's chatbot design influences the public's crisis response. Design/methodology/approach A 2 (Anthropomorphic appearance: High vs. Low) X 2 (Communication Style: Informal vs. Formal) X 2 (Schema congruity: Congruent effect vs. Incongruent effect) between-subjects online experiment was conducted. Findings The results showed that the congruency effect moderated the chatbot appearance design regarding attitude toward the organization and communication style regarding behavioral intention toward the organization. The findings also revealed that the congruency effect moderates the interplay of chatbot anthropomorphic design and communication style regarding attitude toward the organization. Under a congruent condition, an informal communication style brings up the effect of low anthropomorphic chatbot to a similar level of high anthropomorphic chatbot regarding the attitude toward the organization. Furthermore, this study found that social presence mediated the effect between chatbot communication style and the public's evaluation of crisis response, indicating the vital role of informal communication in chatbot design. Originality/value This study is among the first to examine the congruency effect in chatbot design and live interaction with participants.",
+    "doi": "10.47392/irjaem.2026.0419",
+    "url": "https://doi.org/10.47392/irjaem.2026.0419",
+    "abstract": "Artificial intelligence (AI) increasingly supports sourcing, résumé screening, candidate ranking, assessment and personnel selection. While these systems offer scalability and efficiency, they raise concerns about discriminatory outcomes, opacity, validity, candidate agency and accountability. This review synthesizes research on responsible AI-enabled recruitment, focusing on fairness, bias mitigation, explainability, applicant reactions, governance and meaningful human-in-the-loop (HITL) intervention. OpenAlex exports retrieved on 10 November 2026 contained 11,023 records; post-export filtering for 2020–2026 and duplicate identification yielded 8,184 unique records. Machine-assisted classification and prioritisation produced a comparative pool from which 65 records were curated for descriptive bibliometric and thematic analysis. The comparative sample is not represented as the final PRISMA inclusion count for the complete search pool because full-pool human screening and adjudication were not reconciled. Findings show that fairness and bias mitigation dominate the selected evidence, while explainability, applicant trust, human oversight, assessment validity and governance are connected but unevenly represented. Fairness interventions and explanations do not independently guarantee responsible outcomes; human review can also fail when reviewers lack competence, evidence, time or authority. The review proposes the Human-Centered Responsible AI Recruitment Framework (HCR-AIR), integrating data and process integrity, fairness assessment, explainable AI, meaningful human intervention, accountable decisions and applicant redress, and continuous monitoring. HCR-AIR is a conceptual framework requiring empirical validation.",
     "authors": [
-      "Sining Kong"
+      "Prakash Upadhyay",
+      "Neha Pradhan",
+      "Sam Hope",
+      "Manisha Sahay"
     ],
     "citations": 0,
     "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20meeting%20room%20afternoon%20light%20editorial%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Public Policy",
+    "title": "The development of a standardised toolkit for commissioner oversight visits into specialist learning disability and autism inpatient settings in England",
+    "journal": "Tizard Learning Disability Review",
+    "year": "2026",
+    "date": "2026-12-04",
+    "doi": "10.1108/tldr-02-2026-0012",
+    "url": "https://doi.org/10.1108/tldr-02-2026-0012",
+    "abstract": "Purpose The purpose of the research was to develop and pilot a standardised pro-forma toolkit for use by staff undertaking commissioner oversight visits into specialist inpatient settings for people with learning disabilities and autistic people in England. Design/methodology/approach Study one consisted of the development of a standardised pro-forma toolkit based on recommendations from focus group research with twelve staff from NHS ICBs across the South East of England. Study two used a mixed-methods cohort design, consisting of a small pilot evaluation of the toolkit in which four NHS staff were asked to use the toolkit across three consecutive oversight visits with a sample of inpatients from their caseloads. Findings Study one: The Commissioner Oversight Visit Toolkit (COV-T) was developed to facilitate commissioner oversight of quality of service provision, quality of care and treatment, patient well-being and patient safety. Study two: The pilot evaluation of the COV-T indicated it allowed for regular oversight of quality-of-service provision, quality of care, patient well-being and patient safety. However, capacity, capability and wider systemic barriers were found to impact its future viability, resulting in the production of two revised toolkits. Originality/value This is the first piece of research to produce practice- and policy-informed toolkits for use by NHS staff responsible for implementing oversight arrangements for people with learning disabilities and autistic people in specialist inpatient settings in England.",
+    "authors": [
+      "Magali Barnoux",
+      "Sian Jackett",
+      "Jill Bradshaw"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20public%20building%20steps%20warm%20light%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Marketing",
+    "title": "The context of consistency: How the review environment shapes the performance effect of topic consistency",
+    "journal": "Marketing Letters",
+    "year": "2026",
+    "date": "2026-12-04",
+    "doi": "10.1007/s11002-026-09846-1",
+    "url": "https://doi.org/10.1007/s11002-026-09846-1",
+    "abstract": "Abstract Online reviews support consumers’ decision-making before they purchase products. Previous research links review counts and ratings to performance, but how recurring topics relate to performance across review environments remains unclear. Using 443,199 listing–time observations from 14 US cities, we examine topic consistency across guest reviews of the same Airbnb listing. First, consistency was positively associated with a review-implied revenue proxy. This association was stronger at higher displayed cumulative review volumes after adjusting for within-window review counts, although the moderation depended on count and copula specifications. Furthermore, contrary to our initial encoding-ease prediction, the copula-corrected models showed a weaker association for long, difficult reviews; this pattern was not consistently replicated with calendar availability outcomes or fixed review counts. In addition, positive moderation by review valence was not consistently supported. These findings extend research on topic consistency to agreement among guests and distinguish displayed review volume from counts used to measure consistency.",
+    "authors": [
+      "Tomoki Hayata"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?editorial%20product%20shelf%20soft%20halation%20analog%20film%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Food Industry / Science / Design",
+    "title": "Modulation of fermentation metabolites and quality attributes of buffalo yogurts by Lactiplantibacillus plantarum AA1-2 and inulin during storage",
+    "journal": "Journal of Food Science and Technology",
+    "year": "2026",
+    "date": "2026-12-04",
+    "doi": "10.1007/s13197-026-07001-2",
+    "url": "https://doi.org/10.1007/s13197-026-07001-2",
+    "abstract": "",
+    "authors": [
+      "Gözde Yaşar Topbaş",
+      "Gülden Başyiğit Kılıç"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20food%20science%20laboratory%20packaging%20prototype%20cinematic%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   }
 ]
