@@ -1,156 +1,149 @@
 [
   {
-    "field": "Food Industry / Science / Design",
-    "title": "Who designs better? Host-country programme development versus home-institution curriculum transfer in transnational higher education",
-    "journal": "Quality Assurance in Education",
+    "field": "Consumer Research",
+    "title": "Widely tunable wavelength-swept mode-locked laser beyond 2 μ m",
+    "journal": "Photonics Research",
     "year": "2026",
-    "date": "2026-12-14",
-    "doi": "10.1108/qae-04-2026-0149",
-    "url": "https://doi.org/10.1108/qae-04-2026-0149",
-    "abstract": "Purpose This paper aims to examine how home-institution and host-country governance shape programme development and the conditions under which regulation may contribute to quality enhancement in transnational education. Design/methodology/approach An interpretivist documentary comparison, supplemented by reflective practitioner inquiry, examines transferred tourism and locally developed events programmes within one institution in Qatar. Five analytical dimensions distinguish requirements, documented activity and educational outcomes. Findings The records show different approval responsibilities and routes for incorporating contextual evidence. They also show academic staff adapting, designing and monitoring provision in both pathways. More extensive approval documentation does not establish better implementation, representative consultation or superior outcomes. Regulatory value depends on evidence quality, academic judgement and subsequent review. Research limitations/implications Unequal documentation, different programme maturities, unverified consultation representativeness and the absence of independent comparative outcome evaluation restrict inference. Findings cannot isolate governance effects or establish general applicability across disciplines. Practical implications A proposed Dual Governance Quality Enhancement Model connects standards assurance, contextual relevance and governed autonomy through academic agency. It requires contextual adaptation and independent evaluation. Originality/value The study specifies the distinction between regulatory requirements and their educational enactment, identifying conditional mechanisms for quality enhancement rather than ranking national systems.",
+    "date": "2026-12-16",
+    "doi": "10.1364/prj.612602",
+    "url": "https://www.semanticscholar.org/paper/8739298ac147afcf0d754828727108cbf64c9237",
+    "abstract": "Wavelength-swept lasers combine narrow instantaneous bandwidths with rapid, continuous tuning over broad spectral ranges, enabling diverse applications including spectroscopy, ranging, and optical coherence tomography. However, to date, such sources have been confined to fiber- and semiconductor-based platforms in the 1–2 μm near-infrared region. Here, we demonstrate an electrically controlled wavelength-swept laser beyond 2 μm by implementing the dispersion tuning technique in a free-space Cr:ZnS laser. The laser achieves a total tuning span of 380 nm across two bands in 2.0–2.5 μm, while maintaining a spectral width of 0.2–0.3 nm (0.4 - 0.6 cm −1 , 14–20 GHz) at sweep speeds up to 2×10 5 nm/s. A maximum sweep rate of 100 kScans/s is also achieved over a 120 nm range, corresponding to an equivalent tuning speed of 1.2×10 7 nm/s. As a proof of concept, we demonstrate vibrational absorption spectroscopy on ammonia gas spanning 77 nm (160 cm −1 ) in 1 ms using a single-pixel detector. This work translates the electrically controlled dispersion tuning technique to a free-space bulk solid-state platform and provides a route to high-speed wavelength-swept sources in spectral regions from the visible to the mid-infrared.",
     "authors": [
-      "Ali Abdallah",
-      "Ivan Ninov"
+      "Zhe-Yuan Zhang",
+      "Wen-Qing Song",
+      "X. Bu",
+      "Ikki Morichika"
     ],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20food%20science%20laboratory%20packaging%20prototype%20cinematic%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Urban Studies",
-    "title": "Whistleblowing by Public Servants in Japan: A Survey Experiment",
-    "journal": "Asian Journal of Law and Economics",
-    "year": "2026",
-    "date": "2026-12-14",
-    "doi": "10.1515/ajle-2026-0048",
-    "url": "https://doi.org/10.1515/ajle-2026-0048",
-    "abstract": "Abstract We conducted a survey experiment to examine factors that influence willingness to report workplace wrongdoing in Japan, focusing primarily on public servants and including private-sector employees as a comparison group. Despite whistleblower protection and, for public servants, the statutory obligation to file an accusation, internal reporting often falls short in practice. We surveyed 1,280 public servants and 400 private-sector employees, randomly assigning scenarios involving unauthorized side jobs or embezzlement and eliciting reporting intentions when first asked and again when colleagues and supervisors advised silence. Public servants were more likely to report than private-sector employees, and embezzlement drew higher reporting intentions than unauthorized side jobs. In the embezzlement scenario, women public servants were more likely than men public servants to abandon reporting after colleagues’ advice. Among public servants in the embezzlement scenario who declined to report at the outset or abandoned reporting after discouragement, information about the accusation obligation increased willingness to switch to reporting more than whistleblower-protection information did.",
-    "authors": [
-      "Daisuke Mori",
-      "Tomokazu Nomura",
-      "Yoshiki Takeda"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20concrete%20housing%20city%20morning%20cinematic%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20editorial%20still%20life%20personal%20objects%20warm%20morning%20light%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
     "field": "Marketing",
-    "title": "When sensory words do different work: taste, visual language, and diagnosticity in Xiaohongshu restaurant marketing",
-    "journal": "Asia Pacific Journal of Marketing and Logistics",
+    "title": "When more AI backfires: threshold dynamics in services marketing curriculum design",
+    "journal": "Journal of Services Marketing",
     "year": "2026",
-    "date": "2026-12-14",
-    "doi": "10.1108/apjml-07-2026-1897",
-    "url": "https://doi.org/10.1108/apjml-07-2026-1897",
-    "abstract": "Purpose This study examines whether taste- and visual-focused sensory language play different roles in image-rich restaurant marketing and whether perceived diagnosticity helps explain their different consumer consequences. Design/methodology/approach Study 1 analyzes 4,900 unique Xiaohongshu posts about 25 Macau Michelin restaurants, with the broader 6,997-record retrieval corpus retained for robustness analyses. Study 2a uses a primary analytic sample of 298 participants, whereas Study 2b uses 292 participants after participant-level screening and cross-study overlap checks. Both experiments compare taste- and visual-focused copy and test perceived diagnosticity as a mediator of restaurant appeal. Findings The apparent taste-language advantage in Study 1 disappeared after conservative duplicate handling and full adjustment, whereas visual language retained stable negative conditional associations with likes, favorites, and comments. In both experiments, taste-focused copy increased perceived diagnosticity relative to visual-focused copy and produced positive indirect effects on restaurant appeal. Study 2b also showed a negative residual direct path alongside the positive indirect effect, indicating that the diagnosticity benefit coexisted with an opposing residual association. Originality/value Rather than treating sensory language as a unitary vividness cue, this study separates modality-specific language effects and shows that platform engagement and experimentally observed diagnosticity need not follow the same pattern. The findings position perceived diagnosticity as a useful mechanism for understanding why different forms of sensory wording can produce different consumer responses in image-rich social media.",
+    "date": "2026-12-16",
+    "doi": "10.1108/jsm-11-2025-0832",
+    "url": "https://doi.org/10.1108/jsm-11-2025-0832",
+    "abstract": "Purpose This study aims to examine how AI integration within services marketing curricula influences student readiness for artificial intelligence (AI)-augmented service work. Rather than assuming that increased AI exposure linearly enhances preparedness, this study theorise a threshold dynamic in which benefits diminish and eventually reverse when automation becomes excessive. Design/methodology/approach A two-study, multi-method design is used. Study 1 uses natural language processing (NLP)-derived indicators from student reflections, discussion forums and evaluation comments within a staggered-adoption event-study difference-in-differences framework. Study 2 uses a dynamic panel estimated via Blundell–Bond system generalised method of moments (GMM) to model temporal dependence, identify trust as the mediating mechanism and test the moderating roles of humanness cues and learner co-creation. Findings Results reveal a clear inverted-U pattern: moderate AI infusion enhances readiness, while higher levels reduce trust, perceived agency and engagement. Humanness cues and co-creation shift the threshold upward and soften decline, and the turning point arises earlier in credence-like courses where interpretive ambiguity is greater. Originality/value The study challenges the prevailing “more-AI-is-better” assumption and establishes a relational model of AI-enabled learning, demonstrating that readiness depends not only on technological exposure but on the preservation of trust, interpretability and learner agency.",
     "authors": [
-      "Yanmin Song",
-      "Hongming Zhang",
-      "Lei Zheng",
-      "Shuxiang You"
+      "Duy Phan Khanh",
+      "Ngô Cao Nghĩa"
     ],
     "citations": 0,
     "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20neon%20storefront%20retail%20window%20film%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
-    "field": "Consumer Research",
-    "title": "When being left alone helps: relational and resource boundary conditions of supervisor neglect",
-    "journal": "Journal of Managerial Psychology",
-    "year": "2026",
-    "date": "2026-12-14",
-    "doi": "10.1108/jmp-04-2026-0522",
-    "url": "https://doi.org/10.1108/jmp-04-2026-0522",
-    "abstract": "Purpose This study challenges the prevailing assumption that supervisor neglect is uniformly detrimental to employees by examining the conditions under which neglect may be less harmful, or even beneficial. Design/methodology/approach Data were gathered through a three-wave survey with 404 full-time employees from various occupations in the southeastern USA. Moderated hierarchical regression tested the hypothesized three-way interaction, controlling for demographics, organizational tenure, supervisor tenure and affectivity. Findings Results showed a three-way interaction between supervisor neglect, liking and resource availability across outcomes. Employees with low supervisor liking but high resources saw improved satisfaction, performance and vigor with increased neglect, while mood stayed stable. This suggests that supervisor neglect is not always harmful and may benefit resource-rich employees lacking strong relational ties. Practical implications Organizations should continue efforts to minimize harmful supervisory disengagement while fostering employee resources and autonomy. Supporting resource development and employee enactment may help sustain performance and well-being in low-supervision environments. Originality/value Our research offers a new perspective on supervisor neglect by moving beyond a deficit-based view to identify instances in which neglect can be neutral or even beneficial. We include relational (e.g. liking) and organizational (e.g. resources) factors in a three-way model, enriching theories of leadership absence, autonomy and resource substitution. This study questions linear assumptions and supports the idea that too much of a good thing can be harmful. Our findings provide a refined, contingency-based understanding of when less supervision may boost, rather than hinder, employee contribution and well-being.",
-    "authors": [
-      "Destiny Cole",
-      "Wayne Hochwarter",
-      "C. Darren Brooks",
-      "Abdul Karim Khan"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20bookstore%20aisle%20human%20choice%20warm%20tungsten%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Family Studies",
-    "title": "Voiding Dysfunction Post-Anti-Incontinence Surgery: Predictors & Outcomes",
-    "journal": "Journal of Family and Reproductive Health",
-    "year": "2026",
-    "date": "2026-12-14",
-    "doi": "10.18502/jfrh.v20i3.23427",
-    "url": "https://doi.org/10.18502/jfrh.v20i3.23427",
-    "abstract": "Objective: This study assesses how common, what predicts, and the patient-reported outcomes of both acute and delayed voiding dysfunction consequent to anti-incontinence surgeries in females with SUI. Materials and methods: This retrospective study included 207 women undergoing TOT (n=76), TVT (n=87), fascial sling (n=26), or Burch colposuspension (n=18) at a tertiary referral center (2014–2021). Acute voiding dysfunction was identified when post-void residual (PVR) exceeded 100 mL immediately after surgery. Delayed dysfunction was characterized by ongoing PVR>100 mL or by symptoms such as hesitancy and urgency observed during follow-up. Outcomes were assessed using PVR measurements, the Urinary Distress Inventory-6 (UDI-6), the Patient Global Impression of Improvement (PGI-I), and telephone interviews. Data interpretation was performed using logistic regression. Results: Postoperative urinary retention (PVR >100 mL) occurred in 6.8% of patients, while 40.1% experienced voiding dysfunction symptoms, including hesitancy (17.8%) and urgency (P=0.029). Fascial sling procedures were linked to a higher risk of prolonged voiding dysfunction. (P=0.042). Higher preoperative PVR significantly predicted postoperative voiding dysfunction (P=0.001). Despite voiding issues, 71% of patients reported improvement on the PGI-I (P=0.387), with high UDI-6 satisfaction scores across procedures. Conclusion: Postoperative voiding dysfunction is common after anti-incontinence surgeries, particularly with fascial slings, but high patient satisfaction underscores surgical effectiveness. Preoperative PVR assessment, vigilant monitoring with the UDI-6, and comprehensive patient counseling are critical for optimizing outcomes. Confirming predictors and evaluating long-term voiding dysfunction requires further studies using standardized protocols.",
-    "authors": [
-      "Maryam Deldar Pasikhani",
-      "Zinat Ghanbari",
-      "Tahereh Eftekhar",
-      "Marjan Ghaemi"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?soft%20grain%20household%20objects%20family%20life%20editorial%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
     "field": "Public Policy",
-    "title": "Values in Barış Manço's Songs in the Context of the 2024 Social Studies Curriculum for the Century of Türkiye Education Model",
-    "journal": "SDU International Journal of Educational Studies",
+    "title": "When Do Special Zones Raise Productivity? Evidence on Agglomeration From Egyptian Firms",
+    "journal": "Review of Middle East Economics and Finance",
     "year": "2026",
-    "date": "2026-12-14",
-    "doi": "10.33710/sduijes.2058927",
-    "url": "https://doi.org/10.33710/sduijes.2058927",
-    "abstract": "This study examines how values are represented in Barış Manço's songs within the framework of the values in the 2024 Social Studies Curriculum for the Century of Türkiye Education Model (TYMM) and discusses the pedagogical potential of these representations. Designed as a qualitative document analysis, the study draws on the complete lyrics of 31 songs selected through criterion sampling, analyzed through guided content analysis and thematic analysis. Nine of the curriculum's twenty values (justice, family unity, friendship, respect, love, responsibility, patience, patriotism, and benevolence) were treated as predefined categories; sensitivity and freedom were excluded because they lacked clear representation in the sample. Lyrics were coded at the line level, with the surrounding stanza considered for contextual and metaphorical expressions. Coded segments were further mapped onto the sub-dimensions of the curriculum's Virtue–Value–Action framework. Inter-coder agreement across all 31 songs was high (percentage agreement = 92.47%, Gwet's AC1 = .92). Within the sample, love, family unity, and responsibility were represented comparatively more often, whereas justice, patriotism, and benevolence appeared in fewer songs but through deeper, more critical narratives. Values were concretized mainly through stories, metaphors, everyday-life examples, and cultural references. Manço's songs may therefore serve as a supplementary resource for values education in Social Studies, although their classroom effectiveness requires empirical testing.",
+    "date": "2026-12-16",
+    "doi": "10.1515/rmeef-2025-0039",
+    "url": "https://doi.org/10.1515/rmeef-2025-0039",
+    "abstract": "Abstract The objective of this paper is twofold. First, we examine whether Special Zones (SZs) are associated with higher firm productivity in Egypt. Second, we show empirically whether this productivity differential depends on the agglomeration of same-industry firms inside the zones. We rely on the Egyptian Industrial Firm Behavior Survey (EIFBS) 2020/21. We first present the distribution of firm agglomeration in Egypt, with a particular focus on SZs. We then separate the productivity differential associated with being located inside an SZ from that associated with agglomeration within SZs. Our findings can be summarized as follows. (1) We find no evidence that SZ membership by itself is associated with higher productivity; productivity gains are observed only where SZ firms are surrounded by same-industry firms, most clearly within a 5 km radius. (2) A mediation analysis shows that improved access to inputs accounts for about 62 % of the estimated agglomeration coefficient, consistent with an input-access channel. (3) SZ membership is associated with a higher likelihood of exporting, whereas agglomeration within zones does not. (4) The agglomeration premium is smaller for high-technology firms. The results suggest that SZ membership alone is insufficient: SZs are associated with productivity gains when they have geographic agglomeration and local supplier networks.",
     "authors": [
-      "Muhammet Mustafa Akçay"
+      "Samer Atallah",
+      "Mina Sami"
     ],
     "citations": 0,
     "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20public%20building%20steps%20warm%20light%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
     "field": "Mental Health",
-    "title": "Understanding care and treatment following self-harm in prison: experiences of men in secure mental health services",
-    "journal": "Frontiers in Psychiatry",
+    "title": "The relationships between COMAT self-evaluation osteopathic principles and practice (OPP) and Clinical OPP examination performance",
+    "journal": "Journal of Osteopathic Medicine",
     "year": "2026",
-    "date": "2026-12-14",
-    "doi": "10.3389/fpsyt.2026.1954944",
-    "url": "https://doi.org/10.3389/fpsyt.2026.1954944",
-    "abstract": "Introduction Rates of men’s self-harm in prison are high. Self-harm is associated with individual distress, interpersonal difficulties and increased suicide risk. It also incurs significant costs to health and prison services. Despite this, interventions for men in this setting are under-researched and little is known about their care needs. This study explored the experiences of care and treatment for self-harm in prison in men in currently under the care of secure mental health services. Method Individual semi-structured interviews were conducted and analysed using Interpretative Phenomenological Analysis (IPA). Results Six participants were recruited from a secure mental health service in the North of England. Five core themes emerged: (1) ‘The System is the Problem’, (2) ‘Treated as Unworthy of Help’, (3) ‘Power and Control’, (4) ‘Compassion and Action’ and (5) ‘Relational Safety’. Participants reported feeling neglected, unheard, misunderstood and disempowered following self-harm in prison. They discussed the importance of compassion and trusted relationships for self-harm recovery. Discussion The findings provide an insight into men’s experiences of accessing care and treatment for self-harm in prison. The study draws attention to the detrimental impact of the prison environment on self-harm recovery. The participants’ accounts highlight the critical roles social support and feeling listened to and understood can play in self-harm care and treatment. Findings suggest the importance of specialised staff training, trauma-informed practice and a holistic approach to care.",
+    "date": "2026-12-16",
+    "doi": "10.1515/jom-2026-0028",
+    "url": "https://doi.org/10.1515/jom-2026-0028",
+    "abstract": "Abstract Context In November 2023, the National Board of Osteopathic Medical Examiners (NBOME) introduced the series of Comprehensive Osteopathic Medical Achievement Test Self-Evaluation (COMAT-SE) examinations, beginning with Osteopathic Principles and Practice (OPP). Although the COMAT-SE shares the blueprint of existing COMAT Clinical examinations, empirical validation of its relationship with COMAT Clinical examination performance needs to be fully examined. Objectives This study aimed to evaluate the performance relationship between COMAT-SE OPP and COMAT Clinical OPP. Further, the order effects on the COMAT Clinical OPP performance were explored by comparing test takers who took the COMAT-SE prior to taking the COMAT Clinical OPP vs. those who did not. Methods This research examined the performance of first-time test takers who completed both COMAT-SE OPP and Clinical OPP examinations between November 2023 and June 2025. The effect size was utilized to measure standardized performance differences, and Pearson pairwise correlation analyses were conducted to evaluate the relationship between the two examinations across different samples. Results Among 1,525 examinees who completed both tests, 1,296 (85.0 %) took the COMAT-SE OPP before the Clinical OPP. These examinees achieved significantly higher Clinical OPP scores than those who never took the COMAT-SE OPP or those who took COMAT-SE OPP after the Clinical OPP. Pearson correlations demonstrated strong associations between the COMAT-SE OPP and the Clinical OPP scores across all examinees who completed both tests ( r =0.506–0.552). The correlations were even stronger between those who completed the COMAT-SE OPP before the Clinical OPP ( r =0.520–0.580) across all test forms. Conclusions Findings support NBOME’s expectation that completing COMAT-SE OPP enhances preparation on Clinical OPP examinations. The strong correlation between the two assessments highlights COMAT-SE’s utility as a formative tool, especially when the assessment is taken under time constraints, for improving osteopathic medical knowledge prior to high-stakes Clinical examinations.",
     "authors": [
-      "Hannah Schofield",
-      "Kerry Gutridge",
-      "Daniel Pratt",
-      "Louise Robinson"
+      "Min Liang",
+      "Jinghua Liu",
+      "Stuart Barnum"
     ],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20hospital%20corridor%20quiet%20warm%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?analog%20film%20solitude%20bedroom%20morning%20light%20mental%20health%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Family Studies",
+    "title": "The compliance trap: why organisations must teach managers to challenge AI",
+    "journal": "Development and Learning in Organizations: An International Journal",
+    "year": "2026",
+    "date": "2026-12-16",
+    "doi": "10.1108/dlo-06-2026-0353",
+    "url": "https://doi.org/10.1108/dlo-06-2026-0353",
+    "abstract": "Purpose Management development has focused on artificial intelligence (AI) fluency and adoption while neglecting managers’ capacity to challenge AI recommendations. This paper argues that critical AI literacy, the ability to disagree productively with AI, is an urgent priority for learning and development (L&D). Design/methodology/approach This conceptual paper draws on automation bias theory, human–AI collaboration research, psychological safety scholarship and AI literacy frameworks to develop practical implications for L&D programme design. Findings The compliance trap, deference to AI despite noticed concerns, is driven by an asymmetry of accountability and sustained by automation bias and cognitive offloading. Four critical AI literacy competencies and three interventions (scenario-based learning, red-team exercises and reflective practice) are derived, each linked to a mechanism of the trap. Research limitations/implications As a conceptual paper, the framework awaits empirical validation across diverse industries, national contexts. Practical implications L&D programmes should build critical evaluation skills alongside technical fluency and evaluate them by the quality of override decisions. Psychological safety is a cultural prerequisite. Originality/value This paper introduces the compliance trap as a distinct developmental risk and extends AI literacy into a four-competency framework for managers, offered as propositions for empirical testing.",
+    "authors": [
+      "Divya Upadhyay"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20home%20interior%20hands%20family%20cinematic%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
     "field": "Psychology",
-    "title": "Transient surface dipole stabilizes transition states in acid-catalysed naphtha-type reforming on chlorinated γ-alumina",
-    "journal": "Nature Catalysis",
+    "title": "Producción escénica teatral. Manual para la estandarización de procesos escenotécnicos [Libro completo]",
+    "journal": "Espejo de Monografías de Comunicación Social",
     "year": "2026",
-    "date": "2026-12-14",
-    "doi": "10.1038/s41929-026-01651-3",
-    "url": "https://doi.org/10.1038/s41929-026-01651-3",
-    "abstract": "",
+    "date": "2026-12-16",
+    "doi": "10.52495/librocompleto.emcs.53.art4",
+    "url": "https://doi.org/10.52495/librocompleto.emcs.53.art4",
+    "abstract": "La producción teatral requiere coordinar decisiones artísticas, equipos humanos y recursos técnicos durante la planificación, el montaje, las funciones y el desmontaje.Producción escénica teatral aborda la estandarización de los procesos escenotécnicos como una base para organizar ese trabajo, documentar procedimientos, distribuir responsabilidades y atender las condiciones de calidad y seguridad de cada producción.La obra se concibe deliberadamente como un manual, esto es, como un instrumento de consulta pensado para acompañar el trabajo en el taller, el escenario y la cabina. Al mismo tiempo, se inscribe en la tradición del libro académico: cada procedimiento se sustenta en la literatura especializada, en la normativa vigente y en el diagnóstico realizado con profesionales de la producción teatral en Loja, Ecuador.Producción escénica teatral. Manual para la estandarización de procesos escenotécnicos se dirige a técnicos escénicos, jefaturas de área, productores, regidores, directores, docentes y estudiantes de artes escénicas, así como a los responsables de teatros institucionales y salas independientes. No presupone una formación técnica previa homogénea; por el contrario, parte del reconocimiento de que en el sector conviven trayectorias formales y empíricas, y procura ofrecer a ambas un lenguaje común.",
     "authors": [
-      "Quy P. Nguyen",
-      "Ismaeel I. Alalq",
-      "Laura A. Gomez",
-      "Nabihan B. Abdul Rahman"
+      "Karla Daniela Delgado-Hernández",
+      "Ángel Torres-Toukoumidis"
     ],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?analog%20film%20portrait%20silhouette%20warm%20halation%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20night%20desk%20lamp%20notebook%20soft%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Urban Studies",
+    "title": "Preface: 6th International Conference on Economic Management and Corporate Governance (EMCG 2026)",
+    "journal": "Highlights in Business, Economics and Management",
+    "year": "2026",
+    "date": "2026-12-16",
+    "doi": "10.54097/gxb29q76",
+    "url": "https://doi.org/10.54097/gxb29q76",
+    "abstract": "The 2026 6th International Conference on Economic Management and Corporate Governance (EMCG 2026) was held in Montreal, Canada from November 28-29, 2026. It brings together more than 40 researchers from industry, government, and academia. We invited submissions of papers on all topics related to economic management, business information systems, decision sciences, corporate governance, market structure and pricing. The conference provides opportunities for participants to share ideas, designs, and experiences on the future directions. The conference will feature a high-quality technical & experiential program dealing with a mix of traditional and contemporary hot topics in paper presentations and high-profile keynotes. The conference model was divided into three sessions, including oral presentations, keynote speeches, and Q&A discussion. In the first part, some scholars, whose submissions were selected as the excellent papers, were given about 10-15 minutes to perform their oral presentations one by one. Then in the second part, keynote speakers were each allocated 30-40 minutes to hold their speeches. Their insightful speeches had triggered heated discussion in the third session of the conference. The EMCG 2026 proceedings are a compilation of the accepted papers and represent an interesting outcome of the conference. All the papers have been through rigorous review and process to meet the requirements of international publication standard. We would like to acknowledge all of those who supported EMCG 2026. The help and contribution of each individual and institution was instrumental in the success of the conference. We would like to thank the technical committee for its valuable inputs in shaping the conference program and reviewing the submitted papers. The Organizing Committees of EMCG Montreal, Canada",
+    "authors": [
+      "Winston Leighton",
+      "Hen Tang"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20concrete%20housing%20city%20morning%20cinematic%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
     "field": "Management",
-    "title": "Past (Flash Back): Amplifying Voices, Expanding Horizons: A Conversation with Dr. Lisa Scherff on ELQ’s Past and Future",
-    "journal": "English Leadership Quarterly",
+    "title": "From digital drivers to generative AI integration in maritime logistics: organizational pathways to sustainable performance",
+    "journal": "The International Journal of Logistics Management",
     "year": "2026",
-    "date": "2026-12-14",
-    "doi": "10.58680/elq20264901011",
-    "url": "https://doi.org/10.58680/elq20264901011",
-    "abstract": "Every meaningful transition requires us to honor the ground we stand on. This first section turns to those who have shaped English Leadership Quarterly ( ELQ ) and the Conference on English Leadership (CEL) in years past: a former editor of ELQ and a former CEL chair. These leaders help us understand the values and vision that brought us to this moment. Two scholars volunteered to work with these leaders, transforming these leaders’ reflections into pieces that capture their tenure, trace the connections between the journal and the organization, and illuminate their hopes and calls to action for the path ahead. These voices from the past provide the foundation for understanding where we’ve been and why it matters for where we’re headed. The following two articles are based on conversations between Heather Rocco (CEL Chair 2016–2018) and Jamila Jackson; and Lisa Scherff ( ELQ editor 2007–2010) and Anthonia Awhinawhi.",
+    "date": "2026-12-16",
+    "doi": "10.1108/ijlm-05-2026-0636",
+    "url": "https://doi.org/10.1108/ijlm-05-2026-0636",
+    "abstract": "Purpose Against the backdrop of the maritime industry’s ongoing decarbonization agenda and growing sustainability expectations, Generative Artificial Intelligence (GenAI) is increasingly positioned as a transformative technology in maritime logistics, with the potential to enhance operational efficiency, coordination, and sustainability. Drawing on the Resource-Based View and Resource Dependence Theory, this study conceptualizes GenAI integration in maritime logistics as a dual process involving internal organizational embedding and external ecosystem collaboration. Design/methodology/approach Structural equation modeling was used to analyze survey data collected from 160 professionals across maritime organizations in Singapore, recruited using a purposive sampling approach through professional networks, company websites, and industry events. Findings The results confirmed that all five digital drivers, which include digital capability, digital transformation, digital culture, digital leadership, and digital adaptability, have a significant influence on GenAI integration. Among the digital drivers, digital culture had the strongest direct effect on both internal and external integration, while GenAI external and internal integration have the strongest total effects on sustainable performance. Originality/value This study contributes to logistics research by reframing GenAI integration as a socio-technical and ecosystem-level phenomenon, rather than a purely technological adoption process. It extends existing digitalization and intelligent transport literature by demonstrating how organizational capabilities and interdependencies jointly shape sustainability outcomes in maritime organizations. Practically, the findings provide insights for maritime stakeholders and policymakers on how to scale GenAI through both internal capability development and cross-actor collaboration, supporting broader sustainability and resilience transitions in the logistics sector.",
     "authors": [
-      "Anthonia O. Awhinawhi",
-      "Lisa Scherff"
+      "Le Yi Koh",
+      "Maohan Huang",
+      "Kum Fai Yuen"
     ],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20meeting%20room%20afternoon%20light%20editorial%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20late%20night%20office%20window%20tungsten%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Food Industry / Science / Design",
+    "title": "Türkiye’de Sertifikalı Tohumculuk: Sektörel Yapı, Üretim Dengeleri ve Tarımsal Sürdürülebilirlikteki Rolü Certified Seed Production in Türkiye: Sectoral Structure, Production Balances, and Its Role in Agricultural Sustainability",
+    "journal": "Turkish Journal of Agriculture - Food Science and Technology",
+    "year": "2026",
+    "date": "2026-12-15",
+    "doi": "10.24925/turjaf.v14i12.3736-3744.9359",
+    "url": "https://doi.org/10.24925/turjaf.v14i12.3736-3744.9359",
+    "abstract": "Bu derleme çalışmasının amacı, Türkiye’de tohumculuk sektörünün mevcut yapısını, hukuki ve kurumsal altyapısını, üretim ve dış ticaret dengelerini ortaya koymak; sertifikalı tohum kullanımının tarımsal verimlilik, üretim stabilitesi ve sürdürülebilirlik üzerindeki etkilerini bütüncül bir ekosistem yaklaşımıyla incelemektir. Bitkisel üretimin temel girdisini oluşturan kaliteli tohumluk, yüksek genetik saflığı ve fizyolojik nitelikleri sayesinde girdi kullanım etkinliğini artırarak doğrudan verim ve kalite artışı sağlamaktadır. Yasal düzenlemeler ve uluslararası sözleşmelere taraf olunması neticesinde ivme kazanan Türkiye tohumculuk sektörü, sertifikalı tohumluk üretiminde yüksek hacimlere ulaşmış ve dış ticarette net ihracatçı konumunu güçlendirmiştir. Ayrıca yüksek girdi maliyetleri, araştırma ve geliştirme kapasitesindeki kısıtlar, kayıt dışı tohumluk kullanımı ve parçalanmış arazi yapısı gibi yapısal sorunların varlığını sürdürdüğü tespit edilmiştir. İklim değişikliğinin getirdiği olumsuz çevre koşullarının arttığı günümüzde; kuraklık ve sıcaklığa dayanıklı, girdi kullanım etkinliği yüksek yerli çeşitlerin geliştirilmesi ve sertifikalı tohum kullanımının yaygınlaştırılması, gıda arz güvenliği ve çevresel sürdürülebilirlik açısından stratejik bir zorunluluktur. Sonuç olarak bu çalışma; tür bazlı üretim planlaması yapılması, araştırma-geliştirme yatırımları ile biyoteknolojik altyapının güçlendirilmesi, denetim süreçlerinin dijitalleştirilmesi ve kamu ile özel sektör iş birliğinin artırılmasına yönelik stratejik çözüm önerileri sunmaktadır.",
+    "authors": [
+      "Mihriban Taş",
+      "Mehmet Alper Gökçe"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20food%20science%20laboratory%20packaging%20prototype%20cinematic%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   }
 ]
