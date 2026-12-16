@@ -1,21 +1,54 @@
 [
   {
-    "field": "Consumer Research",
-    "title": "Widely tunable wavelength-swept mode-locked laser beyond 2 μ m",
-    "journal": "Photonics Research",
+    "field": "Psychology",
+    "title": "α-hemolysin polymorphisms in methicillin-resistant Staphylococcus aureus clinical isolates regulate ADAM10-dependent neutrophil IL-1β secretion",
+    "journal": "Nature Communications",
     "year": "2026",
     "date": "2026-12-16",
-    "doi": "10.1364/prj.612602",
-    "url": "https://www.semanticscholar.org/paper/8739298ac147afcf0d754828727108cbf64c9237",
-    "abstract": "Wavelength-swept lasers combine narrow instantaneous bandwidths with rapid, continuous tuning over broad spectral ranges, enabling diverse applications including spectroscopy, ranging, and optical coherence tomography. However, to date, such sources have been confined to fiber- and semiconductor-based platforms in the 1–2 μm near-infrared region. Here, we demonstrate an electrically controlled wavelength-swept laser beyond 2 μm by implementing the dispersion tuning technique in a free-space Cr:ZnS laser. The laser achieves a total tuning span of 380 nm across two bands in 2.0–2.5 μm, while maintaining a spectral width of 0.2–0.3 nm (0.4 - 0.6 cm −1 , 14–20 GHz) at sweep speeds up to 2×10 5 nm/s. A maximum sweep rate of 100 kScans/s is also achieved over a 120 nm range, corresponding to an equivalent tuning speed of 1.2×10 7 nm/s. As a proof of concept, we demonstrate vibrational absorption spectroscopy on ammonia gas spanning 77 nm (160 cm −1 ) in 1 ms using a single-pixel detector. This work translates the electrically controlled dispersion tuning technique to a free-space bulk solid-state platform and provides a route to high-speed wavelength-swept sources in spectral regions from the visible to the mid-infrared.",
+    "doi": "10.1038/s41467-026-80549-x",
+    "url": "https://doi.org/10.1038/s41467-026-80549-x",
+    "abstract": "Abstract Staphylococcus aureus α-hemolysin is a major pore-forming virulence factor that contributes to tissue damage during infection. We show that α-hemolysin produced by methicillin-resistant S. aureus strain USA300 is required for bacterial survival in infected corneas and that corneal disease severity is regulated by IL-1β. We also demonstrate that, in contrast to USA300 and other clonal complex 8 isolates from periocular skin, clonal complex 5 isolates from infected human corneas carry two α-hemolysin amino acid substitutions, D208E and I275T. Structural modeling predicts that these substitutions alter α-hemolysin self-assembly and its interaction with the cell-surface receptor ADAM10. Consistent with these predictions, pharmacological inhibition of ADAM10 significantly reduced neutrophil interleukin-1β secretion induced by α-hemolysin-producing clonal complex 8 isolates, but not clonal complex 5 isolates. Collectively, these findings indicate that α-hemolysin sequence variation alters receptor interactions and neutrophil inflammatory responses.",
     "authors": [
-      "Zhe-Yuan Zhang",
-      "Wen-Qing Song",
-      "X. Bu",
-      "Ikki Morichika"
+      "Karl Liboro",
+      "James D. Begando",
+      "Serena Abbondante",
+      "Jolynn T. Chau"
     ],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20editorial%20still%20life%20personal%20objects%20warm%20morning%20light%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20night%20desk%20lamp%20notebook%20soft%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Public Policy",
+    "title": "Working Capital Investment Strategy, Cash Conversion Cycle, and Financial Performance in Food and Beverage Sector Companies in Indonesia",
+    "journal": "MARGINAL JOURNAL OF MANAGEMENT ACCOUNTING GENERAL FINANCE AND INTERNATIONAL ECONOMIC ISSUES",
+    "year": "2026",
+    "date": "2026-12-16",
+    "doi": "10.55047/marginal.v5i4.2508",
+    "url": "https://doi.org/10.55047/marginal.v5i4.2508",
+    "abstract": "Earlier research on how working capital investment strategy and the cash conversion cycle relate to profitability is mixed, and evidence for Indonesian food and beverage (F&B) firms after the pandemic is scarce. This study examines whether the Working Capital Investment Strategy (WCIS) and the Cash Conversion Cycle (CCC) are associated with the financial performance of F&B companies listed on the Indonesia Stock Exchange from 2021 to 2025. An associative quantitative design was applied to secondary data from annual financial statements. Purposive sampling yielded 46 companies, giving a balanced panel of 230 observations, with Return on Assets (ROA) as the performance measure. Panel data regression with year effects and firm-clustered standard errors is estimated. The Random Effect Model (REM) and Fixed Effect Model (FEM) are reported side by side because the regression based Hausman test rejects REM at the 5% level. CCC is negatively and significantly associated with ROA in both estimates, with an additional 10 days of CCC linked to a decrease in ROA of around 0.12-0.13 percentage points. WCIS is positively and significantly associated with ROA in REM (a one standard deviation increase corresponds to roughly 1.39 percentage points higher ROA) but not in FEM, so the relationship reflects differences between firms more than changes within firms. These findings are associations, not causal evidence, and apply to firms that stayed listed throughout the period. Practically, accelerating the cash cycle has stronger evidence than increasing current assets as a path to improving ROA.",
+    "authors": [
+      "Zaqiyatin Nabila",
+      "Risky Budianto"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20city%20hall%20corridor%20documentary%20film%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Urban Studies",
+    "title": "Who Should Speak for ESG?",
+    "journal": "Journal of Telecommunications and the Digital Economy",
+    "year": "2026",
+    "date": "2026-12-16",
+    "doi": "10.18080/jtde.v14n4.1578",
+    "url": "https://doi.org/10.18080/jtde.v14n4.1578",
+    "abstract": "Using an online-recruited sample of participants, this study examines initial evaluations of AI-labelled environmental, social and governance (ESG) disclosures when the reporting task is technical rather than judgement-based. A 2×2 experiment set in an Indian telecommunications and digital infrastructure context manipulated source disclosure (human-written versus AI-generated) and task objectivity (objective technical versus subjective judgement-based ESG disclosure). AI-generated disclosure had no significant effect on credibility or corporate hypocrisy in the objective technical ESG reporting condition. However, when the task required subjective judgement about the same ESG evidence, AI-generated disclosure reduced perceived credibility and increased perceived corporate hypocrisy. The findings support a task-source fit explanation of AI-enabled ESG reporting. They also highlight the practical importance of clarifying what AI does, who reviews its output and who remains accountable for the claim.",
+    "authors": [
+      "P M Sreejith",
+      "O S Vishnupriya",
+      "S Sreejith"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20city%20crosswalk%20neon%20rain%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
     "field": "Marketing",
@@ -34,116 +67,90 @@
     "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20neon%20storefront%20retail%20window%20film%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
-    "field": "Public Policy",
-    "title": "When Do Special Zones Raise Productivity? Evidence on Agglomeration From Egyptian Firms",
-    "journal": "Review of Middle East Economics and Finance",
+    "field": "Consumer Research",
+    "title": "WEED DIVERSITY IN HIGHLAND AND LOWLAND OIL PALM PLANTATIONS OF PT INDOTRUBA TENGAH, CENTRAL KALIMANTAN, INDONESIA",
+    "journal": "Journal of Oil Palm Research",
     "year": "2026",
     "date": "2026-12-16",
-    "doi": "10.1515/rmeef-2025-0039",
-    "url": "https://doi.org/10.1515/rmeef-2025-0039",
-    "abstract": "Abstract The objective of this paper is twofold. First, we examine whether Special Zones (SZs) are associated with higher firm productivity in Egypt. Second, we show empirically whether this productivity differential depends on the agglomeration of same-industry firms inside the zones. We rely on the Egyptian Industrial Firm Behavior Survey (EIFBS) 2020/21. We first present the distribution of firm agglomeration in Egypt, with a particular focus on SZs. We then separate the productivity differential associated with being located inside an SZ from that associated with agglomeration within SZs. Our findings can be summarized as follows. (1) We find no evidence that SZ membership by itself is associated with higher productivity; productivity gains are observed only where SZ firms are surrounded by same-industry firms, most clearly within a 5 km radius. (2) A mediation analysis shows that improved access to inputs accounts for about 62 % of the estimated agglomeration coefficient, consistent with an input-access channel. (3) SZ membership is associated with a higher likelihood of exporting, whereas agglomeration within zones does not. (4) The agglomeration premium is smaller for high-technology firms. The results suggest that SZ membership alone is insufficient: SZs are associated with productivity gains when they have geographic agglomeration and local supplier networks.",
+    "doi": "10.21894/jopr.2026.0058",
+    "url": "https://doi.org/10.21894/jopr.2026.0058",
+    "abstract": "",
     "authors": [
-      "Samer Atallah",
-      "Mina Sami"
+      "SHALAHUDIN NUR AYYUBI"
     ],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20public%20building%20steps%20warm%20light%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Mental Health",
-    "title": "The relationships between COMAT self-evaluation osteopathic principles and practice (OPP) and Clinical OPP examination performance",
-    "journal": "Journal of Osteopathic Medicine",
-    "year": "2026",
-    "date": "2026-12-16",
-    "doi": "10.1515/jom-2026-0028",
-    "url": "https://doi.org/10.1515/jom-2026-0028",
-    "abstract": "Abstract Context In November 2023, the National Board of Osteopathic Medical Examiners (NBOME) introduced the series of Comprehensive Osteopathic Medical Achievement Test Self-Evaluation (COMAT-SE) examinations, beginning with Osteopathic Principles and Practice (OPP). Although the COMAT-SE shares the blueprint of existing COMAT Clinical examinations, empirical validation of its relationship with COMAT Clinical examination performance needs to be fully examined. Objectives This study aimed to evaluate the performance relationship between COMAT-SE OPP and COMAT Clinical OPP. Further, the order effects on the COMAT Clinical OPP performance were explored by comparing test takers who took the COMAT-SE prior to taking the COMAT Clinical OPP vs. those who did not. Methods This research examined the performance of first-time test takers who completed both COMAT-SE OPP and Clinical OPP examinations between November 2023 and June 2025. The effect size was utilized to measure standardized performance differences, and Pearson pairwise correlation analyses were conducted to evaluate the relationship between the two examinations across different samples. Results Among 1,525 examinees who completed both tests, 1,296 (85.0 %) took the COMAT-SE OPP before the Clinical OPP. These examinees achieved significantly higher Clinical OPP scores than those who never took the COMAT-SE OPP or those who took COMAT-SE OPP after the Clinical OPP. Pearson correlations demonstrated strong associations between the COMAT-SE OPP and the Clinical OPP scores across all examinees who completed both tests ( r =0.506–0.552). The correlations were even stronger between those who completed the COMAT-SE OPP before the Clinical OPP ( r =0.520–0.580) across all test forms. Conclusions Findings support NBOME’s expectation that completing COMAT-SE OPP enhances preparation on Clinical OPP examinations. The strong correlation between the two assessments highlights COMAT-SE’s utility as a formative tool, especially when the assessment is taken under time constraints, for improving osteopathic medical knowledge prior to high-stakes Clinical examinations.",
-    "authors": [
-      "Min Liang",
-      "Jinghua Liu",
-      "Stuart Barnum"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?analog%20film%20solitude%20bedroom%20morning%20light%20mental%20health%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20quiet%20cafe%20table%20notebook%20coffee%20cinematic%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
     "field": "Family Studies",
-    "title": "The compliance trap: why organisations must teach managers to challenge AI",
-    "journal": "Development and Learning in Organizations: An International Journal",
+    "title": "The impact of healthy cities on urban resilience: an evaluation based on 264 Chinese cities",
+    "journal": "Environment, Development and Sustainability",
     "year": "2026",
     "date": "2026-12-16",
-    "doi": "10.1108/dlo-06-2026-0353",
-    "url": "https://doi.org/10.1108/dlo-06-2026-0353",
-    "abstract": "Purpose Management development has focused on artificial intelligence (AI) fluency and adoption while neglecting managers’ capacity to challenge AI recommendations. This paper argues that critical AI literacy, the ability to disagree productively with AI, is an urgent priority for learning and development (L&D). Design/methodology/approach This conceptual paper draws on automation bias theory, human–AI collaboration research, psychological safety scholarship and AI literacy frameworks to develop practical implications for L&D programme design. Findings The compliance trap, deference to AI despite noticed concerns, is driven by an asymmetry of accountability and sustained by automation bias and cognitive offloading. Four critical AI literacy competencies and three interventions (scenario-based learning, red-team exercises and reflective practice) are derived, each linked to a mechanism of the trap. Research limitations/implications As a conceptual paper, the framework awaits empirical validation across diverse industries, national contexts. Practical implications L&D programmes should build critical evaluation skills alongside technical fluency and evaluate them by the quality of override decisions. Psychological safety is a cultural prerequisite. Originality/value This paper introduces the compliance trap as a distinct developmental risk and extends AI literacy into a four-competency framework for managers, offered as propositions for empirical testing.",
+    "doi": "10.1007/s10668-026-08356-4",
+    "url": "https://doi.org/10.1007/s10668-026-08356-4",
+    "abstract": "",
     "authors": [
-      "Divya Upadhyay"
+      "Qiancheng Zhao",
+      "Yingnan Tian",
+      "Jie Chen",
+      "Wei Wang"
     ],
     "citations": 0,
     "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20home%20interior%20hands%20family%20cinematic%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
-    "field": "Psychology",
-    "title": "Producción escénica teatral. Manual para la estandarización de procesos escenotécnicos [Libro completo]",
-    "journal": "Espejo de Monografías de Comunicación Social",
+    "field": "Mental Health",
+    "title": "The Effect of Traumatic Brain Injury and Ascent Profile on Development of Acute Mountain Sickness and Cognitive Dysfunction",
+    "journal": "High Altitude Medicine & Biology",
     "year": "2026",
     "date": "2026-12-16",
-    "doi": "10.52495/librocompleto.emcs.53.art4",
-    "url": "https://doi.org/10.52495/librocompleto.emcs.53.art4",
-    "abstract": "La producción teatral requiere coordinar decisiones artísticas, equipos humanos y recursos técnicos durante la planificación, el montaje, las funciones y el desmontaje.Producción escénica teatral aborda la estandarización de los procesos escenotécnicos como una base para organizar ese trabajo, documentar procedimientos, distribuir responsabilidades y atender las condiciones de calidad y seguridad de cada producción.La obra se concibe deliberadamente como un manual, esto es, como un instrumento de consulta pensado para acompañar el trabajo en el taller, el escenario y la cabina. Al mismo tiempo, se inscribe en la tradición del libro académico: cada procedimiento se sustenta en la literatura especializada, en la normativa vigente y en el diagnóstico realizado con profesionales de la producción teatral en Loja, Ecuador.Producción escénica teatral. Manual para la estandarización de procesos escenotécnicos se dirige a técnicos escénicos, jefaturas de área, productores, regidores, directores, docentes y estudiantes de artes escénicas, así como a los responsables de teatros institucionales y salas independientes. No presupone una formación técnica previa homogénea; por el contrario, parte del reconocimiento de que en el sector conviven trayectorias formales y empíricas, y procura ofrecer a ambas un lenguaje común.",
+    "doi": "10.1177/15578682261514987",
+    "url": "https://doi.org/10.1177/15578682261514987",
+    "abstract": "Mann, Nathaniel, Sarah Terez Malka, Lauren Juliano, Mirinda Gormley, and N Stuart Harris. The Effect of Traumatic Brain Injury and Ascent Profile on Development of Acute Mountain Sickness and Cognitive Dysfunction. High Alt Med Biol. 00:00–00, 2026. Introduction: The mechanisms underlying altitude illness and cerebral dysfunction are complex. It is unknown how these maladaptive states may be complicated by a history of traumatic brain injury (TBI) in individuals at altitude. Methods: This is a cross-sectional, prospective study of two altitude-matched cohorts of trekkers in Nepal. A comparison of individuals with a history of TBI and those without TBI was performed at 3,500 meters and after ascent to 4,500 meters. Participants were screened for acute mountain sickness (AMS) using the Lake Louise Score and for cognitive dysfunction using the Montreal Cognitive Assessment, then analyzed for differences in the development of these conditions. Results: 228 individuals completed the study. Twenty subjects had a history of TBI. Subjects with a history of TBI took more time for acclimation on average (2.78 vs. 3.32 days), but still had a higher incidence of AMS. At 3,500 meters, individuals with a history of TBI had a 25% incidence of AMS compared with 10.1% in the group without TBI (OR 2.97, p = 0.05). At 4,500 meters, the incidence of AMS among those with TBI increased to 30%, compared with 20.2% for those without TBI (OR 1.69, p = 0.31). There was no statistical difference in cognitive function between the two cohorts at either altitude (RR .62, p = 0.39 at 3,500 meters, and RR 1.04, p = 0.96 at 4,500 meters). Acetazolamide use was equivalent between both cohorts—40.38% in subjects without TBI and 40% in subjects with a history of TBI. Conclusions: Individuals with a history of TBI may be at higher risk for AMS compared to those without TBI, despite increased time for acclimatization. Individuals with a history of TBI appear to have the same risk of cognitive dysfunction at altitude compared to those without a history of TBI.",
     "authors": [
-      "Karla Daniela Delgado-Hernández",
-      "Ángel Torres-Toukoumidis"
+      "Nathaniel Mann",
+      "Sarah Terez Malka",
+      "Lauren Juliano",
+      "Mirinda Gormley"
     ],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20night%20desk%20lamp%20notebook%20soft%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Urban Studies",
-    "title": "Preface: 6th International Conference on Economic Management and Corporate Governance (EMCG 2026)",
-    "journal": "Highlights in Business, Economics and Management",
-    "year": "2026",
-    "date": "2026-12-16",
-    "doi": "10.54097/gxb29q76",
-    "url": "https://doi.org/10.54097/gxb29q76",
-    "abstract": "The 2026 6th International Conference on Economic Management and Corporate Governance (EMCG 2026) was held in Montreal, Canada from November 28-29, 2026. It brings together more than 40 researchers from industry, government, and academia. We invited submissions of papers on all topics related to economic management, business information systems, decision sciences, corporate governance, market structure and pricing. The conference provides opportunities for participants to share ideas, designs, and experiences on the future directions. The conference will feature a high-quality technical & experiential program dealing with a mix of traditional and contemporary hot topics in paper presentations and high-profile keynotes. The conference model was divided into three sessions, including oral presentations, keynote speeches, and Q&A discussion. In the first part, some scholars, whose submissions were selected as the excellent papers, were given about 10-15 minutes to perform their oral presentations one by one. Then in the second part, keynote speakers were each allocated 30-40 minutes to hold their speeches. Their insightful speeches had triggered heated discussion in the third session of the conference. The EMCG 2026 proceedings are a compilation of the accepted papers and represent an interesting outcome of the conference. All the papers have been through rigorous review and process to meet the requirements of international publication standard. We would like to acknowledge all of those who supported EMCG 2026. The help and contribution of each individual and institution was instrumental in the success of the conference. We would like to thank the technical committee for its valuable inputs in shaping the conference program and reviewing the submitted papers. The Organizing Committees of EMCG Montreal, Canada",
-    "authors": [
-      "Winston Leighton",
-      "Hen Tang"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20concrete%20housing%20city%20morning%20cinematic%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Management",
-    "title": "From digital drivers to generative AI integration in maritime logistics: organizational pathways to sustainable performance",
-    "journal": "The International Journal of Logistics Management",
-    "year": "2026",
-    "date": "2026-12-16",
-    "doi": "10.1108/ijlm-05-2026-0636",
-    "url": "https://doi.org/10.1108/ijlm-05-2026-0636",
-    "abstract": "Purpose Against the backdrop of the maritime industry’s ongoing decarbonization agenda and growing sustainability expectations, Generative Artificial Intelligence (GenAI) is increasingly positioned as a transformative technology in maritime logistics, with the potential to enhance operational efficiency, coordination, and sustainability. Drawing on the Resource-Based View and Resource Dependence Theory, this study conceptualizes GenAI integration in maritime logistics as a dual process involving internal organizational embedding and external ecosystem collaboration. Design/methodology/approach Structural equation modeling was used to analyze survey data collected from 160 professionals across maritime organizations in Singapore, recruited using a purposive sampling approach through professional networks, company websites, and industry events. Findings The results confirmed that all five digital drivers, which include digital capability, digital transformation, digital culture, digital leadership, and digital adaptability, have a significant influence on GenAI integration. Among the digital drivers, digital culture had the strongest direct effect on both internal and external integration, while GenAI external and internal integration have the strongest total effects on sustainable performance. Originality/value This study contributes to logistics research by reframing GenAI integration as a socio-technical and ecosystem-level phenomenon, rather than a purely technological adoption process. It extends existing digitalization and intelligent transport literature by demonstrating how organizational capabilities and interdependencies jointly shape sustainability outcomes in maritime organizations. Practically, the findings provide insights for maritime stakeholders and policymakers on how to scale GenAI through both internal capability development and cross-actor collaboration, supporting broader sustainability and resilience transitions in the logistics sector.",
-    "authors": [
-      "Le Yi Koh",
-      "Maohan Huang",
-      "Kum Fai Yuen"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20late%20night%20office%20window%20tungsten%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20hospital%20corridor%20quiet%20warm%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
     "field": "Food Industry / Science / Design",
-    "title": "Türkiye’de Sertifikalı Tohumculuk: Sektörel Yapı, Üretim Dengeleri ve Tarımsal Sürdürülebilirlikteki Rolü Certified Seed Production in Türkiye: Sectoral Structure, Production Balances, and Its Role in Agricultural Sustainability",
-    "journal": "Turkish Journal of Agriculture - Food Science and Technology",
+    "title": "Occurrence and Transformation of Cadmium and Selenium in Porewater of Cd-Contaminated and Naturally Seleniferous Paddy Soils: Implications for Cd-Safe and Se-Enriched Rice Production",
+    "journal": "Journal of Agricultural and Food Chemistry",
     "year": "2026",
-    "date": "2026-12-15",
-    "doi": "10.24925/turjaf.v14i12.3736-3744.9359",
-    "url": "https://doi.org/10.24925/turjaf.v14i12.3736-3744.9359",
-    "abstract": "Bu derleme çalışmasının amacı, Türkiye’de tohumculuk sektörünün mevcut yapısını, hukuki ve kurumsal altyapısını, üretim ve dış ticaret dengelerini ortaya koymak; sertifikalı tohum kullanımının tarımsal verimlilik, üretim stabilitesi ve sürdürülebilirlik üzerindeki etkilerini bütüncül bir ekosistem yaklaşımıyla incelemektir. Bitkisel üretimin temel girdisini oluşturan kaliteli tohumluk, yüksek genetik saflığı ve fizyolojik nitelikleri sayesinde girdi kullanım etkinliğini artırarak doğrudan verim ve kalite artışı sağlamaktadır. Yasal düzenlemeler ve uluslararası sözleşmelere taraf olunması neticesinde ivme kazanan Türkiye tohumculuk sektörü, sertifikalı tohumluk üretiminde yüksek hacimlere ulaşmış ve dış ticarette net ihracatçı konumunu güçlendirmiştir. Ayrıca yüksek girdi maliyetleri, araştırma ve geliştirme kapasitesindeki kısıtlar, kayıt dışı tohumluk kullanımı ve parçalanmış arazi yapısı gibi yapısal sorunların varlığını sürdürdüğü tespit edilmiştir. İklim değişikliğinin getirdiği olumsuz çevre koşullarının arttığı günümüzde; kuraklık ve sıcaklığa dayanıklı, girdi kullanım etkinliği yüksek yerli çeşitlerin geliştirilmesi ve sertifikalı tohum kullanımının yaygınlaştırılması, gıda arz güvenliği ve çevresel sürdürülebilirlik açısından stratejik bir zorunluluktur. Sonuç olarak bu çalışma; tür bazlı üretim planlaması yapılması, araştırma-geliştirme yatırımları ile biyoteknolojik altyapının güçlendirilmesi, denetim süreçlerinin dijitalleştirilmesi ve kamu ile özel sektör iş birliğinin artırılmasına yönelik stratejik çözüm önerileri sunmaktadır.",
+    "date": "2026-12-16",
+    "doi": "10.1021/acs.jafc.6c09242",
+    "url": "https://doi.org/10.1021/acs.jafc.6c09242",
+    "abstract": "Abstract Cadmium (Cd) and selenium (Se) mobilization is critical for safe Se-enriched rice production in Cd-contaminated seleniferous paddy soil, yet their divergent mobilization mechanisms remain unclear. Here, we investigated the occurrence and transformation of porewater Cd and Se in five representative villages across the flooding-drainage cycle. Porewater Cd and Se concentrations initially decreased under flooding and increased during the subsequent drainage, with 2.3- and 6.8-fold increases in Cd and Se mobilization, respectively. For Se species, the L-Se-methylselenocysteine (MeSeCys) fraction fell from 75.3 to 55.2%, while inorganic Se rose from 0 to 34.2%. Besides dissolved ions, colloid-bound Cd and Se are mobilized during drainage via different carriers. Cd is associated mainly with protein-like organic colloids (1.85–29.3 nm) and Se with mineral colloids (29.3–150 nm). These findings highlight stabilizing colloid-bound Cd and MeSeCys oxidation and release as key management targets for safe Se-enriched rice production in Cd-contaminated seleniferous paddy soils.",
     "authors": [
-      "Mihriban Taş",
-      "Mehmet Alper Gökçe"
+      "Xin Liang",
+      "Kengbo Ding",
+      "Qingqing Feng",
+      "Yanhong Lu"
     ],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20food%20science%20laboratory%20packaging%20prototype%20cinematic%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20food%20packaging%20graphic%20design%20editorial%20still%20life%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Management",
+    "title": "American beech influences black bear habitat selection in Vermont, USA",
+    "journal": "The Journal of Wildlife Management",
+    "year": "2026",
+    "date": "2026-12-16",
+    "doi": "10.1002/jwmg.70318",
+    "url": "https://doi.org/10.1002/jwmg.70318",
+    "abstract": "Abstract Food availability strongly influences habitat selection by American black bears ( Ursus americanus ). American beech ( Fagus grandifolia ) is a source of hard mast for bears in the northeastern United States, but its production varies among years. We evaluated how beech distribution and seasonal and interannual variation in beech mast availability influenced black bear habitat selection. We used global positioning system (GPS) collar data from 29 black bears (2012–2016) in southern Vermont, USA, to fit generalized linear mixed‐effects models (GLMMs) to estimate resource selection functions (RSFs) across seasons and varying beech mast conditions. Bears selected most strongly for resource units with greater beech basal area during the fall and following spring of good beech mast years, reflecting the influence of ripe and residual beech nuts on habitat selection. Bears avoided developed areas most strongly during these same periods, highlighting the importance of conserving high‐elevation beech stands both to maintain natural foraging opportunities and to promote spatial separation from low‐elevation developed areas as a human–bear coexistence strategy. Bears showed persistent selection for beech stands across most seasons, including periods when beech nuts were unavailable, suggesting that beech stands provide habitat value beyond mast availability, including refuge from human disturbance. Only during fall beech mast failures did bears show negative selection for beech and positive selection for red oak ( Quercus rubra ), which occurred at lower elevations along the study area margins where human development was more concentrated. Selection for developed areas increased most during fall beech mast failures relative to falls with abundant beech mast. Bears also avoided developed areas less in summer, when soft mast may have been limited in closed‐canopy forest and more available near developed areas. To promote human–bear coexistence, managers should implement proactive conflict mitigation measures during periods when natural foods are limited and bears are more likely to use areas near human development.",
+    "authors": [
+      "Tawnee L. Dibb",
+      "Jaclyn Comeau",
+      "Katherina Gieder",
+      "Mark S. Boyce"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20office%20desk%20documents%20cinematic%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   }
 ]
