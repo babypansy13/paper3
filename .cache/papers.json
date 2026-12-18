@@ -1,149 +1,159 @@
 [
   {
-    "field": "Mental Health",
-    "title": "Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy",
-    "journal": "New England Journal of Medicine",
+    "field": "Public Policy",
+    "title": "«Свое» и «чужое» в повести Н. С. Лескова «Островитяне»",
+    "journal": "Chinese Journal of Slavic Studies",
     "year": "2026",
-    "date": "2026-12-17",
-    "doi": "10.1056/nejmoa2603021",
-    "url": "https://doi.org/10.1056/nejmoa2603021",
-    "abstract": "",
+    "date": "2026-12-18",
+    "doi": "10.1515/cjss-2026-0001",
+    "url": "https://doi.org/10.1515/cjss-2026-0001",
+    "abstract": "Аннотация Цель статьи проанализировать творчество Н. С. Лескова в контексте межкультурного диалога, в котором, с одной стороны, писателя волнуют отношения людей различных этнокультурных групп, с другой, затрагиваются такие фундаментальные вопросы человеческого существования, как смысл жизни, границы веры, основания любви. Писатель не замыкается на узких проблемах национальной принадлежности или изолированных «польского», «еврейского», «немецкого» или «остзейского» вопросов. Нас интересует, каким образом писателю удается в своей творческой лаборатории изобразить сложное взаимодействие представителей разных культурных и национальных традиций, во время которого рождается нечто третье – мир людей, протягивающих друг другу руку. Метод исторической имагологии позволяет показать проблематику «своего» и «чужого» во время рождения национальных идеологий. Особенность взгляда Н. С. Лескова видится в первую очередь как противодействие национальным штампам, в его общечеловеческом запросе поверх «своего» и «чужого», которые не являются границами, но окнами в большой мир людей. На примере отношений русских и немцев в повести «Островитяне» показана неоднозначность и противоречивость межкультурного диалога, несводимая к односложным ответам на полемически заостренные вопросы, где национальная идентичность и принадлежность к определенной конфессии не являются определяющими в оценке человека. Результаты исследования показывают продуктивность данного подхода, где тонкая сенсорика писателя дает историку ключ к решению сложных вопросов в преодолении фактора времени, возможность идентифицировать «нерв эпохи» и «дух времени», локализовать желания, чаяния и поступки конкретных людей, во многом определявших судьбы будущих поколений.",
     "authors": [
-      "Ahmad Masri",
-      "Martin S. Maron",
-      "Ankit Bhatia",
-      "Maria Luisa Peña-Peña"
-    ],
-    "citations": 16,
-    "image": "https://source.unsplash.com/1200x800/?analog%20film%20solitude%20bedroom%20morning%20light%20mental%20health%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Marketing",
-    "title": "When climate-change mitigation knowledge drives consumers toward sustainable consumption sacrifice: integrating the PLS-SEM and fsQCA perspectives",
-    "journal": "Asia Pacific Journal of Marketing and Logistics",
-    "year": "2026",
-    "date": "2026-12-17",
-    "doi": "10.1108/apjml-04-2026-0966",
-    "url": "https://doi.org/10.1108/apjml-04-2026-0966",
-    "abstract": "Purpose This study examines how green knowledge management relates to consumers' willingness to make financial sacrifices for sustainable benefits by exploring the cognitive and psychological mechanisms underlying climate-oriented consumption. Drawing on the knowledge-attitude-behavior framework and expectation-confirmation theory, the research investigates the roles of sustainable confirmation of expectations, perceived sustainable benefits and consumer hope. Design/methodology/approach A survey of 698 Vietnamese consumers was conducted and analyzed using a dual-method approach combining partial least squares structural equation modeling and fuzzy-set qualitative comparative analysis (fsQCA) to capture both net effects and configurational patterns. Findings The results indicate that green knowledge management is positively associated with sustainable confirmation of expectations and perceived sustainable benefits, which are associated with greater consumer hope and willingness to make financial sacrifices for sustainable benefits. Moderation analysis reveals that the hope-sacrifice association is stronger at higher levels of psychological restoration, whereas self-actualization is associated with weaker relationships. Complementary fsQCA results further reveal multiple configurations associated with high financial sacrifice willingness, highlighting configurational complexity and equifinality in sustainable consumption behavior. Originality/value This study contributes to sustainable consumption research by integrating cognitive validation and emotional motivation mechanisms to examine willingness to make financial sacrifices behaviors, while combining symmetric and configurational analytical approaches to capture the complexity of climate-related consumption decisions.",
-    "authors": [
-      "Ngan Thanh Nguyen",
-      "Long Hoang Cuu",
-      "Thong Minh Phan",
-      "Khoi Minh Nguyen"
+      "Андрей Викторович Келлер (Andrei Viktorovich Keller)"
     ],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20neon%20storefront%20retail%20window%20film%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Urban Studies",
-    "title": "Understanding quiet quitting among generation z employees: The mediating role of job boredom",
-    "journal": "Journal of Innovation in Business and Economics",
-    "year": "2026",
-    "date": "2026-12-17",
-    "doi": "10.22219/jibe.v10i02.45333",
-    "url": "https://doi.org/10.22219/jibe.v10i02.45333",
-    "abstract": "Quiet quitting among Generation Z employees challenges conventional assumptions regarding the relationship between work engagement and withdrawal-related behavior. Drawing on Job Demands–Resources (JD-R) theory, this study examines the relationships among work engagement, job boredom, and quiet quitting, with job boredom as a mediator. Data were collected from 390 Generation Z employees with work experience in Jakarta, Indonesia, and analyzed using partial least squares structural equation modeling (PLS-SEM) with a disjoint two-stage approach. The findings support all four nondirectional hypotheses. Work engagement was positively associated with both job boredom and quiet quitting, while job boredom was positively associated with quiet quitting. The significant direct and indirect effects indicated complementary mediation. Sensitivity analysis demonstrated consistent structural findings across alternative measurement specifications of quiet quitting. Predictive assessment established out-of-sample predictive relevance, although predictive superiority over the linear model benchmark was not established. These findings extend the application of JD-R theory by highlighting the potential coexistence of psychological engagement, boredom, and work-boundary behaviors. Practically, organizations should assess the quality of employee engagement and perceived work stimulation rather than interpret quiet quitting solely as a consequence of low engagement.",
-    "authors": [
-      "Danang Prihandoko",
-      "Agung Sudjatmoko",
-      "Hasan Fauzi"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20urban%20street%20architecture%20warm%20film%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Food Industry / Science / Design",
-    "title": "Ultrasonic Extraction of Bioactive Compounds from Butia eriospatha Using NADES: Screening and Process Optimization",
-    "journal": "Food Technology and Biotechnology",
-    "year": "2026",
-    "date": "2026-12-17",
-    "doi": "10.17113/ftb.64.04.26.9515",
-    "url": "https://doi.org/10.17113/ftb.64.04.26.9515",
-    "abstract": "Research background. Butia eriospatha (Mart. ex Drude) Becc. is a palm native to southern Brazil whose fruits contain high levels of antioxidant compounds, including phenolic compounds, carotenoids and ascorbic acid. Driven by the demand for sustainable extraction routes, natural deep eutectic solvents (NADES) combined with ultrasound-assisted extraction (UAE) have emerged as a promising alternative to conventional organic solvents for plant matrices. Experimental approach. This study aimed to optimize the extraction of bioactive compounds from the pulp–peel mixture of B. eriospatha using NADES as extraction media in combination with UAE. Three formulations (ChCl–Gly, ChCl–TA and ChCl–LA) were screened, resulting in the selection of ChCl–Gly (1:2 mol/mol). Subsequent extractions were performed using UAE (25 kHz; 165 W) based on Box–Behnken and 3² factorial designs, varying temperature, extraction time and liquid-to-solid ratio, with 50 % (by volume) ethanol as the control solvent. Extracts were analyzed for total phenolic content (TPC), total flavonoid content (TFC), total carotenoids (TC), ascorbic acid (AA) and antioxidant activity (DPPH, ABTS and FRAP). Results and conclusions. Quadratic modeling integrated with a desirability function identified 41 °C and 60 min as the optimal condition, yielding TFC≈8.3 mg QE/g, TPC=166.5 mg GAE/g, ABTS≈139.0 mg TE/g and TC=93.5 mg β-carotene/100 g, values superior or comparable to ethanol. In the 3² design, DPPH, FRAP and AA were also quantified outside the desirability model, showing high performance in the optimized extract (DPPH≈112.0 mg TE/g; FRAP≈1000.0 mg TE/g; AA≈5.0 mg/100 g). The optimized extract exhibited high thermal stability (60–80 °C for 120 min) and photostability over 96 h (<2 % variation in TPC), indicating low molecular degradation and preservation of antioxidant activity. Novelty and scientific contribution. The ChCl–Gly/UAE system showed superior extraction efficiency, strong selectivity toward bioactive compounds and high metabolite stability, establishing it as a high-yield, reproducible and industrially applicable green technology. The findings highlight B. eriospatha as a regional source of functional ingredients and position NADES as stable and strategically sustainable solvents for food, pharmaceutical, cosmetic and nutraceutical applications.",
-    "authors": [
-      "Daiana Alves Machado",
-      "Renata Dinnies Santos Salem"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20food%20science%20laboratory%20packaging%20prototype%20cinematic%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20city%20hall%20corridor%20documentary%20film%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
     "field": "Consumer Research",
-    "title": "Two decades of family–school–community research in China and Azerbaijan: A systematic review and comparative research mapping (2005–2026)",
-    "journal": "Journal of Pedagogical Sociology and Psychology",
+    "title": "ZWILCH functions as a diagnostic and prognostic biomarker in gastric cancer and its association with glucose metabolism remodeling",
+    "journal": "European Journal of Medical Research",
     "year": "2026",
-    "date": "2026-12-17",
-    "doi": "10.33902/jpsp.202650259",
-    "url": "https://doi.org/10.33902/jpsp.202650259",
-    "abstract": "Research on family–school–community collaboration has expanded rapidly, yet systematic knowledge remains concentrated in Anglo-American contexts. This review maps two decades of scholarship on joint family, school, and community educational activity in China and Azerbaijan, two post-socialist systems with recent family-education legislation but sharply different research capacity. A systematic review and comparative research mapping was conducted following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses statement. Records were retrieved from the China National Knowledge Infrastructure (CNKI; 4,484 journal articles and dissertations), OpenAlex and ERIC (1,256 records), and hand-searching of Azerbaijani journals and repositories (15 records). A transparent rule-based triage, with manual adjudication of 1,485 borderline records, was verified through a stratified re-implementation audit on one tenth of the records. Of 5,755 records screened, 3,520 formed the analysis corpus, comprising 3,497 China-side and 23 Azerbaijan-side records. Chinese output grew from a handful of studies in 2005 to over 300 dissertations annually by 2023–2024; Azerbaijani scholarship emerged only in 2018 and remains largely confined to gray literature. Thematically, China shifted from imported models of parental involvement toward policy-driven “collaborative education” mechanisms, while Azerbaijani work concentrates on teacher–parent communication and inclusive education. The asymmetry, approximately 152 China-side records for every Azerbaijani one, reflects differences in research institutionalization rather than policy commitment. Epstein’s overlapping spheres framework circulates widely in China but remains marginal in Azerbaijan, where only one study operationalizes it, suggesting that comparative theory-building requires infrastructure investment before evidence synthesis.",
+    "date": "2026-12-18",
+    "doi": "10.1186/s40001-026-05603-2",
+    "url": "https://doi.org/10.1186/s40001-026-05603-2",
+    "abstract": "Abstract Background Gastric cancer (GC) is a common malignancy of the digestive tract, and its therapeutic efficacy is limited by tumor heterogeneity. This study aimed to identify novel diagnostic and prognostic biomarkers to optimize precision therapy and clinical management of GC. Methods Multiple GEO datasets were analyzed using differential expression analysis and weighted gene co-expression network analysis (WGCNA) to identify key genes. Least absolute shrinkage and selection operator (LASSO) regression and Kaplan–Meier survival analysis were used to identify prognostic genes, and receiver operating characteristic (ROC) analysis was performed to evaluate their diagnostic value. Single-cell RNA sequencing, immune profiling, and mutation analyses were performed to investigate the biological role of the identified biomarker. Cell Counting Kit-8 (CCK-8), colony formation, and flow cytometry assays were subsequently performed to characterize its biological functions. Glycolytic metabolism was evaluated using assays of glucose uptake, lactate production, and oxygen consumption. Results A total of 32 key differentially expressed genes (DEGs) were identified from six GEO datasets, of which 11 were selected as candidate genes using LASSO–Cox regression. Among these candidates, ZWILCH was confirmed to have both diagnostic and prognostic value. Single-cell analysis revealed an association between ZWILCH and glycolytic reprogramming, whereas immune profiling revealed an association between ZWILCH and reduced CD8 + T-cell infiltration, suggesting an immunosuppressive tumor microenvironment (TME). ZWILCH knockdown inhibited GC cell proliferation and survival, with these effects being associated with a glycolytic metabolic phenotype. Conclusions ZWILCH may serve as a diagnostic, immunological, and prognostic biomarker for GC. Its association with glycolytic reprogramming suggests a potential mechanistic link that warrants further investigation, highlighting ZWILCH as a promising candidate therapeutic target for the personalized management of GC.",
     "authors": [
-      "Yuyuan Gou",
-      "Heydar Allahyar Oglu Jafarov"
+      "Tianyu Huang",
+      "Yi Shi",
+      "Bing Zhu",
+      "Sheng Wang"
     ],
     "citations": 0,
     "image": "https://source.unsplash.com/1200x800/?film%20photography%20hands%20holding%20everyday%20objects%20soft%20halation%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
-    "field": "Public Policy",
-    "title": "The Role of Culture in Preventing Extremism and Forming Sustainable Immunity to Radical Ideology",
-    "journal": "Culture: Management, Economics and Law",
-    "year": "2026",
-    "date": "2026-12-17",
-    "doi": "10.18572/2070-2159-2026-4-6-14",
-    "url": "https://doi.org/10.18572/2070-2159-2026-4-6-14",
-    "abstract": "The scientific article looks at the key role of culture as a strategic resource in preventing extremism and building society's resilience to radical ideology. The author analyzes the mechanisms through which traditional and modern cultural values, historical memory, and national identity help strengthen civic engagement and reduce individuals' vulnerability to destructive influence. Special attention is given to the potential of art, education, and outreach projects in developing critical thinking, empathy, and tolerance. Using an interdisciplinary approach, the author proposes a conceptual model for integrating cultural practices into governmental and community programs against radicalization, arguing for the need to create a unified cultural space as a foundation for social stability and national security.",
-    "authors": [
-      "Dmitry Yu. Kamyshansky"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20government%20office%20window%20night%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
     "field": "Family Studies",
-    "title": "THE PROGRESS OF GRAPEVINE CULTIVATION AND THE FORMS OF ITS CULTIVATION IN THE MUNICIPALITIES OF LUSHNJE AND DIVJAKA",
-    "journal": "Journal of Agriculture and Sustainable Rural Development-JASRD",
+    "title": "Youth as ethical agents in climate justice: a trinational qualitative study",
+    "journal": "Child and Adolescent Psychiatry and Mental Health",
     "year": "2026",
-    "date": "2026-12-17",
-    "doi": "10.62792/ut.jasrd.v4.i7-8.p3413",
-    "url": "https://doi.org/10.62792/ut.jasrd.v4.i7-8.p3413",
-    "abstract": "Grapevine is a plant of great economic value. It is cultivated in many countries around the world and almost throughout the territory of our country, adapting to a variety of microclimates and different soil types. The grapevine culture is of great importance to the agricultural economy of our country, as its product, grapes, is a fruit with high nutritional value, because it contains a high percentage of sugar and vitamins that are easily absorbed by the human body. In addition, wine, as the main by-product of grapes, should also be included in the daily diet. It has been calculated that the annual wine consumption rate for an adult should be around 100-120 ml per day or 36.5 – 43.8 liters/year. Grapevine, compared to other fruit trees, is a plant that grows quickly and enters production early, repaying basic expenses in a short time, gives considerable yields and production per unit area, rationally utilizes sloping, dry lands, unusable wastelands more profitably than other crops and ultimately supplies the food industry with raw materials for a long time (August-October). Its main product, grapes, is used primarily in wine, juice, distilled liqueurs, in dry form and fresh consumption. Grapes are easily preserved in climate-controlled environments and are consumed even during the winter. It contains significant amounts of sugars, such as glucose (15-20%), which are easily assimilated by the human body, various acids such as tartaric acid, malic acid, (0.5-1.4%), mineral salts of phosphorus, iron, potassium, calcium, copper, zinc, etc. (0.3-0.5%), enzymes and various vitamins such as A, B, C, E, etc. The calorific value of 1 kg of fresh grapes is equal to 1 kg of milk, 0.5 kg of meat or 10 eggs. The consumption of fresh grapes in significant quantities serves to regulate the normal activity of the liver, kidneys, nervous system, cure arthritis, and purify the blood.",
+    "date": "2026-12-18",
+    "doi": "10.1186/s13034-026-01229-8",
+    "url": "https://doi.org/10.1186/s13034-026-01229-8",
+    "abstract": "",
     "authors": [
-      "Ensi TOLI"
+      "Amber Acquaye",
+      "Andrés Martin",
+      "Débora Tseng Chou",
+      "Emilio Abelama Neto"
     ],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20home%20interior%20hands%20family%20cinematic%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?soft%20grain%20household%20objects%20family%20life%20editorial%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
     "field": "Management",
-    "title": "Modeling resilient retail logistics networks: a multi-objective framework",
-    "journal": "Journal of Modelling in Management",
+    "title": "Why pavements crack differently across space: a geospatial data-driven approach",
+    "journal": "Engineering, Construction and Architectural Management",
     "year": "2026",
-    "date": "2026-12-17",
-    "doi": "10.1108/jm2-01-2026-0013",
-    "url": "https://doi.org/10.1108/jm2-01-2026-0013",
-    "abstract": "Purpose This study aims to develop a modeling framework for retail logistics network design that balances profitability, resilience and market coverage under disruption. Design/methodology/approach The authors formulate a tri-objective mixed-integer linear programming model integrating three-echelon structure (suppliers-DCs-stores), hierarchical supplier classification, bi-directional transportation risk and multi-echelon inventory positioning. Resilience is operationalized through supplier diversification metrics (HHI), route risk exposure and strategic inventory buffering. Uncertainty is captured through hybrid fuzzy-stochastic scenarios encompassing capacity losses, route failures and demand variability. Findings The analysis identifies three model-based design principles. Supplier diversification is the dominant resilience lever: the optimizer progressively broadens the sourcing base as the resilience target rises. Inventory is concentrated at distribution centers (85:15 DC-to-store safety-stock split), exploiting risk pooling. High-risk route exposure is capped near 22%, balancing efficiency and robustness. The balanced configuration retains 73% of maximum profit while improving market coverage by nine percentage points and maintaining service above 87% through severe disruptions. Practical implications Managers receive decision support tools translating resilience into concrete design parameters. Quantified principles enable evaluating diversification against validated benchmarks. Adaptive rules link risk indicators to network parameters for quarterly re-optimization. Originality/value This research operationalizes resilience through multi-objective framework with explicit Pareto trade-offs, advancing beyond penalty-parameter approaches. Integration of hierarchical suppliers, bi-directional risk and two-stage 1 inventory within three-echelon retail framework addresses gaps in manufacturing-oriented models. Model-based principles quantify inflection points where marginal resilience benefits equal costs.",
+    "date": "2026-12-18",
+    "doi": "10.1108/ecam-02-2026-0261",
+    "url": "https://doi.org/10.1108/ecam-02-2026-0261",
+    "abstract": "Purpose Monitoring infrastructure quality using remote sensing and multi-source sensor data is an important research challenge. Assessing factors affecting road infrastructure performance is essential for more effective maintenance budget allocation and pavement engineering decisions. However, most existing studies evaluate average impacts across the network but ignore local differences and interactions that vary by location. This paper aims to address the aforementioned research gap. Design/methodology/approach This study develops a locally optimized stratified power (LOSP) model that integrates the local indicator of stratified power and geographically optimal zones-based heterogeneity models to assess the localized determinant power of individual variables and their interactions, and applies it to analyze the spatially varying determinants of road pavement cracking. Findings Results show that the LOSP model effectively captures locally varying explanatory strength and spatial heterogeneity in variable significance. In the study area, deterioration and pavement-related variables, such as roughness index and surface age, are identified as primary factors and their explanatory power varies substantially across space. In addition, these variables show important interaction determinant power when combined with traffic, climate and environmental factors to explain variation in pavement cracking. The LOSP model reveals that remote sensing, multi-sensor and geospatial variables account for between 41.3% and 86.7% of the variation in pavement cracks across the region, whereas traditional global models provide only a uniform contribution estimate of 53.7%. Originality/value By enabling spatially explicit quantification of localized explanatory power for individuals and interactions, LOSP enhances analytical precision and provides broad methodological and practical contributions to geospatial modeling, infrastructure diagnostics and spatial decision support.",
     "authors": [
-      "Hamza Adeinat",
-      "Iman Adeinat"
+      "Chunjiang Chen",
+      "Deheng Zeng",
+      "Yujuan She",
+      "Peng Wu"
     ],
     "citations": 0,
     "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20meeting%20room%20afternoon%20light%20editorial%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
-    "field": "Psychology",
-    "title": "Mengungkap Anteseden Workaholism : Tinjauan Sistematis atas Faktor Kepribadian, Tuntutan Pekerjaan, dan Iklim Organisasi",
-    "journal": "Indonesian Journal of Humanities and Social Sciences",
+    "field": "Marketing",
+    "title": "Understanding the drivers of plant-based meat consumption: integrating the norm activation model and five-factor model of personality using PLS-SEM and NCA",
+    "journal": "Asia Pacific Journal of Marketing and Logistics",
     "year": "2026",
-    "date": "2026-12-17",
-    "doi": "10.33367/ijhss.v7i4.10152",
-    "url": "https://doi.org/10.33367/ijhss.v7i4.10152",
-    "abstract": "Workaholism is increasingly recognized as a compulsive form of excessive dedication to work that is more closely associated with a decline in well-being than with superior performance. However, research on its antecedent factors remains scattered across various studies, with personality traits and organizational climate examined separately in their respective literatures. This systematic literature review synthesizes the empirical evidence on the factors that predict workaholism and integrates these findings into a cross-domain model. Following the PRISMA 2020 and JBI guidelines, a search by database Scopus identified 387 articles, and 20 studies selected and published between 2016 and 2026 were included in this review. All studies involved adult workers and measured workaholism using validated instruments. Predictors were grouped into five data-driven domains and mapped based on direction and consistency. The findings indicate that research remains concentrated on dispositional predictors, while the organizational climate and sociodemographic domains are still relatively underrepresented. Job demands, excessive work climate, maladaptive perfectionism, negative emotionality, and managerial position emerged as the most consistent predictors.",
+    "date": "2026-12-18",
+    "doi": "10.1108/apjml-12-2025-2774",
+    "url": "https://doi.org/10.1108/apjml-12-2025-2774",
+    "abstract": "Purpose This study explores the determinants of consumer intention to consume plant-based meat alternatives (PBMAs) in Malaysia. It investigates the mediating role of personal norms (PN) in the relationships of awareness of consequences (AC) and ascription of responsibility (AR) with consumer intention to consume PBMAs, within the norm activation model (NAM). It also considered food neophobia (FN) as a separate personality-related predictor, drawing on the five-factor model of personality (FFM) literature. Design/methodology/approach Data from 438 non-vegetarian adults in Malaysia were collected through an online survey and analysed using partial least squares structural equation modelling (PLS-SEM) and necessary condition analysis (NCA) in SmartPLS 4. Findings Both AC and AR significantly influenced PN and were identified as necessary conditions for PN. AC had a significant direct effect on intention to consume PBMAs and was identified as a necessary condition. In contrast, AR had no significant direct effect on intention to consume PBMAs and was not identified as a necessary condition. PN positively influenced intention to consume PBMAs, whereas FN had a negative influence; however, neither was identified as a necessary condition. PN partially mediated the relationship between AC and intention to consume PBMAs and fully mediated the relationship between AR and intention to consume PBMAs. Originality/value This study provides a more comprehensive understanding of PBMAs consumption intention by bringing together pro-social motivations, food neophobia and necessary conditions. It offers further empirical insights into the mediating role of personal norms in the PBMAs context and demonstrates how combining PLS-SEM and NCA distinguishes significant predictors from necessary conditions. These findings provide theoretical and methodological contributions, as well as practical guidance for promoting PBMAs consumption in Malaysia.",
     "authors": [
-      "Rini Andita Angelica Saragih",
-      "Olievia Prabandini Mulyana"
+      "Hui Lim",
+      "Joseph Kee-Ming Sia",
+      "Jie Min Ho"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20brand%20packaging%20still%20life%20editorial%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Mental Health",
+    "title": "Tumor multiplicity and post-transplant survival in hepatocellular carcinoma under expanded morphologic criteria",
+    "journal": "World Journal of Transplantation",
+    "year": "2026",
+    "date": "2026-12-18",
+    "doi": "10.5500/wjt.129591",
+    "url": "https://doi.org/10.5500/wjt.129591",
+    "abstract": "BACKGROUND Expanded morphologic criteria have increased access to liver transplantation (LT) for patients with hepatocellular carcinoma (HCC). In Brazil, a country with one of the world’s largest publicly funded transplantation programs, the Milan-Brazil Criteria (MBC) have been adopted to expand transplant eligibility by excluding nodules smaller than 2 cm from tumor-count limits. However, the prognostic impact of tumor multiplicity under these expanded criteria remains incompletely understood. Evaluating this association in a large cohort may provide clinically relevant evidence regarding long-term outcomes within this transplantation framework. AIM To evaluate the association between tumor nodule count, determined by explant pathology, and overall survival (OS) after LT for HCC, particularly among patients fulfilling the MBC. METHODS This retrospective multicenter cohort included 990 patients who underwent LT for HCC between 2012 and 2021 and survived more than 30 days after transplantation, constituting the primary analysis cohort. Tumor number and size were assessed using pathological examination of the explanted liver. Patients were evaluated according to the Milan Criteria and MBC, and tumor multiplicity was examined both by total nodule count and after excluding nodules smaller than 1 cm. OS was estimated using the Kaplan-Meier method, with comparisons across groups. Cox proportional hazards regression was used to examine associations with mortality during follow-up, while logistic regression assessed mortality at 60 months. Additional multivariable Cox models adjusted for recipient age, sex, pretransplant model for end-stage liver disease score (MELD), and either largest tumor diameter or cumulative tumor diameter. Subgroup analyses focused on patients whose explant findings fulfilled the MBC. RESULTS OS at 60 months was 72.3%. Survival was 77.4% among patients within the Milan Criteria, 66.3% among those beyond Milan but within MBC, and 52.5% among those outside both criteria. Survival differed significantly across tumor nodule-count groups (P = 0.004). Compared with patients with 0-1 nodule, those with six or more nodules had poorer OS [hazard ratio (HR) 1.96, 95% confidence interval (CI) 1.36-2.81; P < 0.001]. Increasing nodule count was also associated with greater odds of death at 60 months (odds ratio: 1.167, 95%CI: 1.075-1.267; P < 0.001). When only nodules measuring at least 1 cm were considered, the association persisted (HR: 2.10, 95%CI: 1.27-3.48; P = 0.004). Among the 877 patients fulfilling MBC, six or more nodules remained associated with poorer survival (HR: 2.07, 95%CI: 1.40-3.07; P < 0.001). After excluding nodules smaller than 1 cm, the association persisted (HR: 3.02, 95%CI: 1.70-5.35; P < 0.001). In multivariable analysis, the association for ≥ 6 nodules persisted after adjustment for largest tumor diameter (adjusted HR: 1.95; 95%CI: 1.35-2.82; P < 0.001), but was attenuated after adjustment for cumulative tumor diameter (adjusted HR: 0.97; 95%CI: 0.56-1.66; P = 0.902). CONCLUSION Greater tumor multiplicity on explant pathology was associated with poorer survival after LT for HCC, including among recipients fulfilling expanded morphologic criteria. These findings support further evaluation of tumor nodule count as a prognostic marker alongside pretransplant radiological and biological variables. However, the prognostic contribution of tumor multiplicity may overlap with cumulative tumor burden, and its usefulness for pretransplant selection requires further validation using radiological and biological data.",
+    "authors": [
+      "Mirella M M Marta",
+      "Paulo Celso B Massarollo",
+      "Vincenzo Pugliese",
+      "Bárbara B Benini"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20hospital%20corridor%20quiet%20warm%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Food Industry / Science / Design",
+    "title": "Transformation of service performance during a difficult time: quality from customers’ perspective",
+    "journal": "International Journal of Quality & Reliability Management",
+    "year": "2026",
+    "date": "2026-12-18",
+    "doi": "10.1108/ijqrm-12-2025-0437",
+    "url": "https://doi.org/10.1108/ijqrm-12-2025-0437",
+    "abstract": "Purpose Motivated by the theory of consumption value, this study attempts to understand and theorize the way hotel service quality from customers’ perspective transformed during a difficult time. Design/methodology/approach Drawing from the theory of consumption value, transformative learning theory and relevant literature, hypotheses were developed. Consumer review data were extracted from TripAdvisor. Topic modelling, sentiment analysis and regression analysis were performed to understand hotel service performance and consumers’ hospitality experience. Findings Operations and processes, social values, emotional value and aesthetic aspects are major dimensions of customer service. We find significant improvement in service operations’ performance as time progresses; however, customer satisfaction with respect to social and emotional value worsens. We further dive deeper by exploring the way customers’ experiences differ across crisis timeline, hotel types and city types. Originality/value We uncovered important topics and hotel performance dimensions that were critical in a crisis. The nuances of service delivery process transformation and customer satisfaction in the hotel sector during a time of emergency are highlighted to derive competitive success in the future.",
+    "authors": [
+      "Gopal Kumar",
+      "Ramkumar M",
+      "Jighyasu Gaur"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20food%20packaging%20graphic%20design%20editorial%20still%20life%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Psychology",
+    "title": "Temporal shifts in human perception of automated vehicles",
+    "journal": "Nature Communications",
+    "year": "2026",
+    "date": "2026-12-18",
+    "doi": "10.1038/s41467-026-81148-6",
+    "url": "https://doi.org/10.1038/s41467-026-81148-6",
+    "abstract": "Abstract Over the past decade, the landscape of automated vehicles (AVs) has shifted across technical, legal, and psychological domains. How public attitudes have moved with it is unclear. In eight vignette studies in the US and China (2022–2023, N = 5,358), we examine participant judgements of crash scenarios in which a shared-control vehicle kills a pedestrian, where a primary driver operates the car and a secondary driver can override them. Here we show that US and Chinese participants blame the primary driver more, whether human or machine. Five years earlier, a previous study suggested that US participants blamed the human driver in either role. The present study found that blame now follows control. Moreover, a four-wave survey (2020–2023, N = 4,898) and 401,493 AV-related Weibo posts (2014–2023) in China show declining optimism for AVs. These results suggest that public opinions about AV have evolved over time.",
+    "authors": [
+      "Peidong Mei",
+      "Yueying Chu",
+      "Yunhao Cai",
+      "Peng Liu"
     ],
     "citations": 0,
     "image": "https://source.unsplash.com/1200x800/?analog%20film%20portrait%20silhouette%20warm%20halation%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Urban Studies",
+    "title": "Sunspot records at Specola Solare Ticinese in Locarno",
+    "journal": "Journal of Space Weather and Space Climate",
+    "year": "2026",
+    "date": "2026-12-18",
+    "doi": "10.1051/swsc/2026043",
+    "url": "https://doi.org/10.1051/swsc/2026043",
+    "abstract": "Since 1957 the Specola Solare Ticinese observatory in Locarno has collected photospheric observations for the determination of the Sunspot Number. Here, we present the results of a recent archiving and digitization project aimed at preserving and disseminating the observational data, including a sunspot group database created and published online. Among other information, the database incorporates the values of two different counting methods: the weighted counting method taught to the Specola’s former observers by Waldmeier and the unweighted counting method applied additionally at Specola since 2014, which became the reference after the 2015 revision that led to a new version of the International Sunspot Number. The unweighted counting was applied to the archived and digitized past sunspot drawings. We present the resulting data for the period 1981-2025 and we compare the data obtained by the two counting methods. We report that the inflation factor produced by weighting decreases at high solar activity and that it is on average 1.147. In addition we found that the dependence of the inflation factor on the sunspot number is quite irregular at low sunspot number values.",
+    "authors": [
+      "Renzo Ramelli",
+      "Marco Cagnotti",
+      "Mario Gatti",
+      "Michele Bianda"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?documentary%20urban%20planning%20buildings%20analog%20film%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   }
 ]
