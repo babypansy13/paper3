@@ -1,159 +1,151 @@
 [
   {
-    "field": "Public Policy",
-    "title": "«Свое» и «чужое» в повести Н. С. Лескова «Островитяне»",
-    "journal": "Chinese Journal of Slavic Studies",
-    "year": "2026",
-    "date": "2026-12-18",
-    "doi": "10.1515/cjss-2026-0001",
-    "url": "https://doi.org/10.1515/cjss-2026-0001",
-    "abstract": "Аннотация Цель статьи проанализировать творчество Н. С. Лескова в контексте межкультурного диалога, в котором, с одной стороны, писателя волнуют отношения людей различных этнокультурных групп, с другой, затрагиваются такие фундаментальные вопросы человеческого существования, как смысл жизни, границы веры, основания любви. Писатель не замыкается на узких проблемах национальной принадлежности или изолированных «польского», «еврейского», «немецкого» или «остзейского» вопросов. Нас интересует, каким образом писателю удается в своей творческой лаборатории изобразить сложное взаимодействие представителей разных культурных и национальных традиций, во время которого рождается нечто третье – мир людей, протягивающих друг другу руку. Метод исторической имагологии позволяет показать проблематику «своего» и «чужого» во время рождения национальных идеологий. Особенность взгляда Н. С. Лескова видится в первую очередь как противодействие национальным штампам, в его общечеловеческом запросе поверх «своего» и «чужого», которые не являются границами, но окнами в большой мир людей. На примере отношений русских и немцев в повести «Островитяне» показана неоднозначность и противоречивость межкультурного диалога, несводимая к односложным ответам на полемически заостренные вопросы, где национальная идентичность и принадлежность к определенной конфессии не являются определяющими в оценке человека. Результаты исследования показывают продуктивность данного подхода, где тонкая сенсорика писателя дает историку ключ к решению сложных вопросов в преодолении фактора времени, возможность идентифицировать «нерв эпохи» и «дух времени», локализовать желания, чаяния и поступки конкретных людей, во многом определявших судьбы будущих поколений.",
-    "authors": [
-      "Андрей Викторович Келлер (Andrei Viktorovich Keller)"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20city%20hall%20corridor%20documentary%20film%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
     "field": "Consumer Research",
-    "title": "ZWILCH functions as a diagnostic and prognostic biomarker in gastric cancer and its association with glucose metabolism remodeling",
-    "journal": "European Journal of Medical Research",
+    "title": "The Mediating Effect of OrganizationalResilience on the Effect of Intrapreneurship on OrganizationalAgility",
+    "journal": "Journal of Business Research - Turk",
     "year": "2026",
-    "date": "2026-12-18",
-    "doi": "10.1186/s40001-026-05603-2",
-    "url": "https://doi.org/10.1186/s40001-026-05603-2",
-    "abstract": "Abstract Background Gastric cancer (GC) is a common malignancy of the digestive tract, and its therapeutic efficacy is limited by tumor heterogeneity. This study aimed to identify novel diagnostic and prognostic biomarkers to optimize precision therapy and clinical management of GC. Methods Multiple GEO datasets were analyzed using differential expression analysis and weighted gene co-expression network analysis (WGCNA) to identify key genes. Least absolute shrinkage and selection operator (LASSO) regression and Kaplan–Meier survival analysis were used to identify prognostic genes, and receiver operating characteristic (ROC) analysis was performed to evaluate their diagnostic value. Single-cell RNA sequencing, immune profiling, and mutation analyses were performed to investigate the biological role of the identified biomarker. Cell Counting Kit-8 (CCK-8), colony formation, and flow cytometry assays were subsequently performed to characterize its biological functions. Glycolytic metabolism was evaluated using assays of glucose uptake, lactate production, and oxygen consumption. Results A total of 32 key differentially expressed genes (DEGs) were identified from six GEO datasets, of which 11 were selected as candidate genes using LASSO–Cox regression. Among these candidates, ZWILCH was confirmed to have both diagnostic and prognostic value. Single-cell analysis revealed an association between ZWILCH and glycolytic reprogramming, whereas immune profiling revealed an association between ZWILCH and reduced CD8 + T-cell infiltration, suggesting an immunosuppressive tumor microenvironment (TME). ZWILCH knockdown inhibited GC cell proliferation and survival, with these effects being associated with a glycolytic metabolic phenotype. Conclusions ZWILCH may serve as a diagnostic, immunological, and prognostic biomarker for GC. Its association with glycolytic reprogramming suggests a potential mechanistic link that warrants further investigation, highlighting ZWILCH as a promising candidate therapeutic target for the personalized management of GC.",
+    "date": "2026-12-19",
+    "doi": "10.20491/isarder.2025.2122",
+    "url": "https://isarder.org/index.php/isarder/article/download/2447/2424/2374",
+    "abstract": "Purpose –This study aims to examine the effect of intrapreneurship on organizational agility and the mediating role of organizational resilience in this effect.Design/methodology/approach –The sample of the study consists of individuals working in 138 IT firms operating in İstanbul. From this population, 530 people were reached and data were collected through online survey method.Results–Research findings show that intrapreneurship has a direct positive effect on organizational agility. In addition, organizational resilience was found to play a significant mediating role on this effect.Discussion –The results obtained reveal that intrapreneurship and organizational resilience are important factors in the processes of coping with uncertainties and ensuring long-term success of organizations. In this context, adopting strategies that support intrapreneurship and increase resilience in management practices is critical for increasing organizational agility and gaining competitive advantage.",
     "authors": [
-      "Tianyu Huang",
-      "Yi Shi",
-      "Bing Zhu",
-      "Sheng Wang"
+      "H. Ateşoğlu",
+      "H. Demirkaya"
     ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?film%20photography%20hands%20holding%20everyday%20objects%20soft%20halation%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Family Studies",
-    "title": "Youth as ethical agents in climate justice: a trinational qualitative study",
-    "journal": "Child and Adolescent Psychiatry and Mental Health",
-    "year": "2026",
-    "date": "2026-12-18",
-    "doi": "10.1186/s13034-026-01229-8",
-    "url": "https://doi.org/10.1186/s13034-026-01229-8",
-    "abstract": "",
-    "authors": [
-      "Amber Acquaye",
-      "Andrés Martin",
-      "Débora Tseng Chou",
-      "Emilio Abelama Neto"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?soft%20grain%20household%20objects%20family%20life%20editorial%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Management",
-    "title": "Why pavements crack differently across space: a geospatial data-driven approach",
-    "journal": "Engineering, Construction and Architectural Management",
-    "year": "2026",
-    "date": "2026-12-18",
-    "doi": "10.1108/ecam-02-2026-0261",
-    "url": "https://doi.org/10.1108/ecam-02-2026-0261",
-    "abstract": "Purpose Monitoring infrastructure quality using remote sensing and multi-source sensor data is an important research challenge. Assessing factors affecting road infrastructure performance is essential for more effective maintenance budget allocation and pavement engineering decisions. However, most existing studies evaluate average impacts across the network but ignore local differences and interactions that vary by location. This paper aims to address the aforementioned research gap. Design/methodology/approach This study develops a locally optimized stratified power (LOSP) model that integrates the local indicator of stratified power and geographically optimal zones-based heterogeneity models to assess the localized determinant power of individual variables and their interactions, and applies it to analyze the spatially varying determinants of road pavement cracking. Findings Results show that the LOSP model effectively captures locally varying explanatory strength and spatial heterogeneity in variable significance. In the study area, deterioration and pavement-related variables, such as roughness index and surface age, are identified as primary factors and their explanatory power varies substantially across space. In addition, these variables show important interaction determinant power when combined with traffic, climate and environmental factors to explain variation in pavement cracking. The LOSP model reveals that remote sensing, multi-sensor and geospatial variables account for between 41.3% and 86.7% of the variation in pavement cracks across the region, whereas traditional global models provide only a uniform contribution estimate of 53.7%. Originality/value By enabling spatially explicit quantification of localized explanatory power for individuals and interactions, LOSP enhances analytical precision and provides broad methodological and practical contributions to geospatial modeling, infrastructure diagnostics and spatial decision support.",
-    "authors": [
-      "Chunjiang Chen",
-      "Deheng Zeng",
-      "Yujuan She",
-      "Peng Wu"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20meeting%20room%20afternoon%20light%20editorial%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "citations": 1,
+    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20editorial%20still%20life%20personal%20objects%20warm%20morning%20light%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
     "field": "Marketing",
-    "title": "Understanding the drivers of plant-based meat consumption: integrating the norm activation model and five-factor model of personality using PLS-SEM and NCA",
-    "journal": "Asia Pacific Journal of Marketing and Logistics",
+    "title": "VISUAL OUTCOMES OF PHACOEMULSIFICATION IN POSTERIOR SUBCAPSULAR VERSUS NUCLEAR CATARACT — A SYSTEMATIC REVIEW AND META-ANALYSIS",
+    "journal": "The International Journal of Medical Science and Health Research",
     "year": "2026",
-    "date": "2026-12-18",
-    "doi": "10.1108/apjml-12-2025-2774",
-    "url": "https://doi.org/10.1108/apjml-12-2025-2774",
-    "abstract": "Purpose This study explores the determinants of consumer intention to consume plant-based meat alternatives (PBMAs) in Malaysia. It investigates the mediating role of personal norms (PN) in the relationships of awareness of consequences (AC) and ascription of responsibility (AR) with consumer intention to consume PBMAs, within the norm activation model (NAM). It also considered food neophobia (FN) as a separate personality-related predictor, drawing on the five-factor model of personality (FFM) literature. Design/methodology/approach Data from 438 non-vegetarian adults in Malaysia were collected through an online survey and analysed using partial least squares structural equation modelling (PLS-SEM) and necessary condition analysis (NCA) in SmartPLS 4. Findings Both AC and AR significantly influenced PN and were identified as necessary conditions for PN. AC had a significant direct effect on intention to consume PBMAs and was identified as a necessary condition. In contrast, AR had no significant direct effect on intention to consume PBMAs and was not identified as a necessary condition. PN positively influenced intention to consume PBMAs, whereas FN had a negative influence; however, neither was identified as a necessary condition. PN partially mediated the relationship between AC and intention to consume PBMAs and fully mediated the relationship between AR and intention to consume PBMAs. Originality/value This study provides a more comprehensive understanding of PBMAs consumption intention by bringing together pro-social motivations, food neophobia and necessary conditions. It offers further empirical insights into the mediating role of personal norms in the PBMAs context and demonstrates how combining PLS-SEM and NCA distinguishes significant predictors from necessary conditions. These findings provide theoretical and methodological contributions, as well as practical guidance for promoting PBMAs consumption in Malaysia.",
+    "date": "2026-12-19",
+    "doi": "10.70070/k9axwh40",
+    "url": "https://doi.org/10.70070/k9axwh40",
+    "abstract": "Introduction: Posterior subcapsular cataract (PSC) and nuclear cataract (NC) differ in the anatomical location of the opacity, in the symptoms they produce and in the mechanical demands they impose during phacoemulsification. PSC lies close to the nodal point of the eye and degrades acuity, glare tolerance and near vision out of proportion to lens density, whereas NC is a dense, central opacity that requires more ultrasound energy. Whether these differences translate into different visual outcomes after phacoemulsification has not been synthesized quantitatively. This review compared visual, patient-reported and surgical outcomes of phacoemulsification between PSC and NC. Methods: The review followed the PRISMA 2020 statement. Randomized controlled trials and cohort studies published between January 2011 and December 2026 that reported outcomes of phacoemulsification separately for PSC and NC in adults with age-related cataract were eligible; systematic reviews were retained for the Discussion only. PubMed, Europe PMC, Semantic Scholar, Google Scholar, ScienceDirect and ClinicalTrials.gov were searched with a PICO-based Boolean strategy, supplemented by citation searching. Risk of bias was assessed with ROBINS-E and the Newcastle–Ottawa Scale. Hedges' g (standardized mean difference, SMD), mean differences (MD) and risk ratios (RR) were pooled with inverse-variance fixed-effect and DerSimonian–Laird random-effects models, with Hartung–Knapp–Sidik–Jonkman (HKSJ) intervals, prediction intervals, subgroup, leave-one-out, cumulative and small-study analyses. Certainty of evidence was graded with GRADE. Results: Of 7,523 records identified, 330 were screened and seven prospective cohort studies (eight reports; 319 PSC and 443 NC units) from Latvia, Peru, Pakistan, Türkiye, India and China were included; no randomized trial met the criteria. Postoperative best-corrected visual acuity (BCVA) was not significantly different between morphologies (five cohorts, 215 vs 311; SMD 0.51, 95% CI −0.18 to 1.20; I² = 93%), but PSC eyes gained more acuity from baseline (SMD 0.61, 0.04 to 1.18; I² = 89%; HKSJ −0.24 to 1.46). The PSC advantage in gain was confined to the two South Asian cohorts assessed at 6 weeks in logMAR (SMD 1.20 vs 0.20; P for interaction = 0.013), and gain correlated with the baseline deficit of PSC eyes (r = 0.90). PSC eyes more often reached BCVA ≥ 6/12 (RR 1.11, 1.01 to 1.21; I² = 0%), required markedly less ultrasound energy (SMD −2.12, −3.92 to −0.32) and, in one cohort, had fewer intraoperative complications (RR 0.31, 0.11 to 0.85). Change in NEI VFQ-25 did not differ significantly (MD 3.83 points, −2.18 to 9.85). PSC patients were younger (MD −6.4 years). Five cohorts were at high and two at moderate risk of bias; certainty was low to very low. Discussion: PSC and NC reach broadly similar final acuity after phacoemulsification, but PSC eyes start from a relatively larger functional deficit, recover more, achieve the 6/12 threshold slightly more often and are technically less demanding. Residual heterogeneity reflects acuity scales, follow-up timing, case mix and unadjusted confounding by age rather than a consistent morphological effect on final acuity. Conclusion: Phacoemulsification is at least as effective for PSC as for NC, with larger acuity gains and lower surgical energy in PSC. Patients with symptomatic PSC should not have surgery deferred on the basis of a modest Snellen deficit. Adequately powered, adjusted prospective cohorts using logMAR, contrast sensitivity and validated patient-reported outcomes are needed.",
     "authors": [
-      "Hui Lim",
-      "Joseph Kee-Ming Sia",
-      "Jie Min Ho"
+      "Ulvia Nurtiara Sari",
+      "Ferdiansyah"
     ],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20brand%20packaging%20still%20life%20editorial%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Mental Health",
-    "title": "Tumor multiplicity and post-transplant survival in hepatocellular carcinoma under expanded morphologic criteria",
-    "journal": "World Journal of Transplantation",
-    "year": "2026",
-    "date": "2026-12-18",
-    "doi": "10.5500/wjt.129591",
-    "url": "https://doi.org/10.5500/wjt.129591",
-    "abstract": "BACKGROUND Expanded morphologic criteria have increased access to liver transplantation (LT) for patients with hepatocellular carcinoma (HCC). In Brazil, a country with one of the world’s largest publicly funded transplantation programs, the Milan-Brazil Criteria (MBC) have been adopted to expand transplant eligibility by excluding nodules smaller than 2 cm from tumor-count limits. However, the prognostic impact of tumor multiplicity under these expanded criteria remains incompletely understood. Evaluating this association in a large cohort may provide clinically relevant evidence regarding long-term outcomes within this transplantation framework. AIM To evaluate the association between tumor nodule count, determined by explant pathology, and overall survival (OS) after LT for HCC, particularly among patients fulfilling the MBC. METHODS This retrospective multicenter cohort included 990 patients who underwent LT for HCC between 2012 and 2021 and survived more than 30 days after transplantation, constituting the primary analysis cohort. Tumor number and size were assessed using pathological examination of the explanted liver. Patients were evaluated according to the Milan Criteria and MBC, and tumor multiplicity was examined both by total nodule count and after excluding nodules smaller than 1 cm. OS was estimated using the Kaplan-Meier method, with comparisons across groups. Cox proportional hazards regression was used to examine associations with mortality during follow-up, while logistic regression assessed mortality at 60 months. Additional multivariable Cox models adjusted for recipient age, sex, pretransplant model for end-stage liver disease score (MELD), and either largest tumor diameter or cumulative tumor diameter. Subgroup analyses focused on patients whose explant findings fulfilled the MBC. RESULTS OS at 60 months was 72.3%. Survival was 77.4% among patients within the Milan Criteria, 66.3% among those beyond Milan but within MBC, and 52.5% among those outside both criteria. Survival differed significantly across tumor nodule-count groups (P = 0.004). Compared with patients with 0-1 nodule, those with six or more nodules had poorer OS [hazard ratio (HR) 1.96, 95% confidence interval (CI) 1.36-2.81; P < 0.001]. Increasing nodule count was also associated with greater odds of death at 60 months (odds ratio: 1.167, 95%CI: 1.075-1.267; P < 0.001). When only nodules measuring at least 1 cm were considered, the association persisted (HR: 2.10, 95%CI: 1.27-3.48; P = 0.004). Among the 877 patients fulfilling MBC, six or more nodules remained associated with poorer survival (HR: 2.07, 95%CI: 1.40-3.07; P < 0.001). After excluding nodules smaller than 1 cm, the association persisted (HR: 3.02, 95%CI: 1.70-5.35; P < 0.001). In multivariable analysis, the association for ≥ 6 nodules persisted after adjustment for largest tumor diameter (adjusted HR: 1.95; 95%CI: 1.35-2.82; P < 0.001), but was attenuated after adjustment for cumulative tumor diameter (adjusted HR: 0.97; 95%CI: 0.56-1.66; P = 0.902). CONCLUSION Greater tumor multiplicity on explant pathology was associated with poorer survival after LT for HCC, including among recipients fulfilling expanded morphologic criteria. These findings support further evaluation of tumor nodule count as a prognostic marker alongside pretransplant radiological and biological variables. However, the prognostic contribution of tumor multiplicity may overlap with cumulative tumor burden, and its usefulness for pretransplant selection requires further validation using radiological and biological data.",
-    "authors": [
-      "Mirella M M Marta",
-      "Paulo Celso B Massarollo",
-      "Vincenzo Pugliese",
-      "Bárbara B Benini"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20hospital%20corridor%20quiet%20warm%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Food Industry / Science / Design",
-    "title": "Transformation of service performance during a difficult time: quality from customers’ perspective",
-    "journal": "International Journal of Quality & Reliability Management",
-    "year": "2026",
-    "date": "2026-12-18",
-    "doi": "10.1108/ijqrm-12-2025-0437",
-    "url": "https://doi.org/10.1108/ijqrm-12-2025-0437",
-    "abstract": "Purpose Motivated by the theory of consumption value, this study attempts to understand and theorize the way hotel service quality from customers’ perspective transformed during a difficult time. Design/methodology/approach Drawing from the theory of consumption value, transformative learning theory and relevant literature, hypotheses were developed. Consumer review data were extracted from TripAdvisor. Topic modelling, sentiment analysis and regression analysis were performed to understand hotel service performance and consumers’ hospitality experience. Findings Operations and processes, social values, emotional value and aesthetic aspects are major dimensions of customer service. We find significant improvement in service operations’ performance as time progresses; however, customer satisfaction with respect to social and emotional value worsens. We further dive deeper by exploring the way customers’ experiences differ across crisis timeline, hotel types and city types. Originality/value We uncovered important topics and hotel performance dimensions that were critical in a crisis. The nuances of service delivery process transformation and customer satisfaction in the hotel sector during a time of emergency are highlighted to derive competitive success in the future.",
-    "authors": [
-      "Gopal Kumar",
-      "Ramkumar M",
-      "Jighyasu Gaur"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20food%20packaging%20graphic%20design%20editorial%20still%20life%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20supermarket%20aisle%20cinematic%20warm%20light%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
     "field": "Psychology",
-    "title": "Temporal shifts in human perception of automated vehicles",
-    "journal": "Nature Communications",
+    "title": "The relationship between job embeddedness, job satisfaction and turnover intention among military health care workers",
+    "journal": "SA Journal of Human Resource Management",
     "year": "2026",
-    "date": "2026-12-18",
-    "doi": "10.1038/s41467-026-81148-6",
-    "url": "https://doi.org/10.1038/s41467-026-81148-6",
-    "abstract": "Abstract Over the past decade, the landscape of automated vehicles (AVs) has shifted across technical, legal, and psychological domains. How public attitudes have moved with it is unclear. In eight vignette studies in the US and China (2022–2023, N = 5,358), we examine participant judgements of crash scenarios in which a shared-control vehicle kills a pedestrian, where a primary driver operates the car and a secondary driver can override them. Here we show that US and Chinese participants blame the primary driver more, whether human or machine. Five years earlier, a previous study suggested that US participants blamed the human driver in either role. The present study found that blame now follows control. Moreover, a four-wave survey (2020–2023, N = 4,898) and 401,493 AV-related Weibo posts (2014–2023) in China show declining optimism for AVs. These results suggest that public opinions about AV have evolved over time.",
+    "date": "2026-12-19",
+    "doi": "10.4102/sajhrm.v24i0.3855",
+    "url": "https://doi.org/10.4102/sajhrm.v24i0.3855",
+    "abstract": "Orientation: Job embeddedness and job satisfaction play a crucial role in reducing employee turnover rates and enhancing the quality of services delivered. Research purpose: This study investigates the relationship between job embeddedness, job satisfaction and turnover intention and examines whether significant differences exist across demographic variables. Motivation for the study: Turnover intention has detrimental organisational effects, necessitating an examination of how job embeddedness and satisfaction promote workforce stability. These factors are critical for sustaining a skilled workforce capable of functioning in high-stress, high-stakes environments. Research approach/design and method: A cross-sectional design was employed, using a purposive sample of 155 participants (mean age, standard deviation [SD]). Correlational and regression analyses were conducted using the Statistical Package for the Social Sciences (SPSS) version 28. Main findings: Significant relationships were found between job embeddedness and job satisfaction (rs = 0.68, p ≤ 0.001); job embeddedness and turnover intention (rs = −0.35, p ≤ 0.001) and job satisfaction and turnover intention (rs = −0.40, p ≤ 0.001). The overall model was significant, F(2, 152) = 13.36, p < 0.001. Job satisfaction emerged as a significant negative predictor of turnover intention (β = −0.423, t = −3.947, p < 0.001). Practical/managerial implications: The findings highlight the importance of strengthening job embeddedness and satisfaction to reduce turnover intention. Organisations should prioritise supportive work environments, burnout reduction and employee well-being, particularly in demanding contexts. These insights can guide targeted retention strategies in specialised fields. Contribution/value-add: The study demonstrates that job embeddedness and satisfaction jointly reduce turnover intention, improving service quality. It also refines theoretical models such as Job Embeddedness Theory and identifies key predictors of employee retention.",
     "authors": [
-      "Peidong Mei",
-      "Yueying Chu",
-      "Yunhao Cai",
-      "Peng Liu"
+      "Makhosazane Sibisi",
+      "Rebecca T. Tladinyane",
+      "Nelson Gwamanda"
     ],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?analog%20film%20portrait%20silhouette%20warm%20halation%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20quiet%20room%20portrait%20shadow%20cinematic%20psychology%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Public Policy",
+    "title": "The insured bank portfolio structure and liquid asset management in Nigeria",
+    "journal": "South African Journal of Economic and Management Sciences",
+    "year": "2026",
+    "date": "2026-12-19",
+    "doi": "10.4102/sajems.v29i1.6921",
+    "url": "https://doi.org/10.4102/sajems.v29i1.6921",
+    "abstract": "Background: Liquidity management is critical to banking stability because financial institutions must balance profitability, risk exposure and regulatory compliance while maintaining adequate liquid assets. Aim: This study examined the effect of portfolio structure on liquid asset management among insured banks in Nigeria, comprising Deposit Money Banks (DMBs), Primary Mortgage Banks (PMBs) and Microfinance Banks, over the period 1992–2022. Setting: The study was anchored on Modern Portfolio Theory, Financial Intermediation Theory, Liquidity Preference Theory and the Buffer Stock Theory of Liquidity Management. Method: Secondary data were obtained from the Central Bank of Nigeria (CBN), Nigeria Deposit Insurance Corporation (NDIC) and annual reports of insured banks. Multiple regression, covariance analysis, unit root tests, cointegration analysis and dynamic ordinary least squares techniques were employed. Results: The results revealed that portfolio structure significantly influences liquid asset management, although the effects vary across banking categories. Specifically, reserves, deposits and investments generally exerted positive and significant effects on liquid assets, whereas loans and advances negatively affected liquidity positions. Furthermore, deposits and reserves significantly influenced liquidity among PMBs, while deposits held with the Central Bank positively affected the liquidity of DMBs. Conclusion: The study concludes that portfolio allocation decisions are important determinants of liquidity outcomes among insured banks in Nigeria. Contribution: Banks should strengthen reserve management, diversify portfolio holdings and enhance deposit mobilisation strategies, while the CBN and NDIC should promote prudential liquidity frameworks that support financial stability and resilience.",
+    "authors": [
+      "Adeoye A. Afolabi",
+      "Babatunde M. Ololade",
+      "Lourens J. Erasmus",
+      "Junior A. Yaw"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?documentary%20street%20policy%20urban%20people%20analog%20film%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
     "field": "Urban Studies",
-    "title": "Sunspot records at Specola Solare Ticinese in Locarno",
-    "journal": "Journal of Space Weather and Space Climate",
+    "title": "The Effect of Resilience On Self-Care Behavior Among Patients With Type 2 Diabetes Mellitus In Primary Health Centers of Bima City, Indonesia",
+    "journal": "International Journal of Science and Environment (IJSE)",
     "year": "2026",
-    "date": "2026-12-18",
-    "doi": "10.1051/swsc/2026043",
-    "url": "https://doi.org/10.1051/swsc/2026043",
-    "abstract": "Since 1957 the Specola Solare Ticinese observatory in Locarno has collected photospheric observations for the determination of the Sunspot Number. Here, we present the results of a recent archiving and digitization project aimed at preserving and disseminating the observational data, including a sunspot group database created and published online. Among other information, the database incorporates the values of two different counting methods: the weighted counting method taught to the Specola’s former observers by Waldmeier and the unweighted counting method applied additionally at Specola since 2014, which became the reference after the 2015 revision that led to a new version of the International Sunspot Number. The unweighted counting was applied to the archived and digitized past sunspot drawings. We present the resulting data for the period 1981-2025 and we compare the data obtained by the two counting methods. We report that the inflation factor produced by weighting decreases at high solar activity and that it is on average 1.147. In addition we found that the dependence of the inflation factor on the sunspot number is quite irregular at low sunspot number values.",
+    "date": "2026-12-19",
+    "doi": "10.51601/ijse.v6i4.973",
+    "url": "https://doi.org/10.51601/ijse.v6i4.973",
+    "abstract": "Type 2 diabetes mellitus (T2DM) remains a growing public health concern in Indonesia, particularly in Nusa Tenggara Barat Province. This study aimed to analyze the effect of a resilience-based intervention on self-care behavior among T2DM patients in primary health centers of Bima City. A quasi-experimental pre-test and post-test with control group design was employed. A total of 148 T2DM patients were recruited from seven primary health centers (Puskesmas) under the Bima City Health Office using random sampling. Participants were divided into an intervention group (n=74) receiving a structured resilience-based educational program and a control group (n=74) receiving standard care. Self-care behavior was measured using a validated questionnaire administered before and after the intervention. Data were analyzed using descriptive statistics, chi-square tests, independent t-tests, and the Wilcoxon Signed Rank Test, with significance set at p<0.05. At baseline, the majority of respondents in both groups demonstrated poor self-care behavior (100% intervention; 94.6% control). Following the resilience intervention, 91.9% of the intervention group improved to good self-care behavior, compared to only 12.2% in the control group. The Wilcoxon test revealed a statistically significant improvement in the intervention group (z=7.482, p=0.000), whereas the control group showed no significant change (z=1.527, p=0.127). Resilience-based intervention significantly improved self-care behavior among T2DM patients. Integrating psychological resilience training into routine diabetes management programs at primary health centers is recommended to enhance patient outcomes and prevent complications.",
     "authors": [
-      "Renzo Ramelli",
-      "Marco Cagnotti",
-      "Mario Gatti",
-      "Michele Bianda"
+      "Kurniadi Kurniadi",
+      "Dewi Purnamawati",
+      "Dian Vitasari",
+      "Irfan"
     ],
     "citations": 0,
     "image": "https://source.unsplash.com/1200x800/?documentary%20urban%20planning%20buildings%20analog%20film%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Mental Health",
+    "title": "Psychosocial interventions for the behavioural variant of frontotemporal dementia: A narrative review",
+    "journal": "World Journal of Psychiatry",
+    "year": "2026",
+    "date": "2026-12-19",
+    "doi": "10.5498/wjp.125455",
+    "url": "https://doi.org/10.5498/wjp.125455",
+    "abstract": "Currently, there are no effective disease-modifying treatments or medications for the behavioural variant of frontotemporal dementia (bvFTD). Psychosocial interventions appear to be promising options for treating bvFTD, yet research on psychosocial management has lagged behind clinical and aetiological research. This narrative review conducted a reasonably comprehensive search of the existing evidence on psychosocial interventions for bvFTD. It identified 68 previous reviews and 38 studies on the psychosocial treatment of bvFTD. Only 32 studies with full details on patients and interventions were included. The quality of the reports was assessed using an approach based on the GRADE (Grading of Recommendations Assessment, Development, and Evaluation) criteria. The expert reviews recommended caregiver education and support as the most useful psychosocial treatments for bvFTD. Next in priority were patient-focused interventions, including activity-based therapies, behavioural interventions, environmental modifications, speech therapy, harm-reduction interventions, residential and palliative care, and patient support. Other recommendations include interventions to improve caregiver coping and illness-management skills, psychotherapy for caregivers, and respite care. Studies on psychosocial interventions indicated that more comprehensive and theoretically grounded treatment for bvFTD was being developed. However, the limited evidence from studies only endorsed the usefulness of caregiver education and support, behavioural interventions, and activity-based interventions. Many studies were small, heterogeneous, uncontrolled, or examined feasibility. The moderate-to-very-low quality compromised the validity of their findings. Nevertheless, psychosocial interventions consistently improved a broader set of outcomes than medications. Further research of better quality is needed on the psychosocial management of bvFTD to help relieve the suffering of patients and families.",
+    "authors": [
+      "Subho Chakrabarti",
+      "Nikhil Kamal"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20therapy%20room%20soft%20window%20light%20cinematic%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Food Industry / Science / Design",
+    "title": "Model studies of electrophysical and detector properties of Bridgman-grown Cd0.95Zn0.05Te",
+    "journal": "Technology and design in electronic equipment",
+    "year": "2026",
+    "date": "2026-12-19",
+    "doi": "10.15222/tkea2026.2.132",
+    "url": "https://doi.org/10.15222/tkea2026.2.132",
+    "abstract": "The development of modern spectrometry and ionizing radiation detection systems critically depends on the creation of high-quality semi-insulating materials based on cadmium zinc telluride (CdZnTe, CZT). However, the problem of controlling the defect composition and stably obtaining crystals with high resistivity and charge collection efficiency remains one of the most challenging in semiconductor materials science. The paper investigates the influence of structural defect concentration on the electrophysical and detector properties of Cd0,95Zn0,05Te grown by the vertical Bridgman (VB) method using the accelerated crucible rotation technique (ACRT), as well as VB-Cd0,95Zn0,05Te crystals whose surfaces underwent plasma treatment. The influence of defects on resistivity ρ, free charge carrier concentration, Fermi level F, non-equilibrium charge carrier lifetime τ, and charge collection efficiency η in CZT-based nuclear radiation detectors at 25°C was studied. The dependences of ρ and η on the content and energy position of point defects and defect complexes of donor and acceptor types were established. A comparative analysis of the detector quality of VB-CZT and VB-ACRT-CZT materials was performed, and a method for achieving the high-resistivity state characteristic of detector-grade material was considered. It is proved that surface plasma treatment effectively creates deep acceptor centers in the energy range of 0.05–0.20 eV near the midgap, which significantly improves the detector quality of the crystals. The obtained results provide a scientific basis for improving the manufacturing technology of high-precision nuclear radiation detectors with enhanced characteristics.",
+    "authors": [
+      "Oleksandr Kondrik"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?analog%20film%20food%20design%20studio%20labels%20menus%20soft%20halation%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Family Studies",
+    "title": "Exploring dissemination and use of maternal clinical guidelines in primary health care facilities: A qualitative study from two counties in Kenya",
+    "journal": "African Journal of Primary Health Care & Family Medicine",
+    "year": "2026",
+    "date": "2026-12-19",
+    "doi": "10.4102/phcfm.v18i1.5314",
+    "url": "https://doi.org/10.4102/phcfm.v18i1.5314",
+    "abstract": "Background: Maternal clinical guideline (MCG) dissemination and its use are one strategy to improve the quality of care for women. Often, guidelines do not reach the intended users at a primary health care (PHC) level, and sometimes they are disseminated but not utilised. Aim: This article will discuss key stakeholders’ experiences of the dissemination and use of MCGs at PHC. Setting: The study was conducted in Nyamira and Nairobi Counties in Kenya. Methods: An explanatory descriptive multiple case study approach was utilised to explore the dissemination and use of guidelines among stakeholders in two counties. Stakeholders were preselected from two counties: two County Nursing Officers (CNOs), two Reproductive Health Coordinators (RHCs) and two County Clinical Officers (CCOs). Individual interviews were conducted with six key stakeholders until data saturation was attained. Deductive thematic analysis was used to analyse the data. Results: Four main themes emerged following a thematic analysis: (1) dissemination strategies, (2) facilitators for dissemination, (3) barriers for dissemination and (4) monitoring and evaluation of MCGs. Conclusion: The findings of this study supported the need for the use of multiple strategies in the dissemination and use of MCGs. Findings suggested that effective dissemination should incorporate both active and passive dissemination strategies for the effective use of guidelines at PHC. Further research will explore the views of skilled birth attendants on the dissemination and use of MCGs. This will help in the formulation of strategies that will effectively disseminate guidelines to skilled birth attendants. Contribution: This study forms a basis for future research that will explore the dissemination and use of guidelines from the skilled birth professional’s lens.",
+    "authors": [
+      "Eunice N. Atsali",
+      "Doreen K. Kaura",
+      "Mark Tomlinson",
+      "Linnea S. Katzen"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?analog%20film%20wedding%20ritual%20warm%20halation%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Consumer Research",
+    "title": "Vocabulary Enrichment and English Language Self-Efficacy Among Grade 10 Students",
+    "journal": "QualiSearch Journal of Educational Research and Practice",
+    "year": "2026",
+    "date": "2026-12-19",
+    "doi": "10.66437/qjerp.v2si.109",
+    "url": "https://doi.org/10.66437/qjerp.v2si.109",
+    "abstract": "This study examined vocabulary proficiency before and after vocabulary enrichment activities, the extent of activity implementation, and English language self-efficacy among 160 Grade 10 students at Bacoor National High School - Villa Maria Annex, Bacoor City, Cavite. A one-group pretest-posttest quasi-experimental design was used, with total enumeration of four sections. Data were gathered through a researcher-developed vocabulary test and questionnaires on activity implementation and self-efficacy. Descriptive statistics, paired-samples t-tests, and Pearson correlation were employed. The overall vocabulary mean increased from 2.05 (Emerging) to 5.76 (Developing). Posttest word recognition, word comprehension, and contextual understanding were Proficient, while vocabulary usage remained Developing. Vocabulary enrichment activities were implemented to a Very Great Extent (M = 3.37), and learners reported a Confident level of English language self-efficacy (M = 3.11). Pretest-posttest differences were statistically significant across all vocabulary dimensions and overall, t(159) = -55.118, p < .001. Activity implementation was moderately and positively associated with self-efficacy, r = .444, p < .001. The findings support sustained contextualized vocabulary instruction with additional opportunities for productive use and oral communication. The proposed Vocabulary Enrichment and Language Application Program (VELAP) addresses these priorities. The design documents improvement and association without establishing that enrichment activities alone caused the observed changes.",
+    "authors": [
+      "James Ganab"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20bookstore%20aisle%20human%20choice%20warm%20tungsten%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   }
 ]
