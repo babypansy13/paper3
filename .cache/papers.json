@@ -1,148 +1,151 @@
 [
   {
-    "field": "Mental Health",
-    "title": "Sleep quality, treatment burden, and quality of life in patients with inflammatory bowel disease: A cross-sectional study",
-    "journal": "World Journal of Gastroenterology",
-    "year": "2026",
-    "date": "2026-12-21",
-    "doi": "10.3748/wjg.122108",
-    "url": "https://doi.org/10.3748/wjg.122108",
-    "abstract": "BACKGROUND The management of inflammatory bowel disease (IBD) requires balancing a patient’s treatment workload with his physical and psychological coping capacity. However, the synergistic impact of treatment burden and sleep disturbance on the quality of life (QoL) remains ill-defined in clinical gastroenterology practice. AIM To determine the associations of sleep quality and treatment burden with QoL in IBD. METHODS This cross-sectional study enrolled 158 patients with IBD at a tertiary hospital in China between December, 2023 and June, 2024. Participants completed the IBD Questionnaire, the Pittsburgh Sleep Quality Index, and the Treatment Burden Questionnaire. Descriptive statistics, Spearman’s correlation, and multiple linear regression analysis were utilized to identify the independent predictors of QoL. RESULTS Overall, 34.81% of the participants reported poor QoL, and 61.39% (n = 97) experienced poor sleep quality. The mean treatment burden score was 39.81 ± 30.54. Multiple linear regression analysis revealed that a higher treatment burden (β = -0.287, P < 0.001), poorer sleep quality (β = -0.286, P < 0.001), and a higher number of hospitalizations in the past year (β = -0.162, P = 0.025) were independent predictors of lower QoL. These modifiable clinical variables collectively explained 25.4% of the variance in the overall QoL scores. CONCLUSION High treatment burden and poor sleep quality correlate with lower QoL in patients with IBD, suggesting that managing sleep and treatment-related stressors may optimize patient outcomes.",
-    "authors": [
-      "Xiao-Ran Wang",
-      "Nan Zhang",
-      "Bei Li",
-      "Qiao-Mei Zhang"
-    ],
-    "citations": 1,
-    "image": "https://source.unsplash.com/1200x800/?analog%20film%20solitude%20bedroom%20morning%20light%20mental%20health%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Marketing",
-    "title": "Large Language Model Enhanced Intelligent Robotic Control Software Development",
-    "journal": "Tsinghua Science and Technology",
-    "year": "2026",
-    "date": "2026-12-21",
-    "doi": "10.26599/tst.2026.9010029",
-    "url": "https://doi.org/10.26599/tst.2026.9010029",
-    "abstract": "Abstract The recent advance of robots has led to an increasing demand for control software that governs their complex operations and adaptability across diverse tasks. Componentization is an effective way for the development of control software, while it faces two main challenges. Firstly, it is not clear how to develop unified components for control software, which impedes the assembly of components from different environments and programming languages. Meanwhile, the assembly of software components significantly relies on the domain knowledge, which is inextricably tied to task-specific demands. In order to address the aforementioned challenges, this study introduces a large language model (LLM) enhanced componentized software development framework for the agile development of the control software for robotic systems. Firstly, a unified component development approach is proposed to develop the components that can be assembled seamlessly. Subsequently, an LLM is fine-tuned to generate the workflow of the task, which allows the efficient assembly of the unified components. Thirdly, the software components are assembled as control software. A robotic sorting task and a grinding task are implemented to validate the effectiveness of the proposed framework. The results substantiate that the proposed framework can flexibly and accurately generate control software for various production tasks.",
-    "authors": [
-      "Tao Wang",
-      "Chong Chen",
-      "Chao Liu",
-      "Zhuo-Wei Wang"
-    ],
-    "citations": 1,
-    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20neon%20storefront%20retail%20window%20film%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
     "field": "Public Policy",
-    "title": "Which banks benefit from ESG performance? Evidence from Islamic and conventional banks",
-    "journal": "International Journal of Islamic and Middle Eastern Finance and Management",
+    "title": "生成式人工智能语境下粤剧视觉叙事重构机制研究",
+    "journal": "Journal of Greater Bay Area Development Studies 大湾区发展研究",
     "year": "2026",
-    "date": "2026-12-21",
-    "doi": "10.1108/imefm-02-2026-0086",
-    "url": "https://doi.org/10.1108/imefm-02-2026-0086",
-    "abstract": "Purpose This study aims to examine the impact of environmental, social and governance (ESG) performance and its components on profitability and whether bank size and corporate governance (CG), proxied by board size, moderate these effects in dual banking economies. Design/methodology/approach A matched sample of 30 conventional banks and 30 Islamic banks over 2015–2024 was formed based on propensity score matching on total assets, credit risk, capitalisation and regional characteristics from an initial pool of 102 banks (68 conventional and 34 Islamic banks) across 12 countries. Dynamic panel models are estimated using the Least Squares Dummy Variable Corrected methodology, and moderation effects are assessed through marginal effect graphs. Findings The results indicate that the ESG score is positively associated with Islamic banks’ profitability, driven primarily through the environmental and governance pillars. The social pillar is insignificant on average, which potentially reflects the fact that social intermediation is already embedded in the Islamic banking model rather than being immaterial to it. However, for conventional banks, neither the ESG score nor its pillars has a significant average effect. Both moderators are consequential, and identifiable thresholds are reported. For Islamic banks, the ESG effect is positive only over an intermediate range of asset size and is confined to banks whose boards hold fewer than about 11 directors, whereas for conventional banks the environmental and social pillars erode the profitability of the smaller institutions and the composite score pays only where the board is compact. Research limitations/implications The analysis is limited to banks operating in countries with dual banking systems and relies on commercial ESG scores that are benchmarked against conventional corporate structures and do not necessarily capture Islamic social finance instruments. Propensity score matching also balances only observable characteristics. ESG ratings may vary in coverage and methodology across jurisdictions. Future research may extend the analysis to alternative measures of ESG performance or examine longer time horizons. Practical implications Banks should match ESG engagement to their scale and to the capacity of the board that approves it. Additionally, regulators can use the reported asset–size thresholds to identify the small and medium conventional banks that cannot absorb transition costs unaided and support them through green credit guarantee schemes and regulatory capital relief on qualifying assets, as well as develop social impact reporting frameworks comparable to existing environmental disclosure standards. Originality/value This study shows that the ESG–profitability relationship in banking is pillar-specific rather than uniform; it documents a systematic difference between Islamic and conventional banks operating in the same jurisdictions, which the matched design of this study allows to be attributed to bank type, rather than to the operating environment, and it identifies the levels of asset size and board size at which ESG engagement stops eroding and begins to support profitability.",
+    "date": "2026-12-22",
+    "doi": "10.64155/gbads.v1i5.100001",
+    "url": "https://doi.org/10.64155/gbads.v1i5.100001",
+    "abstract": "随着我国“十五五”时期数字中国建设与人工智能创新发展战略的持续推进，生成式人工智能在视觉内容生产领域的广泛应用，正深刻影响传统文化艺术的表达方式与叙事结构。粤剧作为中国戏曲体系中高度成熟且程式化程度较高的剧种，其视觉形态在角色造型、服饰纹样、色彩配置与舞台意象等方面，长期承载着稳定的文化语义与审美规范。在生成式人工智能介入视觉创作之后，粤剧视觉不再仅以经验传承与人工再现为主要路径，而逐步进入以数据学习与模型推演为支撑的数字化叙事环境。 本文立足艺术学与数字人文研究视角，将粤剧视觉符号视为叙事要素而非单纯图像对象，在梳理其传统视觉叙事逻辑的基础上，分析生成式人工智能介入后粤剧视觉叙事在组织方式、表达路径与文化约束层面的变化，并重点探讨在数字生成条件下维持粤剧视觉文化一致性与审美稳定性的可能机制。研究认为，生成式人工智能并非对粤剧视觉传统的替代，而是一种促使其视觉叙事逻辑被重新理解与重构的重要媒介，为粤剧文化在数字化语境中的当代表达与智能传播提供新的理论空间。 With the continuous advancement of China's digital China construction and artificial intelligence innovation development strategy during the 14th Five-Year Plan period, the widespread application of generative artificial intelligence in the field of visual content production is profoundly influencing the expression methods and narrative structures of traditional cultural arts. As a highly matured and highly stylized genre within China's opera system, Cantonese opera's visual forms—encompassing character design, costume patterns, color schemes, and stage imagery—have long carried stable cultural semantics and aesthetic norms. After the intervention of generative artificial intelligence in visual creation, Cantonese opera visuals are no longer primarily reliant on experiential inheritance and manual reproduction, but are gradually entering a digital narrative environment supported by data learning and model inference.This paper, from the perspectives of art studies and digital humanities, treats Cantonese opera visual symbols as narrative elements rather than mere pictorial objects. Building on an analysis of their traditional visual narrative logic, it examines the transformations in the organization, expression, and cultural constraints of Cantonese opera visual narratives following the integration of generative artificial intelligence. The study further explores potential mechanisms for maintaining the visual cultural consistency and aesthetic stability of Cantonese opera under digital generation conditions. It argues that generative AI does not replace the visual traditions of Cantonese opera but serves as a crucial medium for reinterpreting and reconstructing its visual narrative logic, thereby providing new theoretical space for the contemporary expression and intelligent dissemination of Cantonese opera culture in a digital context.",
     "authors": [
-      "Kurniagung Nur Cahyono",
-      "Imene Tabet"
+      "桂兰 冯",
+      "玲莉 赵"
     ],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?documentary%20street%20policy%20urban%20people%20analog%20film%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Urban Studies",
-    "title": "Urban Public Goods, the Contractual Nature of the City, and Entrepreneurship: A New Institutional and Austrian Perspective",
-    "journal": "Man and the Economy",
-    "year": "2026",
-    "date": "2026-12-21",
-    "doi": "10.1515/me-2026-0003",
-    "url": "https://doi.org/10.1515/me-2026-0003",
-    "abstract": "Abstract Conventional public goods theory holds that urban infrastructure – being non-excludable and non-rivalrous – must be provided by government to avoid underprovision. Drawing on Coasean insights into the role of transaction costs and property rights, this paper challenges that orthodoxy through an institutional analysis of privately built and operated cities in China. We examine three cases – Jiaolong Industrial City (Chengdu), CFLD’s Gu’an Industrial New City (Hebei), and Fuhong Town (Chengdu) – where private entrepreneurs, despite operating within a legal framework that grants local governments monopolies over land, planning, and finance, successfully supplied roads, sewage systems, schools, and other “public” services. The key lies not in state coercion but in entrepreneurially designed contractual networks that internalize externalities, align incentives across stakeholders, and reduce coordination costs. We integrate transaction cost economics with Austrian notions of entrepreneurial discovery and economic calculation to show how the city itself can emerge as a bundled product supplied through voluntary exchange. These cases demonstrate that what matters for effective urban development is not who provides public goods – public or private – but whether institutional arrangements enable low-cost contracting and credible commitment. The findings call for a rethinking of the presumed necessity of government provision in urban public goods theory.",
-    "authors": [
-      "Qian Lu"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20concrete%20housing%20city%20morning%20cinematic%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20government%20office%20window%20night%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
     "field": "Consumer Research",
-    "title": "The Psychological Toll of Assisted Reproduction: A Literature Review of In Vitro Fertilization and Perinatal Mental Health Outcomes",
-    "journal": "Journal of Prenatal and Perinatal Psychology and Health",
+    "title": "АSSESSMENT OF DROUGHT TOLERANCE IN INTRODUCED SWEET CHERRY CULTIVARS (PRUNUS AVIUM L.)",
+    "journal": "Fruit Growing Research",
     "year": "2026",
-    "date": "2026-12-21",
-    "doi": "10.62858/apphe40302",
-    "url": "https://doi.org/10.62858/apphe40302",
-    "abstract": "In vitro fertilization (IVF) has become an increasingly common pathway to conception. Although it provides an important route to pregnancy, the treatment trajectory can involve substantial physical, financial, relational, and psychological demands. These experiences may continue following conception and contribute to psychological vulnerability during the perinatal period. A structured literature review was undertaken in September 2021 across five electronic databases: MEDLINE, PsycARTICLES, CINAHL Complete, Academic Search Complete, and PsycINFO. Studies published between 2016 and 2021 were eligible for inclusion, and 13 peer-reviewed studies met the inclusion criteria. The review was informed by Wakefield’s seven-step approach, and included studies were critically appraised using the Critical Appraisal Skills Programme (CASP). Findings were organized thematically using Braun and Clarke’s approach. Three interconnected themes were identified: the IVF treatment trajectory; psychological distress and mental health in relation to IVF; and the potential role of psychological intervention. Across the included studies, findings indicated anxiety, depressive symptoms, uncertainty, grief, and relationship difficulties associated with infertility and assisted reproductive treatment. Several studies also identified potential benefits associated with structured psychological support. The findings suggest that successful conception does not necessarily mark the end of the psychological impact of infertility and IVF, with distress potentially extending into pregnancy and the postpartum period. These findings highlight the importance of considering psychosocial needs throughout fertility treatment, pregnancy, and the postpartum period. A holistic, couple-informed approach may help ensure that psychological needs are recognized alongside the physical aspects of assisted reproduction.",
+    "date": "2026-12-22",
+    "doi": "10.33045/fgr.v42.2026.14",
+    "url": "https://doi.org/10.33045/fgr.v42.2026.14",
+    "abstract": "The response of 17 introduced sweet cherry cultivars to summer water deficit was investigated under the agroclimatic conditions of the Kyustendil region, Bulgaria. Drought tolerance was evaluated based on visual symptoms and midday leaf water potential (Ψ). The study was conducted during the period 2022–2024, with pronounced water stress conditions observed in 2022 and 2024. Statistically significant differences among cultivars were established with respect to leaf water potential (2022: F(17, 36) = 5.208; 2024: F(17, 36) = 3.766; p < 0.001). Under water deficit conditions, the highest drought tolerance was exhibited by ‘Firm Red’ and ‘Early Lorry’, followed by ‘Big Star’ and the standard cultivar ‘Van’. Late-ripening cultivars ‘Canada Giant’, ‘Katalin’, ‘Ferrovia’, and ‘Skeena’ were characterized by the lowest Ψ values (down to −30.6 bar) and pronounced symptoms of water stress. All studied cultivars responded to water deficit with morphological changes, including leaf rolling, chlorosis, necrosis, and partial defoliation. A partial discrepancy between visual symptoms and Ψ values was observed, suggesting differences in adaptive mechanisms among cultivars. The results reveal substantial variability in drought tolerance and may support the selection of cultivars suitable for drought-prone environments and future breeding programs aimed at improving adaptation to climate change.",
     "authors": [
-      "O’Sullivan Emma"
+      "Simeon Krumov",
+      "Aneliya Borisova",
+      "Aneliya Raykova"
     ],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20bookstore%20aisle%20human%20choice%20warm%20tungsten%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20editorial%20still%20life%20personal%20objects%20warm%20morning%20light%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
-    "field": "Family Studies",
-    "title": "Teacher and Learner Perspectives on Reflection, Metacognition, and Assessment: Exploring Quality of Learning and Development",
-    "journal": "The Learner Development Journal",
+    "field": "Marketing",
+    "title": "Wittgenstein and the Philosophy of Science: Recovering a 20th-Century Legacy",
+    "journal": "Perspectives on Science",
     "year": "2026",
-    "date": "2026-12-21",
-    "doi": "10.37546/jaltsig.ldj10-1",
-    "url": "https://doi.org/10.37546/jaltsig.ldj10-1",
-    "abstract": "",
-    "authors": [],
+    "date": "2026-12-22",
+    "doi": "10.1162/posc.a.599",
+    "url": "https://doi.org/10.1162/posc.a.599",
+    "abstract": "Abstract During the last few decades, the history of the philosophy of science has received much fruitful attention, especially from Kant to around 1950. In such work, the main focus has been on figures from logical empiricism, critical rationalism, neo-Kantianism, pragmatism, partly also French epistemology, often connected with the history of physics, sometimes also other sciences1 As a result, various widespread misconceptions about these figures have been corrected, thereby reviving interest in them. In this special issue of Perspectives on Science, we will make a case that it is time to reconsider another group of philosophers of science too, one that was especially active in the 1950s–80s but has been neglected since then.2 It seems to us that there is enough historical distance now to reevaluate that group as well. A main thing its members share is that they were all strongly influenced by Ludwig Wittgenstein, especially his Philosophical Investigations, published in 1953. In addition, they all paid close attention to “ordinary language philosophy” more generally, including figures like Gilbert Ryle, John Wisdom, Peter Strawson, and Friedrich Waismann. In what follows, the more specific focus will be on four philosophers of science from the group just mentioned, partly since they represent it especially well, also because the reconsideration of other members is only starting. Our representatives are Stephen Toulmin, Norwood Russell Hanson, Mary B. Hesse, and Thomas S. Kuhn. All four were not only very active in the 1950s–80s, they also interacted with each other in various ways, and they studied related philosophical themes. Yet it would be too strong to say that they formed a “school” or “circle,” in the strong sense of, say, the Marburg School or the Vienna Circle.3 For that, they competed too much with each other. Then again, yet another thing they share is that their influences in the philosophy of science waned from the 1990s on, in parallel ways. In fact, together with Wittgenstein and ordinary language philosophy, our four protagonists have been marginalized since then, often based on misleading and unfortunate stereotypes.4 Our aim is to challenge that marginalization, by reconsidering, reevaluating, and partly reviving the contributions of the members of this group.5 In the rest of this introductory essay, we will proceed as follows: In section 1, some reminders about Wittgenstein’s relationship to science will be provided, as a start to counteracting relevant misconceptions about him; similarly for other ordinary language philosophers, like Ryle. In section 2, we will turn to our main protagonists, by surveying their contributions briefly, together with some of their interactions. Section 3 will be devoted to highlighting several core themes in the philosophy of science that connect them, i.e., ones that come up in their writings in related and mutually supportive ways. Next, in section 4, we will provide titles and summaries for the articles in this special issue, thereby illustrating these themes further. In section 5, finally, we will come back to why it is worth reconsidering Toulmin, Hanson, Hesse, and Kuhn, seen as members of a distinctive group; and we will mention other philosophers of science who could be added to that group. Overall, we hope to show that it is time to recover Wittgenstein’s legacy in the philosophy of science, together with that of ordinary language philosophy.6",
+    "authors": [
+      "Erich H. Reck",
+      "Matthew D. Lund",
+      "Paul L. Franco"
+    ],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20home%20interior%20hands%20family%20cinematic%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20neon%20storefront%20retail%20window%20film%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
     "field": "Psychology",
-    "title": "THE VALIDITY OF THE MURABAHAH CONTRACT THROUGH SMART CONTRACTS FROM THE PERSPECTIVE OF ISLAMIC ECONOMIC LAW",
-    "journal": "Multidisciplinary Research Studies in Social Sciences",
+    "title": "VDA 6.3 Audits and Simple Multi-Attribute Rating Technique for Supplier Selection",
+    "journal": "Journal of Business, Social and Technology",
     "year": "2026",
-    "date": "2026-12-21",
-    "doi": "10.71312/mrscholar.v2i2.1122",
-    "url": "https://doi.org/10.71312/mrscholar.v2i2.1122",
-    "abstract": "This study examines the validity of the murabahah contract through smart contracts from the perspective of Islamic Economic Law, focusing on three main issues: the concept and mechanism of smart contract implementation in murabahah contracts, its validity based on the pillars and conditions of the contract as well as the DSN-MUI fatwa, and its implementation from the maqashid al-shariah perspective; this research aims to analyze in depth these three aspects in order to formulate validity standards and a governance framework that can serve as guidance for Islamic financial institutions and regulators, the research method employed is normative legal research (yuridis normatif) utilizing statutory, conceptual, and case approaches, through descriptive-analytical library research, the findings indicate that smart contracts offer transparency and efficiency in murabahah contracts but raise fundamental challenges concerning the legitimacy of ijab qabul in the form of program code, conflicts with the khiyar principle due to the immutable nature and finality of execution, as well as the emergence of new technical gharar in the form of bug risks and oracle dependency, thereby necessitating an explicit fatwa from DSN-MUI and a comprehensive regulatory framework from OJK and Bank Indonesia to ensure shariah compliance and legal certainty.Keywords: Murabahah Contract, Smart Contract, Islamic Economic Law, Blockchain, Maqashid al-Shariah",
+    "date": "2026-12-22",
+    "doi": "10.59261/bustechno.v7i6.907",
+    "url": "https://doi.org/10.59261/bustechno.v7i6.907",
+    "abstract": "Background: Supplier process audits provide structured evidence of supplier capabilities; however, an overall pass/fail result may obscure weaknesses in individual elements when commercial factors influence supplier selection. Objective: This study developed a transparent supplier-selection procedure that combines VDA 6.3 element scores with the Simple Multi-Attribute Rating Technique (SMART). Methods: A design science approach was adopted, combining two rounds of questionnaires involving seven practitioners, five VDA 6.3 content experts, an illustrative supplier example, weight sensitivity analysis, and Monte Carlo simulation. Element scores were integrated with commercial ratings using an additive model and evaluated against audit downgrading rules. The practitioner panels were partially different, the supplier example was constructed for illustrative purposes, and no post-award outcomes were observed. Results: Experts supported the use of audit elements as quality indicators, although none achieved full agreement as an indicator of on-time delivery. The two- and three-criterion versions produced consistent decisions in 99.3% of simulated cases. The model altered 24–42% of supplier selections under the specified benchmark conditions. A 61% probability of improved performance was calculated only under the assumed audit validity parameter of ρ = 0.3. Conclusion: The proposed procedure makes trade-offs between audit performance and commercial factors transparent while retaining element-level safeguards and documenting a weak element in the illustrative winning supplier. However, its delivery-readiness proxy and simulated performance require validation against actual supplier outcomes, including subsequent delivery and quality records, as well as the costs associated with poor supplier selection.",
     "authors": [
-      "Muhammad Ali Akbar Kusairi",
-      "Sawitri Yuli Hartati",
-      "Fiqih Fahlevi",
-      "Muhammad Ashlul Imdad Bahrun"
+      "Stefanus Audrey Winawan",
+      "Utomo Sarjono Putro"
     ],
     "citations": 0,
     "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20quiet%20room%20portrait%20shadow%20cinematic%20psychology%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
-    "field": "Food Industry / Science / Design",
-    "title": "Real-time characterization of milk coagulation by measuring the reflection coefficient of ultrasonic waves",
-    "journal": "International Journal of Food Engineering",
+    "field": "Mental Health",
+    "title": "UNIVERSITY STUDENTS’ AI LITERACY FOR ACADEMIC READING: A REVIEW",
+    "journal": "World Journal of Educational Studies",
     "year": "2026",
-    "date": "2026-12-21",
-    "doi": "10.1515/ijfe-2026-0080",
-    "url": "https://doi.org/10.1515/ijfe-2026-0080",
-    "abstract": "Abstract In the cheese industry, analyzing and controlling the different stages of coagulation is a major concern for researchers and manufacturers, particularly to establish the clotting time. In this experimental work, we used a non-invasive ultrasonic method based on the processing of acoustic waves backscattered by a flat layer of milk to calculate and monitor changes in the reflection coefficient of the ultrasonic waves. This approach makes it possible to accurately determine and estimate the characteristic moment of milk coagulation. Monitoring the evolution of the reflection coefficient during coagulation reveals two distinct phases and thus allows the coagulation time to be determined. Monitoring changes in the reflection coefficient during coagulation reveals two distinct phases, thereby allowing the coagulation time to be determined, with values ranging from 28.15 to 37.74 min depending on the experimental conditions studied. The coagulation times obtained show good agreement with those determined by resonance frequency and phase velocity, with respective average relative errors of 8.26 % and 7.71 %, confirming the reliability of the proposed method.",
+    "date": "2026-12-22",
+    "doi": "10.61784/wjes3237",
+    "url": "https://doi.org/10.61784/wjes3237",
+    "abstract": "Generative artificial intelligence is transforming how university students read academic texts, making AI literacy an increasingly important competence in effective and efficient reading. This paper presents a review of three lines of literature relevant to this competence: academic reading research, research on the use of AI in academic reading and AI literacy research. This review shows that academic reading is cognitively complex and demanding. AI tools can help readers in dealing with difficult academic materials, especially those in a foreign language, but there are also risks involved in using these tools, including readers’ overreliance on AI and passive thinking. AI literacy can help reduce these risks. In addition, it also points out the disparity between general AI literacy and the specific needs of academic reading. Based on the findings of previous studies, this paper proposes constructing a domain specific AI literacy framework for academic reading and developing relevant assessment tools.",
     "authors": [
-      "Nidae Jaâfari",
-      "Firdaous Bakkali",
-      "Abdallah Amghar",
-      "Mourad Derra"
+      "YuHua Liu"
     ],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20food%20packaging%20graphic%20design%20editorial%20still%20life%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20hospital%20corridor%20quiet%20warm%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Family Studies",
+    "title": "The missing link in ESG: addressing geopolitical risk in global sustainability reporting",
+    "journal": "Journal of Business and Socio-economic Development",
+    "year": "2026",
+    "date": "2026-12-22",
+    "doi": "10.1108/jbsed-07-2025-0277",
+    "url": "https://doi.org/10.1108/jbsed-07-2025-0277",
+    "abstract": "Purpose This study investigates gaps in how major sustainability reporting frameworks address geopolitical risk. Global Reporting Initiative (GRI), International Financial Reporting Standards (IFRS) S1 and S2, Integrated reporting &lt;IR&gt; and the European Sustainability Reporting Standards (ESRS) under the EU Corporate Sustainability Reporting Directive (CSRD) provide limited structured guidance for reporting material geopolitical threats. Design/methodology/approach A qualitative content analysis of GRI, IFRS S1/S2, &lt;IR&gt;, CSRD/ESRS and corporate disclosures was conducted using NVivo. The study examines three oil and gas companies, namely Equinor (Norway), Petrobras (Brazil) and Naftogaz (Ukraine), operating in stable, semi-stable and unstable geopolitical contexts, respectively. The analysis is grounded in triple bottom line and Gaia theory. Findings Geopolitical-risk disclosure is inconsistent and unevenly integrated across the three companies. Equinor provides comparatively structured disclosure but limited forward-looking assessment of geopolitical exposure. Petrobras moves towards more explicit recognition of geopolitical risk in 2024 but weakly integrates it into its broader ESG architecture. Naftogaz provides extensive conflict-related disclosure without translating it into a structured ESG risk framework. These patterns highlight limitations in current reporting frameworks in supporting structured and transparent geopolitical-risk disclosure. Originality/value This study fills a notable research gap by integrating geopolitical risk with Environmental, Social, and Governance (ESG) disclosure from a governance perspective. It proposes a geopolitical ESG (G-ESG) scorecard designed to support companies in assessing, monitoring and reporting geopolitical risks more systematically, with the aim of improving the strategic relevance of sustainability reporting.",
+    "authors": [
+      "Charu Banga",
+      "Ali Hassan Saleem"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?soft%20grain%20household%20objects%20family%20life%20editorial%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Food Industry / Science / Design",
+    "title": "Tasting induced preferences for artisanally processed and cooked child porridge among Northern Kenyan mothers",
+    "journal": "Agriculture & Food Security",
+    "year": "2026",
+    "date": "2026-12-22",
+    "doi": "10.1186/s40066-026-00656-2",
+    "url": "https://doi.org/10.1186/s40066-026-00656-2",
+    "abstract": "Abstract Child malnutrition remains a critical challenge in arid regions of sub-Saharan Africa, with severe implications for health, cognitive development, and poverty perpetuation. This study examines mothers’ preferences for an artisanally processed mixed-grain porridge produced by a women group in Northern Kenya. Designed to provide a nutritious and affordable food option, the porridge is made from locally sourced grains, including barley, millet, and sorghum. Two phases of face-to-face survey data collection within tasting events were conducted, yielding final analytical samples of n = 180 (wave 1) and n = 113 (wave 2) women. Participants evaluated the porridge with respect to sensory attributes, packaging, and perception of reasonable pricing. Data were collected through structured questionnaires and analyzed using descriptive statistics, correlation analyses, separate ordered logit models for each sensory outcome, and hierarchical regressions with blockwise entry of predictors to identify key drivers of perceived reasonable pricing. Exploratory analysis of this convenience sample indicates that hedonic ratings of the porridge were very positive on all sensory dimensions. Hierarchical regressions showed that perceived reasonable pricing was associated primarily with ethnic background and preferred packaging size, while closed-ended sensory ratings and open-ended quality attributes contributed only marginally to explaining price perceptions. Differentiated preferences highlight the importance of consumer segmentation. The study underscores the potential of localized, women-led food processing initiatives to increase food security and support sustainable livelihoods in rural communities and offers recommendations for product positioning and market access under affordability constraints.",
+    "authors": [
+      "Marcus Mergenthaler",
+      "Zuleikha Abdulkadir",
+      "Iris Schröter",
+      "Hussein T. Wario"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20restaurant%20counter%20food%20industry%20tungsten%20film%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Urban Studies",
+    "title": "Relationships between ESG Initiatives, Hotel Customers' Brand Satisfaction, and Green Behavior: The Mediating Role of Brand Love",
+    "journal": "Green and Low-Carbon Economy",
+    "year": "2026",
+    "date": "2026-12-22",
+    "doi": "10.47852/bonviewglce620211640",
+    "url": "https://doi.org/10.47852/bonviewglce620211640",
+    "abstract": "This study examines the relationships between customer-perceived environmental, social, and governance (ESG) initiatives and hotel customers' green behavior, with particular attention to the indirect role of brand love and the differing roles of brand love and brand satisfaction. A self-administered survey was conducted, and data were obtained from 318 mainland Chinese customers who had recently stayed at hotels in Hong Kong. These data were analyzed through partial least squares–structural equation modeling. The results indicated significant indirect relationships between the three customer-perceived ESG dimensions and both brand satisfaction and green behavior through brand love. Brand satisfaction was not significantly associated with green behavior. These findings suggest that brand love and brand satisfaction have different relationships with customers' green behavior. For managerial implications, hotel management teams should design and communicate ESG initiatives in ways that may strengthen customers' emotional connection with the brand, given that brand love was positively associated with both brand satisfaction and green behavior. Governance-related initiatives may deserve attention because they were positively associated with both brand love and brand satisfaction. Received: 5 August 2026 | Revised: 14 November 2026 | Accepted: 30 November 2026 Conflicts of Interest The authors declare that they have no conflicts of interest to this work. Data Availability Statement The data presented in this study are available upon request from the corresponding author due to privacy or ethical restrictions. Author Contribution StatementXinyan Zhang: Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Resources, Data curation, Writing - original draft, Writing - review & editing, Visualization, Supervision, Project administration, Funding acquisition. Pimtong Tavitiyaman: Conceptualization, Methodology, Formal analysis, Resources, Data curation, Writing - original draft, Writing - review & editing, Visualization, Funding acquisition. Shun Mun Helen Wong: Conceptualization, Methodology, Software, Validation, Investigation, Resources, Writing - original draft, Project administration, Funding acquisition. Bruce Tsui: Conceptualization, Methodology, Software, Validation, Investigation, Resources, Writing - original draft, Project administration, Funding acquisition.",
+    "authors": [
+      "Xinyan Zhang",
+      "Pimtong Tavitiyaman",
+      "Shun Mun Helen Wong",
+      "Bruce Tsui"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20urban%20street%20architecture%20warm%20film%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
     "field": "Management",
-    "title": "From ESG disclosure to just transactions: A just transition transaction passport for linking global business, SDG outcomes, technology and democratic governance",
-    "journal": "Innovations in Business and Strategic Management",
+    "title": "Quantile spillovers and dependences between cryptocurrencies, gold and stock markets of cryptocurrency adopter countries",
+    "journal": "Journal of Economic and Administrative Sciences",
     "year": "2026",
-    "date": "2026-12-21",
-    "doi": "10.61577/ibsm.2026.1000016",
-    "url": "https://doi.org/10.61577/ibsm.2026.1000016",
-    "abstract": "Background: Environmental, social and governance (ESG) disclosure, Sustainable Development Goal (SDG) reporting and just-transition practice have expanded rapidly, but they operate at different levels of analysis. ESG systems mainly describe entity-level risks, opportunities and impacts; the SDGs articulate societal outcomes; and just-transition frameworks examine how transition costs, benefits, voice and remedies are distributed. The business transaction itself remains comparatively under-governed as a sustainability unit. Methods and Findings: This conceptual paper integrates six bodies of literature and practice: sustainability/ESG reporting, corporate SDG reporting, just-transition and justice scholarship, sustainable supply-chain governance, digital product passports (DPPs) and verifiable traceability, and human-centered artificial intelligence. It develops the Just Transition Transaction Passport (JTxP), a transaction-level architecture comprising eight interoperable ledgers covering transaction identity, planet, people, SDG outcomes, justice, democratic governance, evidence/assurance, and technology/contract controls. A Just Transition Gate prevents serious rights, ecological, integrity or participation failures from being obscured by a composite score, while a Transition ValueSharing Account makes visible how transition-related value, costs and investments are distributed. DPPs, verifiable credentials, remote sensing, sensors, knowledge graphs, explainable AI and privacy-preserving cryptography can support measurement and assurance while accountable human institutions retain decision authority. Conclusions: JTxP reframes sustainability from periodic disclosure to governed economic action and is designed to complement existing reporting, responsible-business and digital-product-passport systems. Empirical pilots are required to test indicator choices, implementation and governance costs, assurance reliability, stakeholder resistance, jurisdictional fit and distributional outcomes.",
+    "date": "2026-12-22",
+    "doi": "10.1108/jeas-10-2025-0761",
+    "url": "https://doi.org/10.1108/jeas-10-2025-0761",
+    "abstract": "Purpose This study aims to examine the spillovers and dependences between cryptocurrencies, gold and stock markets of cryptocurrency adopters. Design/methodology/approach The quantile time-frequency connectedness is employed to estimate spillovers across different market states and frequency horizons. Simultaneously, the cross-quantilogram (CQ) is utilized to assess the directional dependences among the markets. The sample period spans from January 2018 to March 2025. Findings The findings reveal that spillovers between cryptocurrencies, gold and stock markets increase at extreme lower and upper quantiles. In particular, spillovers are predominant in short-term frequency. Furthermore, results confirm the existence of directional predictability from cryptocurrencies to stock markets. Originality/value To the best of our knowledge, this is the first study to offer novel evidence on spillovers and dependences between cryptocurrencies, gold and stock markets of cryptocurrency adopters using both quantile time-frequency and CQ methods. The results guide investors and policymakers in making better-informed decisions.",
     "authors": [
-      "Kallol Saha"
+      "Pranay Kumar Ankam",
+      "Jamini Kanta Pattanayak"
     ],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20late%20night%20office%20window%20tungsten%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?analog%20film%20workplace%20notebook%20strategy%20soft%20halation%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   }
 ]
