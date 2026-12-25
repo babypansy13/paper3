@@ -1,147 +1,140 @@
 [
   {
-    "field": "Public Policy",
-    "title": "КЫРГЫЗСТАНДЫН СОЦИАЛДЫК-ЭКОНОМИКАЛЫК ШАРТТАРЫНДА ТЕРС ЖАНА ОҢ БАЛАЛЫК ТАЖРЫЙБАНЫН ИНСАНДЫК КАЛЫПТАНЫШЫНА ТИЙГИЗГЕН ТААСИРИ THE INFLUENCE OF NEGATIVE AND POSITIVE CHILDHOOD EXPERIENCES ON PERSONALITY DEVELOPMENT IN THE CONTEXT OF SOCIOECONOMIC CONDITIONS IN KYRGYZSTAN ВЛИЯНИЕ НЕГАТИВНОГО И ПОЗИТИВНОГО ДЕТСКОГО ОПЫТА НА ФОРМИРОВАНИЕ ЛИЧНОСТИ В КОНТЕКСТЕ СОЦИАЛЬНОЭКОНОМИЧЕСКИХ УСЛОВИЙ КЫРГЫЗСТАНА",
-    "journal": "Alatoo Academic Studies",
+    "field": "Consumer Research",
+    "title": "Prevalence of Lumbar Radiculopathy in the Lower Limb and Its Association With Age, Gender, Occupation, and Laterality",
+    "journal": "SSN Journal of Management And Technology Research Communications",
     "year": "2026",
-    "date": "2026-12-24",
-    "doi": "10.17015/aas.2026.262.09",
-    "url": "https://doi.org/10.17015/aas.2026.262.09",
-    "abstract": "This article examines the influence of negative and positive childhood experiences on personality development in the context of socio-economic conditions in the Kyrgyz Republic. The relevance of the study is determined by the long-term impact of early life experiences on self-esteem, emotional stability, and social adaptation in adulthood. The paper analyzes the role of the family environment, economic instability, migration processes, and access to education in shaping children’s psycho-emotional development. The research is based on theoretical analysis of scientific literature, examination of statistical data, and elements of empirical analysis. The findings indicate that adverse childhood experiences increase the risk of psychological vulnerability and social maladaptation, while positive and supportive environments contribute to the development of resilience and healthy social skills. The study emphasizes the importance of integrated social and educational strategies aimed at improving childhood well-being in Kyrgyzstan.",
+    "date": "2026-12-30",
+    "doi": "10.21786/mntrc/3.3.3",
+    "url": "https://doi.org/10.21786/mntrc/3.3.3",
+    "abstract": "Lumbar radiculopathy affecting the lower limbs is a common condition among adults, often influenced by multiple demographic and occupational factors. Understanding these contributing elements is crucial for improving diagnosis and treatment approaches. Aim: This study aimed to evaluate how factors such as age, gender, occupation, aggravating and relieving factors, and symptom laterality influence the prevalence and presentation of lumbar radiculopathy in the lower limbs. A cross-sectional observational study was conducted over six months across physiotherapy clinics in Delhi NCR. A total of 100 participants aged 35–50 years with clinically suspected lumbar radiculopathy were included using Participants completed a structured questionnaire capturing symptom patterns, occupational background, and associated aggravating and relieving factors. Data were analyzed to assess prevalence patterns and associations using chi-square tests. Lumbar radiculopathy was most prevalent among individuals aged 36–40 years (43%), with a higher incidence in males (58%) and those engaged in sedentary occupations (46%). Common aggravating factors included prolonged sitting (31%) and standing (24%), while pain medication (43%) and rest (41%) were the most reported relieving measures. Most participants (71%) experienced moderate and constant symptoms, yet only 31% had received physiotherapy. Statistically significant associations were observed between gender and variables such as occupation, symptom severity, and treatment uptake (p<0.05). Similarly, occupation was significantly associated with symptom patterns, laterality, treatment behavior, and diagnosis confirmation (p<0.05). Bilateral symptoms were less common (9%) but showed significant association with occupational category and diagnosis status. The findings emphasize that lumbar radiculopathy in the lower limbs is influenced by occupational strain, gender, and symptom awareness. Early diagnosis, patient education, and greater utilization of physiotherapy—especially in sedentary workers—are vital for effective management. Promoting workplace modifications and timely referrals can help reduce the chronic burden of this condition.",
+    "authors": [],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20bookstore%20aisle%20human%20choice%20warm%20tungsten%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Marketing",
+    "title": "СТРАХИ І ТРИВОЖНІСТЬ У МОЛОДШОМУ ШКІЛЬНОМУ ВІЦІ: ОСОБЛИВОСТІ ПРОЯВУ ТА НАПРЯМИ ПСИХОЛОГІЧНОЇ ДОПОМОГИ",
+    "journal": "Grail of Science",
+    "year": "2026",
+    "date": "2026-12-25",
+    "doi": "10.36074/grail-of-science.25.12.2026.049",
+    "url": "https://doi.org/10.36074/grail-of-science.25.12.2026.049",
+    "abstract": "Досліджено особливості страхів і тривожності 30 дітей віком 6–8 років. За наявною описовою класифікацією 46,7 % учасників віднесено до груп із середнім і високим рівнями тривожності. Установлено переважання страхів болю, медичних процедур, уявних загроз та самотності. Узагальнено матеріали проективних процедур. Представлено зміст групових занять із залученням батьків та обґрунтовано напрями психологічної допомоги відповідно до змісту страхів. Визначено обмеження діагностичних процедур і перспективи перевірки результативності програми.",
     "authors": [
-      "Гулзина Ураимова"
+      "Людмила Макарівна Пріснякова",
+      "Інна Юріївна Тарасевич"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?editorial%20product%20shelf%20soft%20halation%20analog%20film%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Public Policy",
+    "title": "When does BIM coordination become BIM management? Role boundaries and responsibility transitions in Malaysian construction",
+    "journal": "Engineering, Construction and Architectural Management",
+    "year": "2026",
+    "date": "2026-12-25",
+    "doi": "10.1108/ecam-08-2026-1708",
+    "url": "https://doi.org/10.1108/ecam-08-2026-1708",
+    "abstract": "Purpose This study examines when building information modelling (BIM) coordination becomes BIM management by investigating the responsibility boundaries distinguishing modelling, coordination and management roles in Malaysian construction. Design/methodology/approach A qualitative multi-source design combined 10 purposively selected interviews from a broader dataset of 26 Malaysian construction practitioners with content analysis of 57 BIM job advertisements collected from JobStreet Malaysia. The advertisements comprised 45 positions within primary role categories and 12 additional BIM-specific positions retained for boundary analysis. The two sources were analysed separately and compared to examine differences between employer-articulated responsibilities and practitioner accounts. Findings Five responsibility transitions were identified: technical execution to implementation ownership, model coordination to information accountability, technical proficiency to professional judgement, individual competence to organisational enablement and technical communication to stakeholder leadership. BIM coordination became management-oriented when practitioners assumed recognised responsibility for organising, directing or overseeing BIM processes beyond performing assigned coordination activities. The boundary depended on the scope of responsibility, recognised authority and accountability, which did not necessarily coincide with occupational titles or confer final technical approval authority. Practical implications BIM role descriptions and professional development should clarify implementation responsibilities, decision-making authority and accountability beyond technical competence and occupational titles. Originality/value The study identifies when BIM coordination becomes management-oriented through a responsibility-based interpretation of overlapping BIM roles, distinguishing process oversight and accountability from technical coordination and professional approval authority.",
+    "authors": [
+      "Teck Wei Ng",
+      "Teng Soo Poo",
+      "Muhammad Khairi Sulaiman"
     ],
     "citations": 0,
     "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20government%20office%20window%20night%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
-    "field": "Food Industry / Science / Design",
-    "title": "Yield–increasing effect and mechanism of succeeding rice under the Plantago asiatica–rice grain–medicine rotation model",
-    "journal": "Frontiers in Sustainable Food Systems",
-    "year": "2026",
-    "date": "2026-12-24",
-    "doi": "10.3389/fsufs.2026.2013616",
-    "url": "https://doi.org/10.3389/fsufs.2026.2013616",
-    "abstract": "Rice monocropping in southern China has led to soil degradation and declining economic returns, yet evidence on whether integrating a medicinal crop into the rice system can simultaneously improve soil health and farm profitability remains limited. This study evaluated an integrated Plantago asiatica –rice rotation model in which P. asiatica was grown in winter–spring, its seeds were harvested, and the abandoned plants were incorporated into the soil before rice transplanting. A 2–year field experiment compared three treatments: single–season rice (CK1), double–season rice (CK2, as a system reference), and the P. asiatica –rice rotation (PR). Rice yield, annual economic benefits, and soil properties were measured, and the antagonistic potential of P. asiatica rhizosphere microorganisms and residue extracts against Rhizoctonia solani and Magnaporthe oryzae was assessed in vitro . Compared with CK1, PR increased succeeding rice yield by 5.60% and total annual economic benefits by 176.60% and 66.52% relative to CK1 and CK2, respectively. PR raised soil pH by 0.25 units and increased available phosphorus and available potassium by 92.68% and 85.90% relative to CK1, while post–harvest alkali–hydrolyzable nitrogen was lower under PR. An antagonistic rhizosphere isolate, RSP5, was identified as Talaromyces purpureogenus and inhibited both pathogens. The residue aqueous extract had half–maximal effective concentrations of 73.68 mg·mL −1 against R. solani and 173.3 mg·mL −1 against M. oryzae . These results indicate that the P. asiatica –rice rotation improves yield and income through coupled soil chemical improvement, enhanced phosphorus and potassium availability, residue–derived organic input, and potential biological suppression of rice pathogens.",
-    "authors": [
-      "Chao Chen",
-      "Huiting Zeng",
-      "Xianhao Wu",
-      "Xiaoqun He"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20food%20science%20laboratory%20packaging%20prototype%20cinematic%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
     "field": "Mental Health",
-    "title": "What needs to be addressed before extracellular vesicles could be used as diagnostic tools in routine clinical laboratories?",
-    "journal": "Clinical Chemistry and Laboratory Medicine (CCLM)",
+    "title": "Twelve-year individual-level stability and transitions in hepatitis B serostatus among older long-term care residents in Okinawa, Japan",
+    "journal": "World Journal of Virology",
     "year": "2026",
-    "date": "2026-12-24",
-    "doi": "10.1515/cclm-2026-1903",
-    "url": "https://doi.org/10.1515/cclm-2026-1903",
-    "abstract": "Abstract Extracellular vesicles (EVs) are nanosized bilayer particles secreted by different cells that carry lipid, protein, and nucleic acid cargo. They have gathered interest in both the scientific and the laboratory medicine community as new possible biomarkers. However, EV biomarkers have not reached clinical practice yet. This might be due to their complicated nature as well as the rigid legal framework needed to become an in vitro diagnostic device (IVD) in the European Union – the analytical aspects needed to show as required by EU2017/746 as well as being able to use the test in ISO15189:2022 accredited laboratories. Currently only one liquid-biopsy marker based on cell-free DNA (cfDNA) analysis has been incorporated into routine clinical practice. Examining the rationale and evidence underlying the clinical adoption of this biomarker may provide valuable insights for EVs as well. Ultimately, using EVs as biomarkers depends on demonstrating superior or complementary diagnostic value compared with established biomarkers, as well as fulfilling all applicable regulatory requirements. EVs are the paradigm of the innovative assays, which are not included in the knowledge and field of clinical laboratory.",
+    "date": "2026-12-25",
+    "doi": "10.5501/wjv.126891",
+    "url": "https://doi.org/10.5501/wjv.126891",
+    "abstract": "BACKGROUND Annual hepatitis B virus seroprevalence may appear stable at the population level even when recorded qualitative serological results differ within individuals over time. Individual-level longitudinal patterns of hepatitis B surface antigen (HBsAg) and antibody to HBsAg (anti-HBs) remain poorly characterized among older long-term care residents. AIM To characterize individual-level stability and apparent changes in HBsAg and anti-HBs qualitative test results among older long-term care residents during the 2015-2026 study period. METHODS This single-center retrospective longitudinal study analyzed 1494 annual HBsAg and anti-HBs observations from a dynamic cohort of 439 long-term care residents in Okinawa, Japan, during 2015-2026. Both markers were measured using chemiluminescent enzyme immunoassay methods at CRC Co., Ltd., throughout the study period. Among these residents, 322 had at least two observations and were classified according to their recorded longitudinal serostatus patterns. A total of 993 consecutive-year observation pairs were evaluated descriptively. Wilson confidence intervals and resident-level cluster bootstrap intervals were calculated to describe statistical uncertainty. RESULTS Annual anti-HBs positivity ranged from 31.9% to 42.9% and was similar in 2015 (54/139, 38.8%) and 2026 (48/117, 41.0%). Among 322 residents with repeated observations, 166 remained consistently anti-HBs negative and 117 remained consistently positive; 13 showed positive-to-negative changes only, 14 showed negative-to-positive changes only, and 12 showed fluctuating results. Overall, 39 residents (12.1%) had at least one apparent anti-HBs status change. Among 993 consecutive-year observation pairs, apparent anti-HBs loss occurred in 27 of 397 initially positive pairs [6.8%; 95% confidence interval (CI): 4.21%-9.87%], whereas apparent gain occurred in 24 of 596 initially negative pairs (4.0%; 95%CI: 2.50%-5.81%). HBsAg positivity was uncommon, and no HBsAg-positive results were detected among the 117 residents tested in 2026. Four repeatedly observed residents exhibited apparent HBsAg status changes. CONCLUSION Broadly stable annual anti-HBs positivity coexisted with apparent within-resident changes in qualitative serological results. Most repeatedly observed residents remained stable, but recorded changes occurred in both directions. These findings do not establish confirmed biological seroconversion, seroreversion, or changes in protective immunity. Interpretation is limited by variable follow-up, incomplete clinical information, and unavailable historical assay specifications. When current hepatitis B status is clinically important, appropriate testing should follow established guidelines.",
     "authors": [
-      "Kristiina Kurg",
-      "Reet Kurg",
-      "Giuseppe Banfi"
+      "Norifumi Kudeken"
     ],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?analog%20film%20solitude%20bedroom%20morning%20light%20mental%20health%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?Kodak%205207%20therapy%20room%20soft%20window%20light%20cinematic%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
     "field": "Family Studies",
-    "title": "What drives audit fees in the UK? Evidence from the private sector",
-    "journal": "Journal of Business and Socio-economic Development",
+    "title": "Transformational leadership, informal learning, psychological capital and learning transfer across career stages in Korean STEM universities",
+    "journal": "European Journal of Training and Development",
     "year": "2026",
-    "date": "2026-12-24",
-    "doi": "10.1108/jbsed-01-2026-0015",
-    "url": "https://doi.org/10.1108/jbsed-01-2026-0015",
-    "abstract": "Purpose This study investigates the determinants of audit fees among private companies in the United Kingdom (UK). Design/methodology/approach The study employs cross-sectional OLS regression on a sample of 1,296 standalone UK private companies with fiscal year-ends in 2023. The analysis is supplemented by influence diagnostics, functional-form tests, and quantile regressions. Findings The results indicate that audit fees are significantly influenced by company size, asset complexity, and auditor characteristics – particularly Big 4 affiliation and the presence of London-based audit offices. However, audit risk and audit timing exhibit limited or inconsistent effects on audit pricing. Practical implications The findings provide useful insights for auditors, auditees, and regulatory authorities regarding the determinants of audit fees. Originality/value This study extends the audit-pricing literature by providing updated evidence on the determinants of audit fees in the UK private-company market, an economically important but comparatively underexplored setting. The findings highlight the importance of client characteristics, Big 4 affiliation and auditor location in explaining audit-fee variation. The study provides relevant evidence for practitioners and regulators and contributes to ongoing discussions concerning audit-market structure and the geographic distribution of audit capacity.",
+    "date": "2026-12-25",
+    "doi": "10.1108/ejtd-07-2026-0227",
+    "url": "https://doi.org/10.1108/ejtd-07-2026-0227",
+    "abstract": "Purpose This study aims to examine the mediating roles of informal learning activities and positive psychological capital in the relationship between transformational leadership and learning transfer. It also investigates whether these structural relationships differ between graduate students and researchers in Korean science and engineering universities from a career-stage perspective. Design/methodology/approach Data were obtained from the 2022 Science and Technology Talent Development Survey, including 1,030 participants (746 graduate students and 284 researchers). Structural equation modeling was used to examine the hypothesized relationships, and multi-group analysis was conducted to compare the structural paths between graduate students and researchers. Findings The results showed that transformational leadership was positively associated with informal learning activities and learning transfer but negatively associated with positive psychological capital. Informal learning activities significantly mediated the relationship between transformational leadership and learning transfer, whereas the indirect effects involving positive psychological capital were not significant. Multiple-group analysis revealed different patterns of relationships between graduate students and researchers, although the moderated mediation effects did not differ significantly between the two groups. Originality/value This study extends the workplace learning and human resource development literature by integrating transformational leadership, informal learning activities, positive psychological capital and learning transfer into a single model and examining their relationships across career stages. By adopting a competence-development perspective, it provides new evidence that the learning mechanisms linking transformational leadership to learning transfer vary between graduate students and researchers, offering implications for career-stage-specific leadership and human resource development strategies.",
     "authors": [
-      "Radhi Al-Hamadeen",
-      "Taha Almarayeh",
-      "Frances Issa"
+      "Jiwon Park",
+      "Jiyoung Han"
     ],
     "citations": 0,
     "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20family%20table%20morning%20light%20documentary%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
-    "field": "Consumer Research",
-    "title": "Ways to Improve the Effectiveness of Managerial Decisions Made by Heads of Internal Affairs Bodies",
-    "journal": "Juridical Psychology",
+    "field": "Urban Studies",
+    "title": "Synergistic interactions in co-pyrolysis: Reaction pathways, product yields, and waste valorization potential",
+    "journal": "Circular Economy",
     "year": "2026",
-    "date": "2026-12-24",
-    "doi": "10.18572/2071-1204-2026-4-17-20",
-    "url": "https://doi.org/10.18572/2071-1204-2026-4-17-20",
-    "abstract": "This article addresses issues related to improving the performance of heads of internal affairs bodies. Particular attention is paid to issues concerning the socio-psychological climate, the presence of conflicts, and excessive workload, all of which arise within the context of professional activities.",
+    "date": "2026-12-25",
+    "doi": "10.26599/ce.2026.9730138",
+    "url": "https://doi.org/10.26599/ce.2026.9730138",
+    "abstract": "Abstract Co-pyrolysis of polymers, biomass, and coal can convert waste and low-grade resources into valuable fuels and chemicals. Promoting and inhibitory interactions can modify thermal degradation, reaction pathways, kinetic behaviour, and product characteristics. This review examines polymer–polymer, polymer–biomass, and polymer–coal co-pyrolysis, focusing on reaction mechanisms, kinetics and thermodynamics, product yields, and waste valorization. Experimental and theoretically calculated results are compared to identify non-additive interactions and distinguish genuine synergy from individual feedstock behaviour and physical effects. In polymer–polymer systems, radical interactions and hydrogen transfer influence cracking and product distribution. For example, LDPE–PP blends produced 75–81 wt% liquid; the 2:3 LDPE blend had a calorific value of 46.567 MJ/kg and viscosity of 1.31 cSt. Bakelite–PP co-pyrolysis reduced apparent activation energy from 213 to 151 kJ/mol (29.1%). In polymer–biomass systems, HDPE–almond shell co-pyrolysis increased liquid yield by 23% and reduced oil oxygen content by approximately 86% at a 1:2 ratio, while PS–pinewood co-pyrolysis increased H₂ and CO yields by 80% and 67%, respectively, at 900 °C. In polymer–coal systems, a coal/PE ratio of 20:80 produced 67 wt% oil with a gross calorific value of 42–43.19 MJ/kg. These effects depend on feedstock composition, blending ratios, and operating conditions. Environmental concerns include HCl release, chlorine distribution, and polycyclic aromatic hydrocarbon (PAH) formation. Fossil-derived plastics, non-renewable coal, and process energy requirements also necessitate life-cycle assessment and techno-economic analysis. This review identifies research priorities for understanding feedstock interactions, optimizing product yields and quality, and improving the sustainability and practical feasibility of co-pyrolysis for waste valorization.",
     "authors": [
-      "Irina B. Maryasis",
-      "Vladimir V. Prostyakov"
+      "Pabitra Mohan Mahapatra",
+      "N. Raveendran Shiju",
+      "Achyut Kumar Panda"
     ],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20editorial%20still%20life%20personal%20objects%20warm%20morning%20light%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?documentary%20urban%20planning%20buildings%20analog%20film%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+  },
+  {
+    "field": "Food Industry / Science / Design",
+    "title": "Strategic Analysis of Organic Honey Producers: The Case of Gümüşhane Province, Türkiye",
+    "journal": "Selcuk Journal of Agriculture and Food Sciences",
+    "year": "2026",
+    "date": "2026-12-25",
+    "doi": "10.15316/selcukjafsci.1998620",
+    "url": "https://doi.org/10.15316/selcukjafsci.1998620",
+    "abstract": "Recent developments show that organic honey production is important for the Türkiye economy (especially the Gümüşhane economy) and should be managed strategically. This study aims to contribute to the relevant literature by conducting a strategic analysis of organic honey producers in Gümüşhane province, developing production and marketing strategies for these producers, and providing insights into the subject. To this end, a SWOT analysis was first conducted on 26 organic honey producers operating in Gümüşhane province. Based on the data obtained, four strategies were then proposed using the SWARA method and taking into account the opinions of 10 experts. These are: (1) preventing production losses and increasing productivity by choosing bee breeds suitable for the region, (2) reducing cargo costs and eliminating marketing-related uncertainties by switching to a contract production model through cooperatives or associations, (3) taking advantage of the low population density and industrialization in the region to develop and expand organic honey production, and (4) making organic honey accessible to all segments of society by reducing production costs and thus spreading the culture of organic consumption. Conducting strategic analyses of organic honey producers specifically in Gümüşhane province and developing effective strategies accordingly is considered important both for supporting rural development processes and for contributing to the sustainable growth of the organic honey production sector, which has gained increasing importance in recent years.",
+    "authors": [
+      "Neslihan Sevindik",
+      "Yusuf Esmer"
+    ],
+    "citations": 0,
+    "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20restaurant%20counter%20food%20industry%20tungsten%20film%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
     "field": "Psychology",
-    "title": "Vernacular Biopolitics and Postcolonial Moral Filtering: Sacred Space and Foreigner Securitization in Bali",
-    "journal": "Journal of Social Sciences and Humanities",
+    "title": "Self-regulated learning in YouTube-mediated Korean language education: Associations with self-efficacy among Thai university learners",
+    "journal": "Humanities, Arts and Social Sciences Studies",
     "year": "2026",
-    "date": "2026-12-24",
-    "doi": "10.56943/jssh.v5si1.1095",
-    "url": "https://doi.org/10.56943/jssh.v5si1.1095",
-    "abstract": "While border scholarship predominantly examines how Global North states securitize precarious migrants through secular legal and digital techniques, this article investigates how customary cosmologies shape the regulation of comparatively privileged foreign visitors in a postcolonial tourism hub. Adopting a qualitative, multi-method design, the study triangulates legal and operational frameworks, media publications, institutional interviews, community stakeholder discussions, and administrative enforcement records in Bali, Indonesia. The researchers demonstrate that foreigner control operates through asymmetric hybrid policing, wherein customary actors and traditional security guards are structurally incorporated for local surveillance, reporting, and dispute mediation, yet strictly excluded from coercive enforcement command such as raids, detention, and deportations. This asymmetric partnership is underwritten by vernacular biopolitics that translates perceived disruptions of Niskala or unseen spiritual order and sacred geography into actionable public-order risks and postcolonial moral filtering, which enables discretionary expulsion under statutory public-decency and public-order clauses. Furthermore, the study identifies a structural limit: while the state visibly disciplines cultural and behavioral deviance, it remains formally paralyzed before foreign-dominated property and nominee land enclosures. These findings relativize secular accounts of bordering while exposing systemic tensions between cultural protection, administrative discretion, and tourism capitalism.",
+    "date": "2026-12-25",
+    "doi": "10.69598/hasss.26.3.285955",
+    "url": "https://doi.org/10.69598/hasss.26.3.285955",
+    "abstract": "This study investigates how Thai university students majoring in Korean employ YouTube as a supplementary learning tool to determine the relationship between their self-regulated learning (SRL) strategies and Korean language self-efficacy. In Thailand, growing interest in Korean language and culture has led to the expansion of Korean programs in higher education, where digital platforms play an increasingly important role in out-of-class learning. Using a mixed-methods design, data were collected from 202 Korean language majors through an SRL questionnaire and a Korean version of the Questionnaire of English Self-Efficacy (QESE) measuring listening and speaking self-efficacy. Exploratory factor analysis identified five SRL dimensions in YouTube-based learning: Goal-Oriented Strategy, Affective Engagement, Social Learning Strategy, Resource Management, and Cultural Learning Orientation. The results showed that Affective Engagement and Resource Management were the most frequently employed strategies. Correlation analyses indicated that all five SRL dimensions were significantly associated with listening self-efficacy, whereas only Affective Engagement, Resource Management, and Cultural Learning Orientation were significantly, though more weakly, related to speaking self-efficacy. These findings suggest that YouTube primarily enhances learners’ confidence in their receptive skills through sustained emotional engagement and access to authentic resources while providing limited support for improvements in interactive speaking. This study clarifies how informal digital media function in Korean language education in Thailand and offers practical implications for integrating online platforms into language learning curricula.",
     "authors": [
-      "Agung Sulistyo Purnomo",
-      "Koemoyo Ponco Aji"
+      "Hyeseon Jeong"
     ],
     "citations": 0,
     "image": "https://source.unsplash.com/1200x800/?Cinestill%20800T%20night%20desk%20lamp%20notebook%20soft%20grain%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   },
   {
-    "field": "Urban Studies",
-    "title": "Transmission and Governance of Commercial Banks’ Financial Reputational Risk in the Context of Online Public Opinion",
-    "journal": "Financial Economics Research",
+    "field": "Consumer Research",
+    "title": "Development and Psychometric Validation of a Newly Designed Self-Reported Questionnaire Assessing Quality of Work Life Balance Among Allied Health Professionals",
+    "journal": "SSN Journal of Management And Technology Research Communications",
     "year": "2026",
-    "date": "2026-12-24",
-    "doi": "10.70267/fer.v3n9.6572",
-    "url": "https://doi.org/10.70267/fer.v3n9.6572",
-    "abstract": "After the widespread adoption of the mobile Internet, social media has reshaped the channels for financial information dissemination. Online public opinion has become an important factor influencing the reputation of commercial banks. In recent years, numerous bank reputational risk events both domestically and internationally have shown that negative online public opinion not only damages the market reputation of a single bank but also spreads outward, thereby triggering regional financial risks. Based on the existing literature, this paper explores the triggering mechanisms and governance pathways of commercial bank reputational crises in the context of online public opinion, analyzes the complete evolutionary path of “escalation of online public opinion-reputational damage-outward risk contagion”, and identifies three transmission modes: direct impact, indirect transmission mediated by emotions, and cross-institutional risk spillover. From the perspectives of pre-crisis risk screening and early warning, emergency response during crises, post-crisis reputation restoration and review, and multi-stakeholder collaborative governance, this paper proposes approaches for improvement, expands the research on bank risk transmission and governance in the context of risks arising from online public opinion, and aims to provide practical guidance for commercial banks to handle reputational crises arising from online public opinion and inhibit the cross-institutional spread of risks.",
-    "authors": [
-      "Xiaoyu Chu"
-    ],
+    "date": "2026-12-30",
+    "doi": "10.21786/mntrc/3.3.1",
+    "url": "https://doi.org/10.21786/mntrc/3.3.1",
+    "abstract": "This research aims to design, develop, and validate a newly self-reported questionnaire specifically focused on assessing the QWL of allied health professionals. By utilizing a multi-phase development process that incorporates expert input, pilot testing, and psychometric analysis, this study will contribute to a deeper understanding of the factors that influence AHPs’ work life quality. The findings will not only inform the design of workplace interventions to improve AHPs’ well-being but also provide a robust tool for future research in this domain. The purpose of this study is to develop and validate a self-reported questionnaire specifically designed to assess the Quality of Work Life (QWL) among allied health professionals. A cross-sectional study was conducted to assess the quality of work life among allied health professionals (N=101) employed in various healthcare settings. Data was collected at a single point in time using a structured, self-developed questionnaire. The sample included a diverse range of allied health professionals such as speech therapists, physiotherapists, psychologists, nurse assistants, occupational therapists, and others. These allied health professionals were selected based on their active involvement in patient care across various clinical and community health environments. The questionnaire consisted of 40 items covering eight key domains: professional development, available facilities, work environment, quality of work, safety, health, job satisfaction, and opportunities for growth and development. The study successfully validates a newly developed Quality of Work Life (QWL) questionnaire for Allied Health Professionals, demonstrating a strong positive correlation (r = 0.835) with existing standardized tools. This confirms the construct validity and reliability of the new scale, making it suitable for practical application in assessing work life quality. The new QWL tool is a valid and effective instrument for measuring quality of work life. The self-reported questionnaire is a valid, reliable, and context-specific instrument for assessing QWL among AHPS. This can be used in healthcare organizations for workforce assessment.",
+    "authors": [],
     "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20urban%20street%20architecture%20warm%20film%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Marketing",
-    "title": "Reflection and Improvement on the Rules for Determining Infringement of the Right of Reproduction in Generative Artificial Intelligence Data Training",
-    "journal": "International Journal of Asian Social Science Research",
-    "year": "2026",
-    "date": "2026-12-24",
-    "doi": "10.70267/ijassr.v3n8.0105",
-    "url": "https://doi.org/10.70267/ijassr.v3n8.0105",
-    "abstract": "The training of generative AI data requires massive replication of works. The “black box” nature of this behavior and the tokenized data processing mode conflict with the “contact + substantial similarity” rule for determining the right of reproduction infringement in Chinese judicial practice, sparking controversy in academia and practice. Research indicates that this data-driven replication behavior aims to optimize model parameters and is expressed through informational use. Typically, the original work is not stably fixed on a material carrier, nor is its substantive expression disseminated to the public. It therefore fails to satisfy the doctrinal elements of the right of reproduction and should not be brought within the scope of that right. The “non-work use” theory is more reasonable than the “infringement-exemption” paradigm, but it has defects such as neglecting the protection of creators' rights and interests, imbalances in control powers, and omitting databases as training objects. It is necessary to improve the normative elements of the non-work use theory and construct a “three-tier review” framework, with the “three-tier review” steps of purpose, behavior, risk-and-result, as the rules for determining infringement of the right of reproduction in generative AI data training.",
-    "authors": [
-      "Shangyan Yin"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20brand%20packaging%20still%20life%20editorial%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
-  },
-  {
-    "field": "Management",
-    "title": "Pengaruh Kredibilitas Endorser, Nilai yang Dirasakan, Kepercayaan Merek, dan Preferensi Merek terhadap Niat Beli Kopi Tubruk Gadjah",
-    "journal": "Bisman (Bisnis dan Manajemen): The Journal of Business and Management",
-    "year": "2026",
-    "date": "2026-12-24",
-    "doi": "10.36815/bisman.v9i3.4857",
-    "url": "https://doi.org/10.36815/bisman.v9i3.4857",
-    "abstract": "Penelitian ini bertujuan untuk menganalisis pengaruh trustworthiness, expertise, attractiveness, perceived value, brand trust, dan brand preference terhadap purchase intention pada produk Kopi Tubruk Gadjah di Indonesia berdasarkan Source Credibility Theory. Penelitian ini menggunakan pendekatan kuantitatif melalui survei daring yang melibatkan 210 responden yang dipilih menggunakan teknik purposive sampling. Data dikumpulkan menggunakan kuesioner dengan skala Likert lima poin dan dianalisis menggunakan metode Partial Least Squares-Structural Equation Modeling (PLS-SEM) dengan bantuan SmartPLS 4. Temuan ini menunjukkan bahwa niat beli konsumen lebih dipengaruhi oleh persepsi terhadap keahlian dan daya tarik sumber informasi serta preferensi konsumen terhadap merek dibandingkan dengan kepercayaan terhadap sumber informasi, persepsi nilai, maupun kepercayaan merek. Oleh karena itu, perusahaan disarankan untuk memprioritaskan pemilihan brand ambassador yang memiliki keahlian relevan dan daya tarik yang kuat, serta memperkuat preferensi merek melalui identitas merek yang konsisten dan komunikasi manfaat produk yang efektif.",
-    "authors": [
-      "Lukman Nul Hakim",
-      "Anindita Imam Basri"
-    ],
-    "citations": 0,
-    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20meeting%20room%20afternoon%20light%20editorial%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
+    "image": "https://source.unsplash.com/1200x800/?Kodak%20Gold%20200%20editorial%20still%20life%20personal%20objects%20warm%20morning%20light%2C%20Kodak%205207%2C%20Kodak%20Gold%20200%2C%20Cinestill%20800T%2C%20cinematic%20editorial%20photography%2C%20warm%20grain%2C%20soft%20halation%2C%20natural%20light%2C%20no%20text"
   }
 ]
